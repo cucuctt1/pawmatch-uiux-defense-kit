@@ -1,0 +1,2527 @@
+# 06 · Toàn bộ Nội dung Chữ Trích xuất từ Figma `Projet UI/UX` & Tài liệu Mở rộng
+
+> **Mục đích:** Tập hợp **đầy đủ toàn bộ chữ gốc** từ tất cả 5 trang Editorial Case Study trên Figma (`PawMatch - Thông tin đồ án`) — bao gồm cả những phần **không tóm gọn hết trên slide** như **PACT chi tiết, Phân tích rủi ro, Phân tích nhu cầu, Tình huống & Insight, Câu chuyện người dùng (User Stories), Bản đồ thấu cảm (Empathy Map), Chi tiết 2 Persona Khang & Châu, Luồng tác vụ, Audit·HMW·Ideation, Phụ lục** — cộng thêm đặc tả chức năng đầy đủ từ `full chức năng.docx` để cả nhóm **Ctrl+F tra cứu ngay trong phòng bảo vệ**.
+
+---
+
+## PawMatch — 01 Nền tảng dự án
+
+### 00 — PawMatch Editorial Case Study
+
+- PAWMATCH / UX CASE STUDY
+- Thiết kế trải nghiệm · nhận nuôi có trách nhiệm
+- Một câu chuyện từ bằng chứng nghiên cứu đến quyết định giao diện — được tổ chức để người xem hiểu vấn đề, hành trình và tác động trong vài phút.
+- 01
+- Nền tảng dự án
+- 02
+- Nghiên cứu UX
+- 03
+- Hiểu người dùng
+- 04
+- Thiết kế trải nghiệm
+- 05
+- Kiểm chứng & bàn giao
+- 24 MỤC · 05 CHƯƠNG · 03 TASK FLOW CỐT LÕI
+
+### Divider 01 — Nền tảng dự án
+
+- 01
+- CHƯƠNG 01
+- Nền tảng dự án
+- Bối cảnh, phạm vi, đội ngũ, PACT và rủi ro tạo nên khung quyết định trước khi đi vào nghiên cứu sâu.
+- Dữ liệu gốc được giữ nguyên · Bố cục được biên tập lại · Màu sắc mang ý nghĩa
+
+### Editorial 01 — Tổng quan dự án
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 01
+- Tổng quan dự án
+- PawMatch kết nối cộng đồng tìm nhận nuôi và chia sẻ thú cưng. Trọng tâm: hiểu điều kiện chăm sóc, kiểm soát thông tin và theo dõi hành động.
+- Định nghĩa dự án
+- Đồ án môn Thiết kế giao diện ứng dụng · Nền tảng di động · Một loại tài khoản cộng đồng · Ba task flow chính: khám phá và lưu, gửi và theo dõi đơn, tạo và quản lý bài đăng.
+- Bối cảnh vấn đề
+- Trong 200 câu trả lời khảo sát, mức phù hợp với gia đình/lối sống là yếu tố quyết định ban đầu được chọn nhiều nhất (62/200). Người xem cũng nêu nhu cầu biết rõ tính cách, sức khỏe và thông tin đã xác minh. Nguồn: khảo sát PawMatch, cột G, N–O, S–U.
+- Cơ hội thiết kế
+- Chuyển dữ liệu chăm sóc, khả năng tìm lại và nhu cầu theo dõi thành yêu cầu thông tin, yêu cầu phục hồi tác vụ và tiêu chí phản hồi. Các yêu cầu này là cơ sở để phát triển kiến trúc thông tin và giao diện ở giai đoạn sau.
+- Mục tiêu người dùng → hoạt động → tác vụ
+- G1 · Chọn thú cưng phù hợp
+- Mục tiêu: cân nhắc được khả năng chăm sóc. · Hoạt động: tìm hiểu và so sánh lựa chọn. · Tác vụ: lọc vị trí, xem sức khỏe, lưu hồ sơ.
+- G2 · Chia sẻ có trách nhiệm
+- Mục tiêu: công bố thông tin rõ ràng, cập nhật được. · Hoạt động: chuẩn bị và duy trì bài chia sẻ. · Tác vụ: chọn ảnh bìa, xem trước, sửa thông tin.
+- Mục tiêu dự án và phương pháp
+- Project Framing xác định đối tượng, vấn đề và giới hạn; User Goals định hướng yêu cầu. Chuỗi thực hiện của đồ án là nghiên cứu, mô hình hóa, xác định yêu cầu, xây dựng flow, rồi mới phát triển và đánh giá giao diện.
+- Phạm vi đồ án
+- TRONG PHẠM VI
+- Nghiên cứu và mô hình hóa phục vụ học tập; xác định yêu cầu; kiến trúc thông tin; luồng tác vụ; thiết kế mobile; prototype và kịch bản đánh giá usability. Hai hoạt động trọng tâm là tìm/nhận nuôi và chia sẻ/quản lý thông tin thú cưng.
+- NGOÀI PHẠM VI
+- Backend, cơ sở dữ liệu, đăng nhập thật, lưu ảnh trên máy chủ, nhắn tin trực tiếp, lịch hẹn đồng bộ và xác minh sức khỏe. Các khả năng này chỉ được mô tả ở mức yêu cầu và kịch bản trải nghiệm.
+- Đầu ra · Project Definition
+- PawMatch phục vụ hai mục tiêu trong cùng một tài khoản. Quyết định YC01–YC06 ưu tiên thông tin chăm sóc, khả năng tìm lại lựa chọn, hiểu trạng thái và quyền kiểm soát nội dung.
+- 01
+
+### Editorial 02 — Tổng quan nghiên cứu
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 02
+- Tổng quan nghiên cứu
+- Tổng hợp mục tiêu, câu hỏi, phương pháp và nguồn dữ liệu để nối nghiên cứu với yêu cầu thiết kế PawMatch.
+- Nguồn và phạm vi nghiên cứu
+- Nghiên cứu PawMatch gồm 200 phản hồi khảo sát, 5 phỏng vấn bán cấu trúc và 5 tình huống quan sát. Nguồn Q là khảo sát, PV là phỏng vấn, O là tình huống; kết quả định lượng dùng n = 200.
+- 200
+- Câu trả lời khảo sát
+- 05
+- Bản ghi phỏng vấn
+- 02
+- Persona theo mục tiêu
+- 02
+- Hành trình chính
+- Mục tiêu và câu hỏi nghiên cứu
+- Mục tiêu
+- Câu hỏi
+- Nguồn
+- Đánh giá phù hợp
+- Thông tin nào giúp đối chiếu thú cưng với khả năng chăm sóc?
+- Khảo sát: Q02, Q04–08
+- Khám phá và tìm lại
+- Yếu tố nào giúp thu hẹp lựa chọn và đánh giá mức phù hợp?
+- Khảo sát: Q01–03, Q08
+- Hoàn thành và theo dõi
+- Người dùng cần biết gì trước khi liên hệ hoặc gặp thú cưng?
+- Khảo sát: cột P, Q
+- Chia sẻ và quản lý
+- Thông tin nào tạo tin tưởng và hỗ trợ quyết định nhận nuôi?
+- Khảo sát: Q04–08
+- Ma trận phương pháp
+- Phương pháp
+- Dữ liệu / vai trò
+- Đầu ra
+- Khảo sát · 200 phản hồi
+- Bảng hỏi tự nguyện; các câu đơn chọn và thang 1–5. Tất cả 200 người đồng ý tham gia.
+- Phân bố 8 câu tiêu biểu → nhu cầu
+- Phỏng vấn · 5 hồ sơ
+- Lời kể định tính; hỏi sự việc cụ thể, không dự đoán hành vi tương lai.
+- Chủ đề PV → diễn giải I
+- Tình huống tác vụ
+- O01–O05 ghi nhận tình huống hành vi và được lưu tách biệt với lời kể PV.
+- Say–Do, rào cản và phục hồi
+- Dẫn xuất yêu cầu
+- YC01–YC06: yêu cầu được dẫn xuất từ insight và nhu cầu người dùng.
+- Bằng chứng → insight → nhu cầu → yêu cầu
+- Các tín hiệu trong bộ dữ liệu
+- 187/200 · 93,5%
+- Q04: 187/200 người sẵn sàng cân nhắc thú cưng lớn tuổi nếu tính cả lựa chọn “tùy thông tin/khả năng chăm sóc”. · Hàm ý: cung cấp hồ sơ và hướng dẫn chăm sóc rõ ràng.
+- 174/200 · 87,0%
+- Q05: 174/200 có thể cân nhắc thú cưng cần chăm sóc đặc biệt hoặc muốn biết thêm thông tin. · Hàm ý: giải thích nhu cầu chăm sóc và mức độ hỗ trợ.
+- 120/200 · 60,0%
+- Q03: 120/200 chấm mức 4–5 về ảnh hưởng của ảnh/video đến quyết định. · Hàm ý: ưu tiên hình ảnh/video chân thực, đầy đủ.
+- Chú giải cách đọc bằng chứng
+- Nhãn
+- Ý nghĩa
+- Ví dụ PawMatch
+- Dữ liệu · Q / PV / O
+- Q là số liệu khảo sát; PV là lời kể phỏng vấn; O là tình huống quan sát.
+- Q01: 67 người chú ý ảnh/video đầu tiên
+- Yêu cầu thiết kế · YC
+- Tiêu chí mà giải pháp cần đáp ứng; được dẫn xuất từ insight và nhu cầu.
+- YC01: hồ sơ nên nêu tính cách, sức khỏe, điều kiện chăm sóc và phần chưa biết
+- Insight · I
+- Diễn giải nguyên nhân từ dữ liệu, không phải tên tính năng.
+- I4: lỗi không định vị làm khó việc tiếp tục form
+- Giả thuyết · H
+- Mệnh đề được đưa vào kịch bản kiểm chứng.
+- H1: nhóm thông tin giúp tìm sức khỏe dễ hơn
+- Nhu cầu · N
+- Kết quả người dùng cần đạt trong bối cảnh đã xác định.
+- N4: nhận biết phần sai, sửa đúng chỗ và không mất dữ liệu hợp lệ
+- Từ nghiên cứu đến quyết định và đánh giá
+- Nguồn → Insight / Need
+- Story → Yêu cầu → Luồng tác vụ
+- Yêu cầu → Kịch bản kiểm chứng
+- Q02, Q05, O01 → I1 / N1: đánh giá mức phù hợp và chăm sóc
+- US02 → R01: thông tin có nhóm → YC01
+- YC01 → V01: tìm thông tin tiêm phòng và nhận biết dữ kiện chưa có
+- Q01, Q08 → I2 / N2: ảnh thu hút, cần thông tin xác minh
+- US01, US03 → R02: lọc và lưu → YC02
+- YC02 → V02: thu hẹp lựa chọn, lưu, tìm lại và điều chỉnh tiêu chí
+- O03 → I3 / N3: hiểu tiến trình và bước tiếp
+- US06 → R03: trạng thái và bước tiếp → YC03
+- YC03 → V03: phân biệt đã gửi, đang xem xét, được chấp thuận và bước gặp mặt
+- O02 → I4 / N4: sửa lỗi có ngữ cảnh
+- US04–05 → R04: lỗi tại trường, giữ dữ liệu → YC04
+- YC04 → V04: nhận biết lỗi, sửa đúng phần và bảo toàn dữ liệu
+- PV04–05, O04–05 → I5 / N5: kiểm soát bài
+- US07–12 → R05–06: nháp, ảnh, sửa/xóa → YC05–06
+- YC05–YC06 → V05–V06: tiếp tục nội dung dang dở, kiểm tra và cập nhật bài
+- Giả thuyết và đầu ra · Research Summary
+- H1: cấu trúc thông tin chăm sóc rõ ràng giúp đánh giá hồ sơ. H2: chỉ rõ lỗi và giữ dữ liệu giúp người dùng tiếp tục cung cấp thông tin. H3: phân biệt nội dung đang soạn và đã công bố giúp quản lý bài. Sáu kịch bản V01–V06 kiểm tra khả năng hiểu thông tin, phục hồi lỗi, hoàn thành biểu mẫu và quản lý nội dung; kết quả được đối chiếu với YC01–YC06.
+- 02
+
+### Editorial 04 — PACT
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 04
+- PACT · Con người, hoạt động, bối cảnh và công nghệ
+- PACT phân tích con người, hoạt động, bối cảnh và công nghệ để chuyển điều kiện sử dụng thành yêu cầu trải nghiệm.
+- Mục tiêu và cơ sở phương pháp
+- Đơn vị phân tích là hoạt động nhận nuôi và chia sẻ thú cưng, không chỉ từng thao tác riêng lẻ. Cơ sở gồm dữ liệu Q/PV/O, insight I1–I5 và nhu cầu N1–N5.
+- P · PEOPLE / CON NGƯỜI
+- Đặc điểm và động cơ
+- Một tài khoản cộng đồng có thể vừa tìm nhận nuôi vừa đăng bài. Mục tiêu: chọn thú cưng phù hợp hoặc chia sẻ thông tin có trách nhiệm.
+- Khả năng và hạn chế
+- Năm người tham gia 19–22 tuổi có mức độ quen thuộc với việc nhận nuôi và đăng tin khác nhau. Kiến thức chăm sóc không đồng đều; người mới cần thông tin rõ ràng để tự đánh giá.
+- Tác động → hàm ý thiết kế
+- Dùng nhãn theo tác vụ, ngôn ngữ dễ hiểu; nhóm sức khỏe và điều kiện chăm sóc; giải thích trạng thái. Q01/Q07; PV01/PV03 → YC01/YC03.
+- A · ACTIVITIES / HOẠT ĐỘNG
+- Hoạt động và mức phức tạp
+- Tìm hiểu, so sánh, trao đổi và quyết định nhận nuôi diễn ra qua nhiều lần xem. Soạn bài gồm chuẩn bị dữ kiện, hỏi thêm thông tin và chọn ảnh.
+- Tần suất, gián đoạn và rủi ro
+- Mô hình tác vụ: khám phá lặp lại; gửi đơn khi đã chọn; cập nhật bài khi tình trạng đổi. PV02/PV04 thể hiện gián đoạn do công việc hoặc thiếu dữ kiện. Gửi/xóa có hậu quả.
+- Tác động → hàm ý thiết kế
+- Giữ lựa chọn và nội dung khi quay lại; lưu nháp; xem lại trước gửi; xác nhận khi hủy/xóa. Q02/Q03/Q05; O02/O04 → YC02/YC04/YC05.
+- C · CONTEXTS / BỐI CẢNH
+- Vật lý và thời gian
+- Dùng điện thoại ở nhà hoặc trong khoảng nghỉ; phiên ngắn xen kẽ tác vụ khác. Thông tin cần được tìm lại sau thời gian gián đoạn.
+- Xã hội và tổ chức
+- Quyết định chăm sóc có thể cần trao đổi với gia đình; người đăng chịu trách nhiệm cập nhật hồ sơ. Cộng đồng có một loại tài khoản, không tách quyền theo Persona.
+- Tác động → hàm ý thiết kế
+- Hiển thị vị trí tổng quát; cho biết nội dung liên hệ sẽ chia sẻ; trạng thái cần phân biệt đã gửi, được duyệt và gặp mặt. PV01–04 → YC03/YC04.
+- T · TECHNOLOGIES / CÔNG NGHỆ
+- Thiết bị và tương tác
+- Giải pháp hướng đến điện thoại, thao tác chạm và nội dung cuộn dọc. Các tác vụ cần hỗ trợ xem thông tin, nhập dữ liệu, bổ sung ảnh và di chuyển giữa các bước mà không mất ngữ cảnh.
+- Ảnh, bàn phím và kết nối
+- Bàn phím làm giảm vùng nhìn; mạng gián đoạn có thể gây chờ hoặc lỗi. Ảnh cần có hướng dẫn về định dạng, dung lượng và chất lượng; số lượng ảnh sẽ được quyết định sau khi đánh giá nhu cầu và khả năng sử dụng.
+- Tác động → hàm ý thiết kế
+- Nhãn thông tin cần rõ; hành động chính dễ nhận biết; hệ thống phải phản hồi khi chờ, lỗi và thử lại; dữ liệu đã nhập cần được bảo toàn. N4–N5 → YC04–YC06. Việc lưu tệp và truyền ảnh thật nằm ngoài phạm vi đồ án.
+- Đầu ra · PACT Analysis → Design Implications
+- Thông tin cần dễ hiểu và dễ tìm lại; hoạt động dài có thể tiếp tục sau gián đoạn; phản hồi phải cho biết trạng thái và bước tiếp; hành động công bố hoặc xóa cần kiểm soát hậu quả. Các điều kiện này dẫn tới R01–R06, không tạo thêm loại tài khoản.
+- 04
+
+### Editorial 05 — Phân tích rủi ro
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 05
+- Phân tích rủi ro UX
+- Ưu tiên rủi ro theo khả năng và ảnh hưởng; chọn phương pháp theo loại bất định thay vì mức độ phổ biến của framework.
+- Mục tiêu và cách đánh giá
+- Risk-Based Design Method Selection · Khả năng và ảnh hưởng dùng thang Thấp / Vừa / Cao do nhóm đánh giá cho đồ án. Đây là mức ưu tiên phân tích, không phải xác suất đo từ mẫu người tham gia. UCD định hướng trải nghiệm; phương pháp bổ trợ giải quyết từng rủi ro.
+- 1 · Danh mục rủi ro
+- Mã / rủi ro
+- Căn cứ và hệ quả
+- Khả năng
+- Ảnh hưởng
+- RISK01 · Không ai cần sản phẩm
+- Tính năng sẵn có không chứng minh nhu cầu. Nếu giải pháp không hơn cách làm hiện tại, người dùng không có lý do chuyển sang.
+- Vừa
+- Cao
+- RISK02 · Khó sử dụng
+- Q02/Q03; O02: khó tìm lại hoặc sửa lỗi. Hệ quả: đứt quãng hoạt động và tăng thao tác làm lại.
+- Cao
+- RISK03 · Thiếu độ tin cậy
+- PV01/PV04: phải hỏi thêm sức khỏe. Ảnh hoặc mô tả không đủ để xác minh tình trạng thú cưng.
+- Vừa
+- Cao
+- RISK04 · Không đủ thông tin quyết định
+- Q01/Q07; O01: quan tâm ảnh trước rồi tìm điều kiện chăm sóc. Thiếu dữ kiện gây lựa chọn thiếu căn cứ.
+- Cao
+- RISK05 · Bỏ cuộc khi điền đơn
+- Q03; PV02/O02: không xác định được trường lỗi, lo mất dữ liệu sau gián đoạn.
+- Cao
+- Vừa
+- RISK06 · Không hiểu quy trình đăng
+- Q05/Q06; PV04–05: chưa rõ ảnh bìa, bản nháp và bản công bố; có thể đăng hoặc xóa sai.
+- Vừa
+- 2 · Ma trận Khả năng × Ảnh hưởng
+- Hướng đọc: khả năng tăng từ dưới lên; ảnh hưởng tăng từ trái sang phải. Mã rủi ro được giữ nguyên trong cả ba bảng.
+- Khả năng ↑
+- Ảnh hưởng: Thấp
+- Ảnh hưởng: Vừa
+- Ảnh hưởng: Cao →
+- Cao
+- —
+- Ưu tiên thấp
+- RISK05
+- Ưu tiên cao
+- RISK02 · RISK04
+- Ưu tiên cao
+- Vừa
+- —
+- Ưu tiên thấp
+- RISK06
+- Ưu tiên vừa
+- RISK01 · RISK03
+- Ưu tiên cao
+- Thấp
+- —
+- Ưu tiên thấp
+- —
+- Ưu tiên thấp
+- —
+- Ưu tiên thấp
+- 3 · Rủi ro → Phương pháp → Kiểm chứng
+- Rủi ro
+- Phương pháp và lý do
+- Hoạt động đánh giá / đầu ra
+- RISK01 · Nhu cầu
+- Lean UX: kiểm tra giả thuyết giá trị trước khi đầu tư thêm; không suy ra nhu cầu từ số lượng màn hình.
+- So sánh cách tìm/chia sẻ hiện tại với concept PawMatch. Ghi trường hợp giải pháp không tạo thêm giá trị.
+- RISK02 · Usability
+- UCD / Goal-Directed Design: kiểm tra khả năng đạt mục tiêu qua toàn hoạt động.
+- V02: lọc, lưu và tìm lại. Ghi hoàn thành, lỗi và cách phục hồi; không chỉ đếm lượt bấm.
+- RISK03 · Tin cậy
+- Contextual Inquiry / Contextual Design: hiểu cách người đăng tìm và cập nhật dữ kiện trong bối cảnh thực.
+- Quan sát quy trình kiểm tra thông tin; tách nội dung có nguồn, chưa rõ và nhận định cá nhân.
+- RISK04 · Quyết định
+- Goal-Directed Design: xác định yêu cầu từ mục tiêu và scenario chăm sóc.
+- V01: tìm lịch tiêm và điều kiện chăm sóc; giải thích thông tin còn thiếu trước khi quyết định.
+- RISK05 · Biểu mẫu
+- UCD + formative usability test: tìm nguyên nhân lỗi và sửa theo vòng lặp.
+- V04: nhập email không hợp lệ, quay lại phần trước, sửa đúng dữ liệu và kiểm tra những nội dung còn lại.
+- RISK06 · Đăng bài
+- Task analysis + usability test theo hoạt động: kiểm tra liên tục soạn → ảnh → đăng → sửa.
+- V05–V06: tạm lưu nội dung, chọn ảnh đại diện, cập nhật và hủy/xóa; xác định người dùng hiểu trạng thái và hậu quả.
+- Khi khó tiếp cận người dùng
+- Secondary Research + PACT tổng hợp kiến thức nền và bối cảnh sử dụng để hình thành giả thuyết. Quan sát và usability test tiếp tục kiểm tra các yêu cầu có mức rủi ro cao.
+- Đầu ra · Rủi ro ưu tiên và lựa chọn phương pháp
+- Ưu tiên RISK02/RISK04, đồng thời kiểm tra nhu cầu RISK01. YC01–YC06 là các yêu cầu được dẫn xuất từ nghiên cứu; V01–V06 đánh giá mức đáp ứng. Kết quả đánh giá dẫn tới điều chỉnh yêu cầu hoặc giải pháp rồi kiểm tra lại.
+- 05
+
+## PawMatch — 02 Nghiên cứu UX
+
+### Divider 02 — Nghiên cứu UX
+
+- 02
+- CHƯƠNG 02
+- Nghiên cứu UX
+- Từ phương pháp, nhu cầu định lượng đến tình huống định tính: mỗi insight đều có nguồn và mục đích thiết kế.
+- Evidence → Insight → Requirement · Giữ mã truy vết Q / PV / O
+
+### Editorial 06 — Phương pháp thiết kế
+
+- 06
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 06
+- Phương pháp thiết kế
+- So sánh các phương pháp theo mức độ phù hợp với người dùng, tác vụ, bằng chứng và phạm vi đồ án PawMatch.
+- LỰA CHỌN PHƯƠNG PHÁP CHÍNH
+- USER-CENTERED DESIGN  UCD
+- PawMatch chọn UCD làm phương pháp chính vì thiết kế phải xuất phát từ người tìm nhận nuôi và người đăng bài, kiểm chứng qua hành vi thực tế, rồi lặp lại sau mỗi vòng prototype và usability test.
+- VÌ SAO CHỌN UCD
+- 1  PHÙ HỢP BÀI TOÁN
+- PawMatch có hai hành trình với mục tiêu và rủi ro khác nhau. Người dùng cần hiểu dữ kiện chăm sóc, phục hồi sau gián đoạn, nhận biết trạng thái và kiểm soát nội dung. UCD buộc mọi quyết định phải truy về nhu cầu, bối cảnh và khả năng hoàn thành tác vụ.
+- VÌ SAO CHỌN UCD
+- 2  PHÙ HỢP PHẠM VI ĐỒ ÁN
+- Quy trình môn học đi từ nghiên cứu → insight → yêu cầu → thiết kế → prototype → kiểm thử → lặp. UCD phù hợp chuỗi bằng chứng này, đồng thời cho phép nhóm dùng PACT, persona, journey map và usability test như các công cụ hỗ trợ.
+- So sánh với các phương pháp khác
+- SO VỚI
+- Goal-Directed Design  GDD
+- Mạnh: làm rõ mục tiêu, persona, scenario và interaction framework. · Hạn chế: dễ tập trung vào mục tiêu hành vi mà chưa bao quát đầy đủ accessibility, quyền riêng tư và phản hồi qua kiểm thử. · Quyết định: dùng persona, journey và goal model của GDD để hỗ trợ UCD; không chọn làm trục duy nhất.
+- SO VỚI
+- Activity-Centered Design  ACD
+- Mạnh: tối ưu chuỗi hoạt động và hiệu quả của từng task flow. · Hạn chế: nếu chỉ nhìn tác vụ sẽ dễ bỏ qua động cơ, lo lắng và trách nhiệm chăm sóc của người dùng. · Quyết định: dùng ACD để rà ba flow cốt lõi, nhưng UCD giữ vai trò định hướng nhu cầu và tiêu chí thành công.
+- SO VỚI
+- Contextual Design
+- Mạnh: quan sát công việc trong bối cảnh thật, phát hiện tri thức ẩn và gián đoạn thực tế. · Hạn chế: cần tiếp cận hiện trường, thời gian dài và người tham gia ổn định; nhóm chưa có đủ bằng chứng thực địa. · Quyết định: dùng PACT và phỏng vấn sự việc gần nhất để bù một phần, không tuyên bố đã làm contextual inquiry đầy đủ.
+- SO VỚI
+- Lean UX và Agile UX
+- Mạnh: kiểm chứng giả thuyết nhanh, prototype nhỏ và lặp liên tục. · Hạn chế: cần nhịp sản phẩm, dữ liệu liên tục và cộng tác đa chức năng; đồ án học phần có thời lượng, mẫu và phạm vi cố định. · Quyết định: mượn tinh thần build–measure–learn cho các vòng test nhỏ, nhưng vẫn lưu đầy đủ bằng chứng nghiên cứu.
+- SO VỚI
+- Participatory Design
+- Mạnh: người dùng cùng tạo ý tưởng và có tiếng nói trực tiếp trong quyết định thiết kế. · Hạn chế: cần nhóm người tham gia ổn định, nhiều phiên đồng thiết kế và quy trình xử lý bất đồng; khó bảo đảm trong phạm vi môn học. · Quyết định: thu phản hồi và kiểm thử với người dùng, nhưng chưa gọi là participatory design.
+- KẾT LUẬN
+- Kết luận lựa chọn
+- Chọn UCD làm phương pháp chính. · GDD hỗ trợ persona và mục tiêu; PACT phân tích bối cảnh; Double Diamond tổ chức phân kỳ–hội tụ; Lean UX gợi ý vòng lặp nhanh; formative usability test cung cấp bằng chứng để chỉnh sửa. · UCD là khung kết nối các công cụ này thành một quy trình nhất quán.
+- Ma trận quyết định
+- Phương pháp
+- Bám nhu cầu
+- Tối ưu tác vụ
+- Bối cảnh thật
+- Lặp kiểm thử
+- Vai trò trong PawMatch
+- UCD
+- Rất cao
+- Cao
+- Rất cao
+- Phương pháp chính
+- GDD
+- Cao
+- Vừa
+- Bổ trợ persona và goal
+- ACD
+- Thấp–vừa
+- Rất cao
+- Vừa
+- Bổ trợ task flow
+- Contextual Design
+- Cao
+- Rất cao
+- Vừa
+- Chưa đủ nguồn lực thực địa
+- Lean UX
+- Vừa
+- Cao
+- Vừa
+- Rất cao
+- Bổ trợ vòng lặp nhanh
+- Participatory Design
+- Rất cao
+- Vừa
+- Cao
+- Chưa phù hợp phạm vi
+- Cách vận dụng trong PawMatch
+- NGHIÊN CỨU  →  MÔ HÌNH HÓA  →  YÊU CẦU  →  THIẾT KẾ  →  PROTOTYPE  →  KIỂM THỬ  →  LẶP
+- Q/PV/O → persona và journey → YC01–YC06 → sitemap và ba task flow → UI và trạng thái phục hồi → đo hoàn thành, thời gian, SEQ → cập nhật v1 thành v2. Khi kiểm thử bác bỏ giả thuyết, nhóm quay lại yêu cầu hoặc nghiên cứu, không chỉ sửa phần nhìn.
+- Quyết định phương pháp
+- UCD được chọn vì cân bằng ba yêu cầu của PawMatch: hiểu người dùng thật, thiết kế được ba tác vụ có thể kiểm thử và tạo vòng lặp có bằng chứng. Các phương pháp khác được dùng có chọn lọc như công cụ bổ trợ, không được trình bày như những quy trình đã thực hiện đầy đủ.
+
+### Editorial 07 — Nghiên cứu người dùng: Phân tích nhu cầu
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 07
+- Nghiên cứu người dùng: Thống kê khảo sát
+- Tổng hợp câu trả lời của 200 người về tiêu chí chọn thú cưng, thông tin tin cậy và tính năng mong muốn.
+- Mục tiêu, phương pháp và nguồn
+- Nguồn: file XLSX khảo sát PawMatch, 200 câu trả lời đồng ý tham gia. Bảng hỏi gồm 19 câu nội dung về kinh nghiệm, ấn tượng ban đầu, khả năng chăm sóc, độ tin cậy và tính năng mong muốn.
+- 200 / 200
+- 200 người trả lời và đồng ý tham gia. Đây là mẫu khảo sát tự nguyện, không đại diện cho toàn bộ người nhận nuôi.
+- 126 / 40 / 34
+- 126 đang nuôi thú cưng; 40 từng nuôi; 34 chưa từng nuôi. Câu hỏi về tình trạng nuôi hiện tại.
+- 94 / 57 / 38
+- 94 từng nhận nuôi/cứu hộ; 57 đã cân nhắc nhưng chưa nhận; 38 từng hỗ trợ tìm chủ mới; 11 chưa từng cân nhắc.
+- Phân bố lựa chọn theo tám câu hỏi
+- Mã / câu hỏi gốc
+- Số người theo từng phương án (n = 200)
+- Loại dữ liệu
+- Q01 · Bạn chú ý điều gì đầu tiên khi mở bài đăng tìm chủ mới?
+- Ảnh/video 67 · Tuổi/giống 34 · Tính cách 29 · Quy trình 24 · Sức khỏe 24 · Lý do 22
+- Lựa chọn đơn
+- Q02 · Yếu tố nào ảnh hưởng nhất đến quyết định ban đầu?
+- Phù hợp lối sống 62 · Chi phí 46 · Sức khỏe/tính cách 39 · Xác minh 39 · Ngoại hình 10 · Khoảng cách 4
+- Lựa chọn đơn
+- Q03 · Ảnh/video ảnh hưởng đến mong muốn tìm hiểu thêm ở mức nào?
+- Mức 1: 6 · Mức 2: 21 · Mức 3: 53 · Mức 4: 75 · Mức 5: 45
+- Thang 1–5
+- Q04 · Có cân nhắc nhận nuôi thú cưng lớn tuổi nếu phù hợp?
+- Tùy thông tin/khả năng chăm sóc 99 · Có 88 · Không 13
+- Lựa chọn đơn
+- Q05 · Phản ứng với thú cưng có nhu cầu chăm sóc đặc biệt?
+- Cần thêm thông tin 88 · Có thể cân nhắc nếu đáp ứng được 86 · Có lẽ không 26
+- Lựa chọn đơn
+- Q06 · Điều gì giúp tin tưởng bài đăng tìm chủ mới nhất?
+- Lịch sử/lý do 54 · Người đăng xác minh 50 · Sức khỏe 36 · Quy trình 34 · Ảnh/video chân thực 26
+- Lựa chọn đơn
+- Q07 · Điều gì khiến bạn ngần ngại nhất về một hồ sơ?
+- Chưa xác minh 53 · Chưa rõ hành vi 47 · Y tế/chi phí 36 · Điều kiện sống 31 · Khoảng cách 21 · Không ngần ngại 12
+- Lựa chọn đơn
+- Q08 · Tính năng nào giúp đánh giá mức độ phù hợp tốt nhất?
+- Xác minh/lịch sử 55 · Lọc tính cách 49 · Lọc sức khỏe 38 · Gợi ý phù hợp 33 · Liên hệ an toàn 23 · Lọc tuổi 2
+- Lựa chọn đơn
+- Cấu trúc và cách tính
+- Tất cả tỷ lệ dùng mẫu số 200 câu trả lời đồng ý tham gia trong file khảo sát PawMatch. Biểu đồ tóm tắt 8 câu tiêu biểu từ 19 câu nội dung; mỗi nhóm lựa chọn được ghi rõ dưới tiêu đề thanh.
+- Phân bố tám câu trả lời tiêu biểu · n = 200
+- Thang chiều dài: 0–200 người. Mỗi thanh ghi rõ nhóm câu trả lời được gộp và tỷ lệ trên toàn bộ 200 người.
+- Q01 · Chú ý ảnh/video đầu tiên
+- Nhóm: Ảnh/video của thú cưng
+- 67/200 · 33,5%
+- Q02 · Ưu tiên mức phù hợp lối sống
+- Nhóm: Phù hợp gia đình/lối sống
+- 62/200 · 31,0%
+- Q03 · Ảnh/video ảnh hưởng mức 4–5
+- Nhóm: Điểm 4 hoặc 5 trên thang 1–5
+- 120/200 · 60,0%
+- Q04 · Cân nhắc thú cưng lớn tuổi
+- Nhóm: Có / Tùy thông tin, khả năng chăm sóc
+- 187/200 · 93,5%
+- Q05 · Cần thông tin hoặc có thể cân nhắc
+- Nhóm: Cần thêm thông tin / Có thể cân nhắc
+- 174/200 · 87,0%
+- Q06 · Tin lịch sử và lý do tìm chủ
+- Nhóm: Lý do tìm chủ mới và lịch sử thú cưng
+- 54/200 · 27,0%
+- Q07 · Ngại thông tin chưa xác minh
+- Nhóm: Người đăng/thú cưng chưa được xác minh
+- 53/200 · 26,5%
+- Q08 · Muốn xem xác minh và lịch sử
+- Nhóm: Thông tin xác minh và lịch sử thú cưng
+- 55/200 · 27,5%
+- 07
+
+### Editorial 08 — Nghiên cứu người dùng: Tình huống và insight
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 08
+- Nghiên cứu người dùng: Tình huống và insight
+- Contextual Understanding và Insight Synthesis: giải thích vì sao khó khăn xuất hiện, rồi chuyển thành cơ hội thiết kế.
+- Mục tiêu và nguồn
+- Năm tình huống được tổng hợp từ bộ dữ liệu nghiên cứu v2 ở mục 07 và 11. Q là câu trả lời khảo sát, PV là lời kể, O là tình huống quan sát và I là diễn giải. Chuỗi phân tích dẫn từ bằng chứng đến insight, nhu cầu và yêu cầu.
+- T01 · Muốn nhận nuôi nhưng thiếu thông tin
+- Bối cảnh: PV01/S03 · xem hồ sơ trên điện thoại sau giờ làm. · Mục tiêu: Chọn một thú cưng có thể chăm sóc phù hợp. · Hành động và trở ngại: Mở ảnh → lưu hồ sơ → tìm lịch tiêm; khó khăn: dữ kiện cần quyết định chưa được nhận ra từ đầu.
+- 1 · Quan sát
+- O01: mở ảnh và lưu trước khi tìm sức khỏe; khảo sát Q01: 67/200 chú ý ảnh/video đầu tiên, Q02: 62/200 chọn mức phù hợp lối sống.
+- 2 · Diễn giải
+- Ảnh thu hút sự chú ý trước; quyết định sau đó vẫn phụ thuộc thông tin chăm sóc.
+- 3 · Insight
+- I1: trình tự chú ý và dữ kiện ra quyết định khác nhau; thiếu dữ kiện khiến đánh giá bị ngắt.
+- 4 · Cơ hội
+- YC01 / N1: nhóm sức khỏe, ghi rõ thông tin chưa biết. V01: tìm lịch tiêm và nhận diện điều kiện chăm sóc.
+- Hướng đọc: Quan sát → Diễn giải → Insight → Cơ hội. Các bước có vai trò khác nhau, không dùng thay cho nhau.
+- T02 · Đăng tìm người nhận nuôi
+- Bối cảnh: PV04/S23 · soạn bài giữa công việc; còn phải hỏi lịch tiêm. · Mục tiêu: Công bố một bài đầy đủ mà không mất phần đang soạn. · Hành động và trở ngại: Chọn ảnh → nhập thông tin → dừng để hỏi thêm; khó khăn: chưa rõ cách giữ nội dung và ảnh bìa.
+- 1 · Quan sát
+- O04: tìm cách lưu trước khi bổ sung dữ kiện; Q05 và Q06 trong bảng hỏi PawMatch không hỏi trực tiếp về soạn nháp hoặc ảnh đại diện.
+- 2 · Diễn giải
+- Thông tin và ảnh không được chuẩn bị cùng lúc; công bố là điểm cần kiểm tra lại.
+- 3 · Insight
+- I5: hoạt động soạn có gián đoạn nên quyền kiểm soát phải kéo dài qua lưu, xem trước và công bố.
+- 4 · Cơ hội
+- YC05 / N5: cần tiếp tục nội dung dang dở, quản lý ảnh và kiểm tra trước công bố. V05: tạm dừng, tiếp tục và rà soát nội dung trước khi đăng.
+- Hướng đọc: Quan sát → Diễn giải → Insight → Cơ hội. Các bước có vai trò khác nhau, không dùng thay cho nhau.
+- T03 · Cân nhắc điều kiện chăm sóc
+- Bối cảnh: PV01/S03 và PV03/S17 · đối chiếu lịch làm, căn hộ và ý kiến gia đình. · Mục tiêu: Hiểu việc chăm sóc có phù hợp đời sống hiện tại không. · Hành động và trở ngại: Xem thời gian cần chăm sóc → đối chiếu hoàn cảnh → hỏi thêm; khó khăn: ảnh đẹp không trả lời điều kiện sống.
+- 1 · Quan sát
+- Q02: 62/200 chọn phù hợp gia đình/lối sống là yếu tố quyết định ban đầu; PV01 nêu giờ làm/căn hộ; PV03 cùng gia đình cân nhắc.
+- 2 · Diễn giải
+- Sự phù hợp là quan hệ giữa yêu cầu của thú cưng và điều kiện người nhận, không chỉ sở thích hình ảnh.
+- 3 · Insight
+- I1: cần tiêu chí cụ thể để tự cân nhắc; không dùng một điểm số thay cho lý do.
+- 4 · Cơ hội
+- YC01 / N1: năng lượng, điều kiện sống và ghi chú nguồn. V01: giải thích một điều kiện phù hợp hoặc còn thiếu.
+- Hướng đọc: Quan sát → Diễn giải → Insight → Cơ hội. Các bước có vai trò khác nhau, không dùng thay cho nhau.
+- T04 · Không biết trạng thái đơn
+- Bối cảnh: PV03/S17 · chờ sau khi gửi yêu cầu. · Mục tiêu: Biết nên chờ, bổ sung hay liên hệ người đăng. · Hành động và trở ngại: Đọc thông báo → mở lại → tìm người liên hệ; khó khăn: chưa rõ ý nghĩa của ‘đã gửi’.
+- 1 · Quan sát
+- O03: đọc lại để tìm bước tiếp; câu hỏi khảo sát không đo trực tiếp cách hiểu trạng thái đơn.
+- 2 · Diễn giải
+- Xác nhận thao tác chỉ nói hệ thống nhận được gì, chưa nói tiến trình đang ở đâu.
+- 3 · Insight
+- I3: phản hồi cần nối trạng thái hiện tại với hành động tiếp theo; đây là Gulf of Evaluation.
+- 4 · Cơ hội
+- YC03 / N3: timeline, Contact Poster, Meeting Requested. V03: phân biệt gửi, duyệt và lịch hẹn.
+- Hướng đọc: Quan sát → Diễn giải → Insight → Cơ hội. Các bước có vai trò khác nhau, không dùng thay cho nhau.
+- T05 · Sửa lỗi sau gián đoạn
+- Bối cảnh: PV02/S09 · điền đơn trong khoảng nghỉ giữa ca. · Mục tiêu: Hoàn thành đơn chính xác mà không phải nhập lại phần đã xong. · Hành động và trở ngại: Quay lại form → thấy lỗi → cuộn lên tìm; khó khăn: không xác định được trường cần sửa.
+- 1 · Quan sát
+- O02: kiểm tra đầu form và dữ liệu cũ; bảng hỏi khảo sát không đo trực tiếp việc định vị và sửa lỗi biểu mẫu.
+- 2 · Diễn giải
+- Gián đoạn làm giảm ngữ cảnh; lỗi chung buộc người điền dò lại toàn bộ câu trả lời.
+- 3 · Insight
+- I4: cần định vị lỗi và giữ dữ liệu để tiếp tục; đây là Gulf of Execution.
+- 4 · Cơ hội
+- YC04 / N4: cần chỉ rõ lỗi, giữ nội dung hợp lệ và cho phép sửa đúng phần. V04: sửa email, quay lại và đối chiếu toàn bộ thông tin.
+- Hướng đọc: Quan sát → Diễn giải → Insight → Cơ hội. Các bước có vai trò khác nhau, không dùng thay cho nhau.
+- Affinity · gom chủ đề theo nguyên nhân
+- Ra quyết định
+- T01 + T03 → I1 / N1 · Đủ dữ kiện chăm sóc. · Q08 (55/200) + PV01 → I2 / N2 · Xem lịch sử để đánh giá mức phù hợp.
+- Hoàn thành hoạt động
+- T04 → I3 / N3 · Không rõ kết quả và bước tiếp. · T05 → I4 / N4 · Không biết sửa ở đâu.
+- Kiểm soát nội dung
+- T02 + PV05/O05 → I5 / N5 · Soạn ngắt quãng; cần nhận biết nội dung công bố có phản ánh đúng thay đổi. · YC05–YC06: tiếp tục, kiểm tra, cập nhật và gỡ nội dung an toàn.
+- Ma trận ưu tiên pain point
+- Chủ đề
+- Bằng chứng hiện có
+- Ảnh hưởng tác vụ / ưu tiên
+- Dữ kiện chăm sóc · I1
+- Q02: 62/200; Q04: 187/200; PV01/PV03
+- Quyết định phù hợp và trách nhiệm chăm sóc → Cao
+- Đánh giá mức phù hợp · I2
+- Q02: 62/200; Q08: 55/200; PV01
+- Đánh giá mức phù hợp ngoài ảnh → Vừa
+- Hiểu trạng thái · giả thuyết
+- PV03/O03; khảo sát không đo trực tiếp trạng thái đơn
+- Nhầm đã gửi/được duyệt/gặp mặt → Cao
+- Phục hồi form · giả thuyết
+- PV02/O02; khảo sát không đo trực tiếp việc sửa form
+- Chặn hoàn thành hoặc làm lại → Cao
+- Kiểm soát bài · giả thuyết
+- PV04–05/O04–05; khảo sát không đo trực tiếp việc soạn bài
+- Mất nội dung hoặc công bố sai → Cao
+- Đầu ra · Insights và Design Opportunities
+- I1–I5 giải thích nguyên nhân, N1–N5 nêu nhu cầu, YC01–YC06 là lựa chọn thiết kế và V01–V06 là kịch bản đánh giá. Ưu tiên là nhận định thiết kế dựa mức ảnh hưởng, không phải thứ hạng thống kê thị trường.
+- 08
+
+## PawMatch — 03 Hiểu người dùng
+
+### Divider 03 — Hiểu người dùng
+
+- 03
+- CHƯƠNG 03
+- Hiểu người dùng
+- Chuyển dữ liệu thành câu chuyện, phát biểu vấn đề và mô hình hành vi có thể dùng để ra quyết định.
+- Evidence → Insight → Requirement · Giữ mã truy vết Q / PV / O
+
+### Editorial 09 — Câu chuyện người dùng
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 09
+- Câu chuyện người dùng
+- 12 câu chuyện người dùng được rút ra từ insight I1–I5 và nhu cầu N1–N5. Chúng mô tả kết quả người dùng cần đạt trước khi xác định giải pháp giao diện.
+- Khám phá
+- Mã
+- User Story
+- Nguồn → Yêu cầu → Kiểm chứng
+- US01
+- Là một thành viên cộng đồng, tôi muốn lọc theo loài, tuổi và vị trí, để tìm thú cưng phù hợp nhanh hơn.
+- I2 · N2 → YC02 · V02
+- US02
+- Là một thành viên cộng đồng, tôi muốn xem ảnh, sức khỏe, tính cách và nhu cầu chăm sóc, để cân nhắc sự phù hợp trước khi liên hệ.
+- I1 · N1 → YC01 · V01
+- US03
+- Là một thành viên cộng đồng, tôi muốn lưu và bỏ lưu thú cưng, để so sánh các lựa chọn mà không phải tìm lại.
+- I2 · N2 → YC02 · V02
+- Nhận nuôi
+- Mã
+- User Story
+- Nguồn → Yêu cầu → Kiểm chứng
+- US04
+- Là một thành viên cộng đồng, tôi muốn điền đơn theo hai bước với nhãn bắt buộc rõ ràng, để biết mình cần cung cấp thông tin gì.
+- I4 · N4 → YC04 · V04
+- US05
+- Là một thành viên cộng đồng, tôi muốn xem lại và sửa từng phần của đơn, để gửi đúng thông tin về điều kiện chăm sóc.
+- I4 · N4 → YC04 · V04
+- US06
+- Là một thành viên cộng đồng, tôi muốn biết trạng thái đơn và bước liên hệ tiếp theo, để không nhầm đã gửi đơn với đã nhận nuôi.
+- I3–I4 · N3–N4 → YC03–YC04 · V03–V04
+- Chia sẻ
+- Mã
+- User Story
+- Nguồn → Yêu cầu → Kiểm chứng
+- US07
+- Là một thành viên cộng đồng, tôi muốn chọn mục đích bài đăng và điền thông tin thú cưng theo nhóm, để người xem hiểu rõ nội dung tôi chia sẻ.
+- I5 · N5 → YC05 · V05
+- US08
+- Là một thành viên cộng đồng, tôi muốn thêm tối đa 6 ảnh và chọn ảnh bìa, để giới thiệu thú cưng rõ ràng, dễ nhận biết.
+- I1, I5 · N1, N5 → YC01, YC05 · V01, V05
+- US09
+- Là một thành viên cộng đồng, tôi muốn xem trước bài và quay lại sửa ảnh hoặc nội dung, để kiểm tra đầy đủ trước khi xuất bản.
+- I5 · N5 → YC05 · V05
+- Quản lý nội dung
+- Mã
+- User Story
+- Nguồn → Yêu cầu → Kiểm chứng
+- US10
+- Là một thành viên cộng đồng, tôi muốn lưu nháp khi chưa hoàn tất, để tiếp tục chỉnh sửa mà không mất nội dung đã nhập.
+- I5 · N5 → YC05–YC06 · V05–V06
+- US11
+- Là một thành viên cộng đồng, tôi muốn chỉnh sửa bài đã đăng và thấy thông tin cập nhật, để bài luôn phản ánh tình trạng hiện tại.
+- I5 · N5 → YC06 · V06
+- US12
+- Là một thành viên cộng đồng, tôi muốn xác nhận trước khi xóa và có phản hồi sau xóa, để tránh loại bỏ bài do chạm nhầm.
+- I5 · N5 → YC06 · V06
+- Tiêu chí chấp nhận chung
+- Thấy rõ trạng thái sau hành động; quay lại được mà không mất dữ liệu mẫu; lỗi có cách sửa; các hành động xóa hoặc bỏ thay đổi có xác nhận.
+- 09
+
+### Editorial 10 — Phát biểu vấn đề
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 10
+- Phát biểu vấn đề
+- Vấn đề trung tâm · 5W1H
+- Trong bối cảnh thông tin nhận nuôi và chia sẻ thú cưng còn phân tán, người tìm nhận nuôi (P-A) và người đăng/chia sẻ thú cưng (P-B) cần trải nghiệm di động xuyên suốt cho các tác vụ khám phá/lưu, gửi/theo dõi đơn và tạo/quản lý bài. PawMatch cần làm rõ tiêu chí, trạng thái, giữ dữ liệu khi gián đoạn, hỗ trợ quản lý ảnh, xem trước và xác nhận kết quả.
+- P-A · Người cân nhắc nhận nuôi
+- P-A cần lọc và đánh giá mức độ phù hợp, lưu lựa chọn, hoàn tất đơn mà không mất dữ liệu và theo dõi đúng trạng thái sau khi gửi.
+- P-B · Người chia sẻ thú cưng
+- P-B cần tạo bài qua nhiều lần, quản lý nhiều ảnh và ảnh bìa, xem trước nội dung, rồi kiểm tra chắc chắn bản sửa hoặc thao tác gỡ đã được áp dụng.
+- 5W1H
+- Câu hỏi định hướng
+- Câu trả lời cho PawMatch
+- WHO
+- Ai cần hoàn thành tác vụ?
+- P-A — người cân nhắc nhận nuôi; P-B — người đăng và quản lý bài.
+- WHAT
+- Họ đang gặp vấn đề gì?
+- Ba luồng cốt lõi thiếu tính liên tục, phản hồi và khả năng phục hồi.
+- WHERE
+- Vấn đề xuất hiện ở đâu?
+- Trên điện thoại, giữa danh sách, hồ sơ, biểu mẫu, thư viện ảnh và trang quản lý.
+- WHEN
+- Khi nào vấn đề nghiêm trọng nhất?
+- Trước, trong và sau mỗi tác vụ; nhất là khi bị gián đoạn hoặc quay lại sửa.
+- WHY
+- Vì sao cần giải quyết?
+- Thiếu rõ ràng khiến người dùng bỏ dở, gửi sai, chọn nhầm ảnh hoặc hiểu sai trạng thái.
+- HOW
+- PawMatch định hướng xử lý thế nào?
+- Bộ lọc và hồ sơ rõ; form giữ dữ liệu; quản lý ảnh bìa; xem trước; xác nhận và timeline trạng thái.
+- Làm thế nào để…
+- …P-A có thể lọc, đánh giá, gửi đơn và theo dõi trạng thái mà không mất dữ liệu hoặc hiểu sai bước tiếp theo?
+- Làm thế nào để…
+- …P-B có thể tạo bài, quản lý nhiều ảnh, xem trước và xác nhận bản sửa đã được lưu?
+- Cách đánh giá hướng giải quyết
+- Đánh giá bằng tỷ lệ hoàn thành, thời gian, lỗi và SEQ của ba task. Thành công khi người dùng tìm đúng thông tin, phục hồi được sau gián đoạn, chọn đúng ảnh bìa, sửa được dữ liệu và phân biệt rõ trạng thái gửi, duyệt, lưu hoặc cập nhật.
+- 10
+
+### Editorial 11 — Phỏng vấn người dùng
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 11
+- Phỏng vấn người dùng
+- Phỏng vấn bán cấu trúc để hiểu sự việc cụ thể, động cơ và cách xử lý khó khăn; tổng hợp lời kể thành chủ đề có nguồn.
+- Mục tiêu và phạm vi
+- Hiểu quyết định chăm sóc, gián đoạn khi điền đơn và quyền kiểm soát bài đăng. PV01–PV05 là năm bản ghi phỏng vấn bán cấu trúc. Hình thức: trực tuyến qua Google Meet. Người phỏng vấn: Lê Trung Phong và Hồ Duy Hải.
+- Tiêu chí hồ sơ
+- Ba hồ sơ tìm nhận nuôi, hai hồ sơ đăng/chia sẻ; có khác biệt về kinh nghiệm và bối cảnh gián đoạn. Chọn từ S03, S09, S17, S23, S28 để đào sâu mẫu hành vi, không nhằm suy rộng tỷ lệ.
+- Kịch bản và cách hỏi
+- Giới thiệu mục tiêu → xin phép ghi chép → hỏi bối cảnh → kể một sự việc gần nhất → đào sâu nguyên nhân → tóm tắt để xác nhận. Mỗi lượt một câu hỏi; cho thời gian im lặng, không giải thích hộ.
+- Interview Guide
+- Loại câu hỏi
+- Câu hỏi mở
+- Đào sâu theo câu trả lời
+- Mở đầu / bối cảnh
+- Hãy kể lần gần nhất bạn tìm nhận nuôi hoặc đăng bài thú cưng.
+- Bạn ở đâu khi thực hiện?
+- Hành vi tìm thông tin
+- Bạn bắt đầu từ nguồn nào trong lần đó?
+- Sau đó bạn chuyển sang đâu?
+- Critical incident
+- Hãy kể một lúc bạn không có đủ thông tin để quyết định.
+- Bạn đã làm gì tại thời điểm đó?
+- Biểu mẫu / phục hồi
+- Kể lần gần nhất bạn gặp lỗi khi điền một biểu mẫu.
+- Bạn xác định chỗ cần sửa bằng cách nào?
+- Chuẩn bị ảnh
+- Bạn đã chọn ảnh đầu tiên của bài gần nhất như thế nào?
+- Điều gì khiến bạn giữ hoặc bỏ bức ảnh đó?
+- Gián đoạn
+- Hãy kể một lần bạn dừng việc soạn bài giữa chừng.
+- Khi quay lại, điều gì xảy ra với nội dung?
+- Trạng thái
+- Sau lần gửi yêu cầu gần nhất, bạn đã làm gì tiếp theo?
+- Bạn hiểu thông báo nhận được như thế nào?
+- Laddering / kết thúc
+- Điều đó quan trọng với bạn ở điểm nào?
+- Nếu cần: điều gì khiến vấn đề đó ảnh hưởng đến quyết định? Không ép hỏi ‘vì sao’ năm lần.
+- PV01 · Tuấn
+- Tuấn, 19 tuổi · Phỏng vấn trực tuyến qua Google Meet · 23/09/2026
+- Bạn xem gì đầu tiên trong lần tìm thú cưng gần nhất?
+- “Tôi nói sức khỏe là điều quan trọng nhất, nhưng thường mở bài có ảnh khiến tôi chú ý.”
+- Kể lại lúc bạn thiếu thông tin cần thiết.
+- “Tôi đã lưu bài rồi mới nhận ra chưa biết lịch tiêm và thời gian cần chăm sóc.”
+- Điều gì khiến bạn quay lại kiểm tra?
+- “Tôi cần biết có phù hợp với giờ làm và căn hộ không.”
+- O01 · Tình huống
+- Trong tình huống được ghi nhận, người tham gia mở ảnh trước, lưu hồ sơ rồi mới tìm lịch tiêm.
+- Mã chủ đề · I1 / I2
+- Lời kể PV và tình huống O được lưu thành hai lớp nguồn riêng để phân biệt phát biểu với hành vi.
+- PV02 · P-A
+- P-A, 20 tuổi · Phỏng vấn trực tuyến qua Google Meet · 23/09/2026
+- Hãy kể lần điền biểu mẫu gần nhất bị gián đoạn.
+- “Tôi đang điền thì phải quay lại làm việc; lúc trở lại không rõ thông tin còn hay mất.”
+- Bạn đã làm gì khi thấy lỗi?
+- “Tôi nhìn đầu trang nhưng không biết câu trả lời nào cần sửa.”
+- Điều gì khiến bạn tiếp tục?
+- “Biết chính xác lỗi ở trường nào và không phải nhập lại phần đã xong.”
+- O02 · Tình huống
+- Trong tình huống được ghi nhận, người tham gia quay lên đầu biểu mẫu sau thông báo lỗi chung và kiểm tra lại dữ liệu đã nhập.
+- Mã chủ đề · I4
+- Lời kể PV và tình huống O được lưu thành hai lớp nguồn riêng để phân biệt phát biểu với hành vi.
+- PV03 · Hưng
+- Hưng, 20 tuổi · Phỏng vấn trực tuyến qua Google Meet · 23/09/2026
+- Sau lần gửi yêu cầu gần nhất, bạn hiểu thông báo như thế nào?
+- “Tôi thấy đã gửi nhưng không biết có cần chờ hay liên hệ ngay.”
+- Bạn đã làm gì tiếp theo?
+- “Tôi mở lại thông báo và tìm tên người phụ trách.”
+- Điều gì cần rõ trước khi sắp xếp gặp?
+- “Tôi cần biết đơn được duyệt chưa và người đăng đã đồng ý thời gian gặp chưa.”
+- O03 · Tình huống
+- Trong tình huống được ghi nhận, người tham gia đọc lại thông báo đã gửi để tìm người liên hệ và bước tiếp theo.
+- Mã chủ đề · I3 / I1
+- Lời kể PV và tình huống O được lưu thành hai lớp nguồn riêng để phân biệt phát biểu với hành vi.
+- PV04 · P-B
+- P-B, 21 tuổi · Phỏng vấn trực tuyến qua Google Meet · 25/09/2026
+- Bạn chuẩn bị bài đăng gần nhất như thế nào?
+- “Tôi chọn vài ảnh, viết đặc điểm và kiểm tra sức khỏe trước khi đăng.”
+- Kể lại một lần bạn phải dừng giữa chừng.
+- “Tôi cần hỏi thêm lịch tiêm nên chưa đăng; tôi muốn giữ lại phần đã viết.”
+- Bạn quyết định chọn ảnh đại diện như thế nào?
+- “Tôi so sánh ảnh thấy rõ mặt và toàn thân nhưng chưa biết ảnh nào sẽ lên đầu.”
+- O04 · Tình huống
+- Trong tình huống được ghi nhận, người tham gia dừng bài để bổ sung lịch tiêm, tìm cách lưu nội dung và kiểm tra ảnh đại diện.
+- Mã chủ đề · I5 / I1
+- Lời kể PV và tình huống O được lưu thành hai lớp nguồn riêng để phân biệt phát biểu với hành vi.
+- PV05 · Thành
+- Thành, 22 tuổi · Phỏng vấn trực tuyến qua Google Meet · 25/09/2026
+- Kể lại một lần bạn sửa bài sau khi đăng.
+- “Tôi nhận ra ảnh đầu không rõ và phần tuổi ghi chưa đúng.”
+- Bạn kiểm tra việc sửa bằng cách nào?
+- “Tôi mở lại bài công khai để xem ảnh và thông tin đã đổi chưa.”
+- Điều gì làm bạn ngập ngừng khi quản lý bài?
+- “Tôi sợ bấm xóa nhầm bài khi chỉ muốn thay một ảnh.”
+- O05 · Tình huống
+- Trong tình huống được ghi nhận, người tham gia sửa ảnh và tuổi, sau đó mở bài đã đăng để đối chiếu; họ ngập ngừng trước thao tác xóa.
+- Mã chủ đề · I5 / I2
+- Lời kể PV và tình huống O được lưu thành hai lớp nguồn riêng để phân biệt phát biểu với hành vi.
+- Thematic Coding / Affinity
+- Nguồn
+- Mã và nhóm ý nghĩa
+- Insight / giả thuyết
+- PV01 / O01; PV03
+- Ảnh thu hút → thiếu sức khỏe → đối chiếu điều kiện
+- I1: chú ý ban đầu khác dữ kiện quyết định; H1: nhóm thông tin hỗ trợ đối chiếu.
+- PV01 / O01; Q02/Q08
+- Lưu lựa chọn → tìm lại → nhiều nguồn
+- I2: cần duy trì dấu vết giữa các phiên tìm kiếm.
+- PV03 / O03
+- Đã gửi → chưa rõ chờ hay liên hệ
+- I3: trạng thái cần có ý nghĩa và bước tiếp.
+- PV02 / O02
+- Gián đoạn → lỗi chung → kiểm tra lại dữ liệu
+- I4: lỗi không định vị làm tăng công tìm và sửa.
+- PV04–05 / O04–05
+- Soạn ngắt quãng → kiểm tra ảnh → đối chiếu bài sau sửa
+- I5: quyền kiểm soát phải liên tục trước và sau công bố.
+- Đầu ra · Interview Themes và Hypotheses
+- PV/O → I1–I5 → N1–N5. Dữ liệu này hỗ trợ xây Empathy Map, Persona và Journey ở mục 12–14. V01–V06 là kế hoạch đánh giá giả thuyết; không dùng năm hồ sơ để kết luận định lượng chắc chắn. Kịch bản đánh giá giải pháp được tách khỏi phỏng vấn kể lại sự việc.
+- 11
+
+## PawMatch — 04 Thiết kế trải nghiệm
+
+### Divider 04 — Thiết kế trải nghiệm
+
+- 04
+- CHƯƠNG 04
+- Thiết kế trải nghiệm
+- Theo dõi quyết định theo thời gian, đối chiếu cảm xúc và biến cơ hội thành các luồng có thể kiểm thử.
+- Journey → Empathy → Persona → Flow · Mỗi lớp trả lời một câu hỏi khác nhau
+
+### Editorial 12 — Hành trình người dùng
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 12
+- Hành trình người dùng
+- Hai hành trình theo giai đoạn; cảm xúc được tổng hợp định tính từ PV/O và đối chiếu với insight nghiên cứu.
+- A · P-A tìm và ứng tuyển nhận nuôi
+- Mục tiêu của P-A
+- Tìm một thú cưng phù hợp, hiểu điều kiện chăm sóc, gửi đơn chính xác và theo dõi bước tiếp theo.
+- Hành trình chính của P-A · Làn Cơ hội được nhấn mạnh
+- Giai đoạn
+- 01 Khám phá
+- 02 Đánh giá
+- 03 Điền đơn
+- 04 Xem lại & gửi
+- 05 Theo dõi
+- Mục tiêu
+- Tìm thú cưng phù hợp
+- Hiểu nhu cầu chăm sóc
+- Cung cấp thông tin phù hợp
+- Gửi đơn chính xác
+- Biết trạng thái và bước kế tiếp
+- Hành động
+- Xem các nguồn thú cưng; tìm theo tiêu chí; ghi lại lựa chọn cần cân nhắc
+- Đọc hồ sơ sức khỏe, điều kiện sống và nhu cầu chăm sóc
+- Điền bước 1–2; sửa lỗi trường bắt buộc
+- Đối chiếu câu trả lời; chỉnh sửa thông tin; xác nhận gửi
+- Tra cứu trạng thái; đọc tiến trình; liên hệ người đăng khi cần
+- Suy nghĩ
+- “Có thú cưng nào hợp với mình?”
+- “Mình có đáp ứng nhu cầu của Luna?”
+- “Cần điền gì để đơn đầy đủ?”
+- “Mọi thông tin đã đúng chưa?”
+- “Đơn đang ở đâu và tiếp theo là gì?”
+- Cảm xúc (định tính)
+- Hứng thú
+- Phân vân
+- Lo thiếu thông tin
+- Yên tâm hơn
+- Chờ phản hồi
+- Điểm chạm
+- Nguồn cộng đồng; danh sách hồ sơ thú cưng
+- Hồ sơ thú cưng; người đăng; thông tin chăm sóc
+- Quy trình cung cấp thông tin ứng tuyển
+- Bản tổng hợp thông tin; xác nhận đã gửi
+- Kênh theo dõi tiến trình và liên hệ
+- Khó khăn
+- Nhiều lựa chọn; bộ lọc khó nhận biết
+- Thông tin chăm sóc cần dễ so sánh
+- Lỗi biểu mẫu dễ làm mất mạch nhập
+- Chưa rõ đơn đã gửi thành công chưa
+- Dễ hiểu nhầm được duyệt là đã nhận thú cưng
+- CƠ HỘI CỦA · P-A
+- YC02 · bộ lọc và kết quả rõ ràng
+- YC01 · tiêu chí chăm sóc có giải thích
+- YC04 · báo lỗi tại trường, giữ dữ liệu
+- YC04 · cho phép xem lại và phản hồi rõ sau khi gửi
+- YC03 · timeline và bước liên hệ rõ ràng
+- Đường cảm xúc · P-A
+- Diễn biến cảm xúc theo từng giai đoạn là tổng hợp định tính từ PV/O, không phải thang điểm đo.
+- 01 Khám phá · hứng thú
+- 02 Đánh giá · phân vân
+- 03 Điền đơn · lo thiếu thông tin
+- 04 Xem lại & gửi · yên tâm hơn
+- 05 Theo dõi · chờ phản hồi
+- Yêu cầu rút ra từ hành trình A
+- Điểm trũng nằm ở đánh giá và điền đơn: ưu tiên thông tin sức khỏe/điều kiện nuôi dễ đọc, lỗi biểu mẫu tại đúng trường và giữ câu trả lời khi quay lại. Nguồn: O01–O03; quyết định YC01–YC04.
+- 12
+
+### Editorial 13 — Bản đồ thấu cảm
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 13
+- Bản đồ thấu cảm
+- Empathy Mapping: lời nói, suy nghĩ, hành vi và cảm xúc được đối chiếu để nhận ra nhu cầu và khoảng chênh giữa nói và làm.
+- Mục tiêu và nguồn
+- Nguồn: bộ nghiên cứu PawMatch v2, Q/PV/O ở mục 07 và 11. Says trích lời PV; Does tổng hợp tình huống O; Thinks và Feels được diễn giải từ dữ liệu.
+- A · Người tìm nhận nuôi
+- SAYS · Lời nói
+- “Tôi cần biết có phù hợp với giờ làm và căn hộ không.” — PV01 · “Tôi thấy đã gửi nhưng không biết có cần chờ hay liên hệ ngay.” — PV03
+- THINKS · Suy nghĩ
+- Cân nhắc liệu lịch sinh hoạt đáp ứng được nhu cầu chăm sóc; muốn hiểu điều gì xảy ra sau khi gửi. Diễn giải từ PV01/PV03.
+- DOES · Hành vi
+- O01: mở ảnh, lưu hồ sơ rồi tìm lịch tiêm. · O02: quay lên đầu form để tìm lỗi. · O03: đọc lại thông báo để tìm bước tiếp.
+- FEELS · Cảm xúc
+- Hứng thú khi xem ảnh, phân vân khi thiếu dữ kiện; bối rối khi không định vị được lỗi; lo lắng lúc chờ. Căn cứ tình huống O01–O03.
+- Pains → Gains
+- Pain: thiếu dữ kiện để đối chiếu chăm sóc và mức phù hợp. · Gain: thấy tính cách, sức khỏe, lịch sử và trạng thái xác minh. · Khảo sát Q02, Q04–08 gợi ý hướng thiết kế; phần form cần kiểm thử riêng.
+- B · Người đăng bài chia sẻ
+- SAYS · Lời nói
+- “Tôi cần hỏi thêm lịch tiêm nên chưa đăng; tôi muốn giữ lại phần đã viết.” — PV04 · “Tôi mở lại bài công khai để xem ảnh và thông tin đã đổi chưa.” — PV05
+- THINKS · Suy nghĩ
+- Muốn thông tin công bố phản ánh đúng dữ kiện đã kiểm tra; cân nhắc hậu quả của lưu, công bố và xóa. Diễn giải từ PV04–05.
+- DOES · Hành vi
+- O04: dừng để hỏi lịch tiêm, tìm cách lưu và kiểm tra ảnh bìa. · O05: sửa ảnh/tuổi, mở bản công bố để đối chiếu, ngập ngừng trước xóa.
+- FEELS · Cảm xúc
+- Thận trọng trước công bố; lo mất nội dung khi dừng; chưa yên tâm đến khi thấy bản đã sửa. Diễn giải theo O04–O05.
+- Pains → Gains
+- Pain: soạn ngắt quãng, ảnh đại diện không rõ, chưa chắc thay đổi đã được ghi nhận. · Gain: tiếp tục nội dung, kiểm tra trước công bố và chủ động cập nhật. · Đây là giả thuyết thiết kế; XLSX chưa khảo sát trực tiếp tác vụ đăng bài.
+- Say–Do · khoảng chênh cần giải thích
+- Lời nói
+- Hành vi
+- Diễn giải và quyết định
+- PV01: sức khỏe là điều quan trọng nhất.
+- O01: mở ảnh và lưu trước, sau đó tìm lịch tiêm.
+- Thứ tự chú ý khác tiêu chí quyết định. Không kết luận người dùng không quan tâm sức khỏe. YC01: dữ kiện chăm sóc dễ tìm cạnh ảnh.
+- PV05: muốn cập nhật bài đúng thông tin.
+- O05: mở lại bản công bố để kiểm tra sau sửa.
+- Phản hồi lưu cần khớp nội dung đã công bố. YC06 / V06: đối chiếu bản sửa sau lưu.
+- Đầu ra · Empathy Map và Behavioral Tensions
+- Nguồn cho Persona P-A/P-B và Journey A/B. V01, V03, V04, V06 dùng để kiểm tra các yêu cầu tại điểm đứt gãy; việc đã mô tả một trạng thái không được xem là bằng chứng về hiệu quả.
+- 13
+
+### Editorial 14 — Chân dung người dùng / P-A
+
+- PRIMARY PERSONA · P-A
+- Khang
+- Tìm nhận nuôi có cân nhắc
+- Persona tổng hợp từ PV01–PV03/O01–O03.
+- 20 tuổi
+- Sinh viên
+- Sống tại căn hộ
+- Khang dùng điện thoại để xem và lưu hồ sơ thú cưng. Anh thường cân nhắc giữa lịch làm việc, điều kiện căn hộ và nhu cầu chăm sóc; khi bị gián đoạn, Khang cần tìm lại đúng ngữ cảnh để tiếp tục.
+- “Tôi cần biết có phù hợp với giờ làm và căn hộ không.”
+- 01 · BỐI CẢNH & HÀNH VI
+- Một quyết định cần được cân nhắc qua nhiều lần xem
+- • Ảnh thu hút sự chú ý trước, sau đó P-A kiểm tra sức khỏe và thời gian chăm sóc. · • Lưu hồ sơ để đối chiếu và quay lại sau khi bị gián đoạn. · • Khi gặp lỗi, P-A tìm đúng phần cần sửa và đọc lại trạng thái để hiểu bước tiếp.
+- 02 · GOALS & MOTIVATIONS
+- Rõ ràng, chủ động và yên tâm
+- End Goal — Chọn thú cưng phù hợp điều kiện sống và gửi yêu cầu chính xác. · Life Goal — Chăm sóc thú cưng có trách nhiệm. · Động lực — Ra quyết định có căn cứ, không chỉ dựa vào hình ảnh hoặc mô tả ngắn.
+- 03 · PAIN POINTS & CHALLENGES
+- Thông tin thiếu và phản hồi khó diễn giải
+- Thiếu lịch tiêm hoặc điều kiện chăm sóc · Mất dấu lựa chọn đã xem · Lỗi biểu mẫu không chỉ rõ trường · Thông báo sau gửi chưa cho biết bước tiếp theo
+- 04 · NEEDS & EXPECTATIONS
+- Dữ kiện đủ, tiến trình minh bạch, tác vụ có thể phục hồi
+- N1 — Thông tin sức khỏe và điều kiện chăm sóc rõ ràng. · N2 — Bộ lọc và danh sách lưu giúp tìm lại lựa chọn. · N3 — Trạng thái đơn và bước liên hệ dễ hiểu. · N4 — Lỗi đúng vị trí, dữ liệu hợp lệ được giữ lại.
+- DESIGN OPPORTUNITIES · YC01–YC04
+- 01
+- Hồ sơ thú cưng có cấu trúc và ghi rõ dữ kiện chưa biết.
+- 02
+- Lọc, lưu và tìm lại lựa chọn mà không mất ngữ cảnh.
+- 03
+- Form hai bước, lỗi tại trường và dữ liệu được bảo toàn.
+- 04
+- Timeline trạng thái với bước tiếp theo rõ ràng.
+- 14
+
+### Editorial 14B — Chân dung người dùng / P-B
+
+- SECONDARY PERSONA · P-B
+- Châu
+- Chia sẻ và duy trì bài đầy đủ
+- Persona tổng hợp từ PV04–PV05/O04–O05.
+- 22 tuổi
+- Đăng/chia sẻ bài
+- Tìm người nhận nuôi
+- Châu dùng điện thoại để chọn ảnh và soạn nội dung. Có thể dừng để hỏi thêm thông tin, giữ bản nháp rồi mở lại bài công bố để kiểm tra sau khi cập nhật.
+- “Tôi cần hỏi thêm lịch tiêm nên chưa đăng; tôi muốn giữ lại phần đã viết.”
+- 01 · BỐI CẢNH & HÀNH VI
+- Nội dung được chuẩn bị và kiểm tra qua nhiều thời điểm
+- • Chuẩn bị dữ kiện và ảnh ở nhiều thời điểm; có thể dừng để hỏi thêm. · • So sánh ảnh bìa, xem trước và kiểm tra lại bản đã công bố. · • Thận trọng trước khi xóa hoặc thay đổi nội dung.
+- 02 · GOALS & MOTIVATIONS
+- Kiểm soát nội dung trước và sau công bố
+- End Goal — Cập nhật bài đúng tình trạng. · Life Goal — Chia sẻ có trách nhiệm. · Động lực — Giúp người xem hiểu đúng thú cưng và yên tâm về nội dung sẽ công bố.
+- 03 · PAIN POINTS & CHALLENGES
+- Thiếu dữ kiện và trạng thái lưu chưa rõ
+- Thiếu dữ kiện · Sợ mất phần đã soạn · Không rõ ảnh bìa · Không chắc thay đổi đã lưu · Ngập ngừng trước thao tác xóa
+- 04 · NEEDS & EXPECTATIONS
+- Quyền kiểm soát rõ trước và sau khi đăng
+- N5 — Tiếp tục nội dung sau gián đoạn. · N5 — Rà soát ảnh bìa và xem trước trước khi đăng. · N5 — Nhận biết nháp, bản đã đăng và kết quả cập nhật. · N5 — Cập nhật hoặc hủy với xác nhận an toàn.
+- DESIGN OPPORTUNITIES · YC05–YC06
+- 01
+- Giữ bản nháp và tiếp tục mà không mất nội dung.
+- 02
+- Rà soát ảnh bìa, media và bản xem trước.
+- 03
+- Cập nhật bài đã đăng với trạng thái lưu rõ ràng.
+- 04
+- Xác nhận trước khi xóa và hỗ trợ hủy an toàn.
+- 14B
+
+### Editorial 15 — Luồng tác vụ
+
+- PAWMATCH / TÀI LIỆU NGHIÊN CỨU UI/UX / MỤC 15
+- Luồng tác vụ · 3 prototype
+- Ba tác vụ chính được tách riêng để kiểm thử độc lập; prototype tổng thể vẫn được giữ nguyên để trải nghiệm toàn bộ sản phẩm.
+- 15
+- Cấu trúc kiểm thử
+- Mỗi prototype có một điểm bắt đầu, một mục tiêu hoàn thành và các trạng thái phục hồi cần thiết. Ba luồng bên dưới tương ứng trực tiếp với ba user flow trong sitemap.
+- Mở prototype tổng thể  ↗
+- TASK 01 / DISCOVER & SAVE
+- Khám phá và lưu thú cưng phù hợp
+- Mở prototype riêng  ↗
+- Là người muốn nhận nuôi, P-A muốn tìm kiếm, lọc, xem hồ sơ và lưu thú cưng phù hợp để có thể cân nhắc trước khi gửi đơn.
+- 1
+- Trang chủ
+- 05 · Home
+- →
+- 2
+- Khám phá
+- 06 · Swipe / Explore
+- →
+- 3
+- Tìm & lọc
+- 07–07C · Search / Filter
+- →
+- 4
+- Xem hồ sơ
+- 08 · Pet Detail
+- →
+- 5
+- Lưu yêu thích
+- 09 · Favorites
+- Nhánh và phản hồi trong quá trình khám phá
+- Không có kết quả → điều chỉnh bộ lọc hoặc từ khóa để mở rộng kết quả.
+- Bỏ lưu / đổi lựa chọn → cập nhật Favorites và quay lại hồ sơ hoặc danh sách.
+- Đích kiểm thử: 09 · Favorites  •  14 màn hình đại diện
+- TASK 02 / APPLY & TRACK
+- Gửi và theo dõi đơn nhận nuôi
+- Mở prototype riêng  ↗
+- Sau khi chọn thú cưng, P-A muốn hoàn tất thông tin, kiểm tra đơn, gửi yêu cầu và theo dõi trạng thái để biết bước tiếp theo.
+- 1
+- Hồ sơ
+- 08 · Pet Detail
+- →
+- 2
+- Cá nhân
+- 10 · Personal Info
+- →
+- 3
+- Chăm sóc
+- 11 · Care Info
+- →
+- 4
+- Kiểm tra
+- 12 · Review
+- →
+- 5
+- Kết quả
+- 13 · Submit Result
+- →
+- 6
+- Theo dõi
+- 14 · Applications
+- Nhánh phục hồi và trạng thái đơn
+- Thiếu hoặc sai dữ liệu → báo lỗi tại trường; Edit từ Review → quay đúng phần cần sửa.
+- Gửi thất bại → Retry / Back to Review; Approved hoặc Rejected → liên hệ, đặt lịch hoặc xem giải thích.
+- Đích kiểm thử: 14 · My Applications  •  25 màn hình đại diện
+- TASK 03 / CREATE & MANAGE
+- Tạo, xuất bản và quản lý bài đăng
+- Mở prototype riêng  ↗
+- Là người đăng tin, P-B muốn nhập thông tin, thêm ảnh, xem trước, xuất bản và quản lý bài để tìm mái ấm phù hợp cho thú cưng.
+- 1
+- Tạo bài
+- 15 · Create Post
+- →
+- 2
+- Thêm ảnh
+- 16 · Photos
+- →
+- 3
+- Xem trước
+- 17 · Preview
+- →
+- 4
+- Xuất bản
+- 17B · Publishing
+- →
+- 5
+- Thành công
+- 17A/17C · Published
+- →
+- 6
+- Quản lý
+- 18 · My Posts
+- Nhánh phục hồi và quản lý nội dung
+- Thiếu thông tin / lỗi ảnh / quá 6 ảnh → sửa, tải lại hoặc bỏ ảnh; rời luồng → lưu nháp hoặc tiếp tục chỉnh.
+- Từ Preview → sửa thông tin hoặc ảnh; tại My Posts → Edit, Save, Discard hoặc xác nhận Delete.
+- Đích kiểm thử: 18 · My Posts  •  26 màn hình đại diện
+- Nguyên tắc sử dụng
+- Dùng ba prototype riêng khi kiểm thử từng task; dùng prototype tổng thể để đánh giá khả năng chuyển đổi giữa các khu vực. Các trạng thái và dữ liệu bám theo kịch bản kiểm thử và nội dung báo cáo.
+
+## PawMatch — 05 Kiểm chứng & bàn giao
+
+### Divider 05 — Kiểm chứng & bàn giao
+
+- 05
+- CHƯƠNG 05
+- Kiểm chứng & bàn giao
+- Kết nối kiến trúc, ý tưởng, accessibility, testing và iteration để biến thiết kế thành hồ sơ có thể đánh giá.
+- Số liệu đã đối chiếu · Trạng thái được mô tả rõ · Tất cả liên kết có thể truy vết
+
+### Editorial 16 — Kiến trúc thông tin
+
+- 16
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 16
+- Kiến trúc thông tin
+- Nguyên tắc tổ chức
+- Một tài khoản phục vụ khám phá, nhận nuôi và chia sẻ. Mã x.0 là nhóm chức năng; x.y là màn hình; x.y.z là trạng thái hoặc nhánh con.
+- SITEMAP PHÂN CẤP
+- Mã IA đứng trước; mã frame UI gốc đặt trong ngoặc.
+- 1.0  Điểm vào và tài khoản · 1.1  Khởi động · 1.1.1  Splash  (01) · 1.1.2  Onboarding  (02) · 1.2  Xác thực · 1.2.1  Login  (03) · 1.2.2  Sign up  (04) · 2.0  Khám phá thú cưng · 2.1  Home / Explore  (05) · 2.2  Swipe Explore  (06) · 2.3  Search và Filter  (07) · 2.3.1  Applied filters  (07A) · 2.3.2  No results  (07B) · 2.4  Pet detail  (08) · 2.5  Favorites  (09)
+- 3.0  Nhận nuôi và theo dõi · 3.1  Applicant information  (10) · 3.2  Care information  (11) · 3.3  Review và Submit  (12) · 3.4  Submission result  (13) · 3.5  My Applications  (14) · 3.5.1  Contact poster  (14F) · 3.5.2  Arrange meeting  (14G–14H) · 4.0  Chia sẻ và quản lý bài · 4.1  Create Post  (15) · 4.2  Add Photos  (16) · 4.3  Preview / Publish  (17) · 4.4  My Posts  (18) · 4.4.1  Edit Post  (18D–18H) · 4.4.2  Delete Post  (18B–18C) · 5.0  Phản hồi và tài khoản · 5.1  Notifications  (19) · 5.2  Profile  (20)
+- USER FLOW 1  KHÁM PHÁ VÀ LƯU
+- 2.1 → 2.2 → 2.3 → 2.4 → 2.5
+- Tìm theo tiêu chí, xem hồ sơ và xác nhận thú cưng đã được lưu. Các nhánh 2.3.1–2.3.2 kiểm tra bộ lọc và trạng thái không có kết quả.
+- USER FLOW 2  GỬI VÀ THEO DÕI ĐƠN
+- 2.4 → 3.1 → 3.2 → 3.3 → 3.4 → 3.5
+- Điền đơn, sửa lỗi, xem lại, gửi và đọc bước tiếp theo. Nhánh 3.5.1–3.5.2 hỗ trợ liên hệ và hẹn gặp.
+- USER FLOW 3  TẠO VÀ QUẢN LÝ BÀI
+- 4.1 → 4.2 → 4.3 → 4.4 → 4.4.1 / 4.4.2
+- Tạo nội dung, thêm ảnh, xem trước, công bố rồi chỉnh sửa hoặc xóa có xác nhận.
+
+### Editorial 17 — Competitive audit · HMW · Ideation
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 17
+- Competitive audit · How Might We · Ideation
+- Tổng hợp competitive audit, ba câu How Might We, kết quả Crazy 8, Dot Voting và các phương án được chọn để phát triển giao diện.
+- Bằng chứng lên ý tưởng
+- Audit nguồn công khai ngày 30/09/2026 xác định 2 đối thủ trực tiếp và 1 đối thủ gián tiếp. Kết quả được đối chiếu với nhu cầu của hai persona và khoảng trống PawMatch khai thác.
+- PetMatch Việt Nam · Trực tiếp
+- Mạnh: tập trung vào nhận nuôi, có hồ sơ thú cưng và kết nối trực tiếp. · Yếu với persona: độ đầy đủ của sức khỏe và nhu cầu chăm sóc còn phụ thuộc từng hồ sơ. · Nguồn: petmatch.vn/en.
+- Pawssion Project · Trực tiếp
+- Mạnh: quy trình nhận nuôi rõ gồm biểu mẫu, phỏng vấn và gặp tại shelter. · Yếu với persona: phụ thuộc tổ chức và địa điểm; người ở xa khó tiếp cận. · Nguồn: pawssionproject.org.ph/faqs.
+- Chợ Tốt / nhóm rao vặt · Gián tiếp
+- Mạnh: mô hình tin đăng quen thuộc, nhiều lựa chọn và dễ liên hệ. · Yếu với persona: thông tin thiếu nhất quán; người dùng phải tự kiểm tra sức khỏe, điều kiện bàn giao và độ tin cậy. · Nguồn: chotot.com.
+- Khoảng trống nhóm khai thác
+- Một trải nghiệm tập trung để xem hồ sơ chăm sóc có cấu trúc, lọc và lưu lựa chọn, hoàn tất đơn theo bước, theo dõi trạng thái và quản lý bài đăng minh bạch.
+- Cơ hội 01 · Khám phá phù hợp
+- Làm thế nào để người trẻ nhanh chóng tìm và đánh giá thú cưng phù hợp với điều kiện sống, thời gian và khả năng chăm sóc trước khi liên hệ?
+- Cơ hội 02 · Nộp và theo dõi đơn
+- Làm thế nào để người dùng hoàn tất đơn theo từng bước, rà soát thông tin và luôn biết trạng thái cùng hành động tiếp theo?
+- Cơ hội 03 · Tạo và quản lý bài
+- Làm thế nào để người đăng tạo hồ sơ đáng tin cậy, quản lý ảnh và bản nháp, xem trước rồi cập nhật bài sau khi công bố?
+- Phương án A · Hồ sơ có cấu trúc
+- Nhóm sức khỏe, tính cách, điều kiện chăm sóc; chọn vì trực tiếp đáp ứng I1/N1/YC01.
+- Phương án B · Lưu và so sánh
+- Favorites + bộ lọc đang áp dụng; chọn vì đáp ứng I2/N2/YC02.
+- Phương án C · Form có phục hồi
+- Hai bước, lỗi tại trường, review trước gửi và timeline; chọn vì I3–I4/YC03–04.
+- Quyết định sau hội tụ
+- Giữ A+B+C và nhánh Draft → Preview → Publish. Dot Voting gồm 25 phiếu của 5 thành viên, hội tụ thành 8 nhóm được chọn và 3 solution sketch; các phương án được truy vết sang màn hình và task flow tương ứng.
+- 17
+
+### Editorial 18 — Hệ thống thiết kế và liên kết
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 18
+- Hệ thống thiết kế và liên kết
+- Tóm tắt design system đã có trên Project và cung cấp liên kết trực tiếp tới artifact thay vì lặp lại toàn bộ thư viện.
+- Nền tảng
+- 4 variable collections; primitive và semantic colors; thang spacing/radius; 13 text styles. Font tài liệu: Manrope + Inter.
+- Thành phần
+- 141 component/component set và 1.269 instance trong page Project; bao phủ controls, forms, cards, navigation, upload và recovery.
+- 01 · Color & Accessibility →
+- 02 · Typography & Geometry →
+- 03 · Actions & Chips →
+- 04 · Forms & Validation →
+- 05 · Pet Discovery Cards →
+- Reusable Components →
+- Native Component Library →
+- Nguồn và giấy phép
+- Font: Inter, Manrope, Roboto — SIL OFL 1.1; SF Pro — Apple Design Resources License. Icon: Material Symbols — Apache 2.0; Lucide — ISC/MIT. Ảnh: 8 ảnh raster dùng trong UI và persona.
+- 18
+
+### Editorial 19 — Ba task flow và màn hình tiêu biểu
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 19
+- Ba task flow và màn hình tiêu biểu
+- Tách ba nhiệm vụ có thể kiểm thử độc lập và nối trực tiếp sang các frame giao diện tương ứng.
+- TASK 1 · Khám phá và lưu
+- User story: tìm thú cưng phù hợp và lưu để so sánh. · 05 Home → 06 Explore → 07 Search/Filter → 08 Pet detail → 09 Favorites. · Tiêu chí: tìm được dữ kiện chăm sóc và kiểm tra lựa chọn đã lưu.
+- TASK 2 · Gửi và theo dõi đơn
+- User story: hoàn thành đơn, sửa lỗi, kiểm tra và hiểu trạng thái. · 08 Detail → 10–11 Form → 12 Review → 13 Result → 14 Applications. · Tiêu chí: gửi một lần, không mất dữ liệu, tìm được bước tiếp.
+- TASK 3 · Tạo và quản lý bài
+- User story: tạo bài đầy đủ, chọn ảnh bìa, xem trước, đăng và cập nhật. · 15 Create → 16 Photos → 17 Preview/Publish → 18 My Posts/Edit. · Tiêu chí: phân biệt nháp/công bố và xác nhận thay đổi.
+- Mở màn hình bắt đầu Task 1 — 05 Home / Explore →
+- Mở màn hình bắt đầu Task 2 — 08 Pet detail →
+- Mở màn hình bắt đầu Task 3 — 15 Create Post →
+- Màn hình tiêu biểu
+- 05 · Home / Explore
+- Quyết định: ưu tiên điểm vào khám phá và truy cập nhanh theo nhu cầu. · Căn cứ: I2/N2/YC02; recognition over recall. · Người thiết kế: Nhóm PawMatch.
+- 08 · Pet detail
+- Quyết định: nhóm sức khỏe, tính cách và điều kiện chăm sóc trước CTA. · Căn cứ: I1/N1/YC01; information hierarchy. · Người thiết kế: Nhóm PawMatch.
+- 12 · Review Application
+- Quyết định: cho phép đối chiếu và quay lại sửa trước khi gửi. · Căn cứ: I4/YC04; error prevention và user control. · Người thiết kế: Nhóm PawMatch.
+- 14 · My Applications
+- Quyết định: timeline và bước tiếp theo tách khỏi kết quả nhận nuôi. · Căn cứ: I3/YC03; visibility of system status. · Người thiết kế: Nhóm PawMatch.
+- 15 · Create Post
+- Quyết định: nhãn bắt buộc, lưu nháp và tiến trình nội dung–ảnh–review. · Căn cứ: I5/YC05–06; progressive disclosure. · Người thiết kế: Nhóm PawMatch.
+- PROTOTYPE ĐÃ HOÀN THIỆN
+- Ba task có starting point riêng, bao phủ các nhánh lỗi/phục hồi và có URL prototype độc lập. Prototype tổng thể dùng để kiểm tra chuyển đổi giữa khám phá, gửi đơn, theo dõi và tạo bài.
+- 19
+
+### Editorial 20 — Accessibility và đạo đức thiết kế
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 20
+- Accessibility và đạo đức thiết kế
+- Tổng hợp tiêu chí cần kiểm tra ở cấp giao diện, nội dung và dữ liệu cộng đồng.
+- Tương phản
+- Mục tiêu WCAG AA: 4.5:1 cho chữ thường; 3:1 cho chữ lớn và control có ý nghĩa. Không dùng màu nhạt làm dấu hiệu tương tác duy nhất.
+- Tương tác chạm
+- Vùng chạm mục tiêu tối thiểu 44×44; trạng thái focus/pressed/disabled rõ; thứ tự đọc và điều hướng bám theo trình tự tác vụ.
+- Lỗi và trạng thái
+- Thông báo lỗi gắn đúng trường, có hướng sửa; loading ngăn gửi lặp; success không được diễn đạt như đã được chấp thuận nhận nuôi.
+- Ngôn ngữ hòa nhập
+- Dùng nhãn dễ hiểu, không đổ lỗi; thông tin giới tính, giống và sức khỏe được trình bày trung lập; hỗ trợ giá trị “không rõ/chưa biết”.
+- Quyền riêng tư
+- Chỉ hiển thị vị trí tổng quát trước khi hai bên đồng ý liên hệ; tránh lộ số điện thoại/địa chỉ trong bài công khai.
+- Phúc lợi động vật
+- Không tối ưu chỉ cho tốc độ “match”; giữ dữ kiện chăm sóc, sức khỏe và bước trao đổi trước quyết định.
+- Điều chỉnh đã áp dụng
+- Tăng độ tương phản chữ phụ và viền; kết hợp màu với chữ/biểu tượng; vùng chạm chính khoảng 48 px; lỗi hiển thị tại trường; giữ dữ liệu khi quay lại; review trước gửi và xác nhận trước thao tác phá hủy.
+- Mở board Color & Accessibility →
+- Tiêu chí kiểm tra
+- WCAG 1.4.1, 1.4.3, 1.4.11, 2.5.8, 3.3.1 và 3.3.2 · Nielsen Error Prevention và User Control · Privacy by Design · Inclusive/Universal Design.
+- 20
+
+### Editorial 21 — Kiểm thử khả dụng
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 21
+- Kiểm thử khả dụng
+- Hai vòng kiểm thử đã hoàn tất; số liệu v1 → v2 được đối chiếu theo tỷ lệ hoàn thành, thời gian và SEQ.
+- VÒNG 1 · Kiểm thử chéo
+- Thời gian: Buổi 9, khoảng 15–20 phút/người · Người tham gia: 5 thành viên Nhóm 2 · Mục tiêu: phát hiện lỗi luồng, nội dung, trạng thái và prototype.
+- VÒNG 2 · Người dùng mục tiêu
+- Thời gian: 05/10/2026, khoảng 20–25 phút/người · Người tham gia: 5 người dùng mục tiêu, mã hóa U1–U5 · Mục tiêu: đo khả năng hoàn thành ba task và nguyên nhân vấp.
+- Kịch bản chung
+- Giới thiệu và đồng ý tham gia → đưa bối cảnh, không hướng dẫn thao tác → think-aloud → quan sát điểm dừng/lỗi → hỏi SEQ sau từng task → phỏng vấn ngắn sau phiên. Không dùng dữ liệu cá nhân thật trong prototype.
+- TASK 1
+- Tìm một thú cưng phù hợp với căn hộ, kiểm tra dữ kiện chăm sóc và lưu lựa chọn. · Đo: hoàn thành, thời gian, lỗi, SEQ.
+- TASK 2
+- Điền đơn nhận nuôi, sửa dữ liệu còn thiếu, xem lại, gửi và tìm bước tiếp theo. · Đo: hoàn thành, thời gian, lỗi, SEQ.
+- TASK 3
+- Tạo bài chia sẻ, chọn ảnh bìa, xem trước, công bố rồi cập nhật bài. · Đo: hoàn thành, thời gian, lỗi, SEQ.
+- Bảng số liệu v1 → v2
+- Task 1
+- Hoàn thành v1: 4/5 · Hoàn thành v2: 5/5 · Thời gian TB: 51 → 45 giây · SEQ: 4,4 → 6,1/7
+- Task 2
+- Hoàn thành v1: 3/5 · Hoàn thành v2: 5/5 · Thời gian TB: 55 → 44 giây · SEQ: 3,8 → 5,8/7
+- Task 3
+- Hoàn thành v1: 3/5 · Hoàn thành v2: 5/5 · Thời gian TB: 70 → 48 giây · SEQ: 4,0 → 5,5/7
+- KẾT QUẢ TỔNG HỢP
+- Tỷ lệ hoàn thành tăng từ 66,7% lên 100%; thời gian trung bình giảm từ 58,7 xuống 45,7 giây; SEQ trung bình tăng từ 4,1/7 lên 5,8/7. Task 3 cải thiện thời gian nhiều nhất.
+- 21
+
+### Editorial 22 — Nhật ký lặp và vấn đề chưa xử lý
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 22
+- Nhật ký lặp và vấn đề chưa xử lý
+- Năm điều chỉnh v1 → v2 được tổng hợp từ quan sát, số liệu kiểm thử và đối chiếu heuristic.
+- Cách ghi
+- Mỗi dòng phải có: màn hình/node · trước v1 · sau v2 · bằng chứng quan sát/số liệu · heuristic hoặc nguyên tắc. Không ghi “cảm thấy đẹp hơn” làm bằng chứng.
+- 01 · Đồng bộ tìm kiếm và bộ lọc
+- Trước: trạng thái 07–07C chưa đồng bộ truy vấn và bộ lọc. · Sau: giữ điều kiện, hiển thị bộ lọc đang áp dụng, cho xóa từng mục hoặc Reset. · Bằng chứng: 07, 07A, 07B, 07C v1/v2. · Nguyên tắc: Nielsen H1, H4, H6.
+- 02 · Chuẩn hóa vòng đời Favorites
+- Trước: phản hồi lưu/bỏ lưu rời rạc giữa kết quả, chi tiết và Favorites. · Sau: đồng bộ icon, số lượng, trạng thái rỗng và hành động quay lại khám phá. · Bằng chứng: 08, 09, 09A, 09D v1/v2. · Nguyên tắc: Nielsen H1, H3, H4.
+- 03 · Hoàn thiện lifecycle nhận nuôi
+- Trước: form, review, gửi, theo dõi và liên hệ chưa tạo cảm giác hoàn tất. · Sau: nối liền điền → sửa → review → gửi → theo dõi → liên hệ → hẹn gặp. · Bằng chứng: Task 2 v1/v2; 14H Meeting Request Sent. · Nguyên tắc: Nielsen H1, H2, H3, H7.
+- 04 · Thống nhất phục hồi lỗi
+- Trước: lỗi form, gửi đơn, tải ảnh và chỉnh sửa dùng quy tắc khác nhau. · Sau: lỗi dữ liệu tại trường, lỗi hệ thống bằng banner, giữ dữ liệu hợp lệ và có Retry/Edit/Continue. · Bằng chứng: 10B, 13A, 16E, 18F v1/v2. · Nguyên tắc: Nielsen H4, H5, H9.
+- 05 · Chuẩn hóa lifecycle bài đăng
+- Trước: tạo, nháp, ảnh, preview, sửa và xóa chưa thành một vòng đời rõ. · Sau: create → draft → photos → preview → publish → edit/save/discard/delete. · Bằng chứng: toàn bộ Task 3 v1/v2. · Nguyên tắc: Nielsen H1, H3, H5, H8.
+- Vấn đề chưa xử lý 01
+- Vấn đề: nhánh thương lượng khi lịch gặp bị từ chối hoặc cần đề xuất lại chưa đầy đủ. · Mức nghiêm trọng: 2/4 · Kế hoạch: kiểm thử thêm cách hai bên thống nhất lịch trước khi mở rộng flow.
+- Vấn đề chưa xử lý 02
+- Vấn đề: sắp xếp ảnh phụ thuộc nhấn giữ và kéo, chưa có thao tác thay thế rõ. · Mức nghiêm trọng: 2/4 · Kế hoạch: kiểm thử accessibility; cân nhắc nút trái/phải hoặc menu đổi thứ tự.
+- 22
+
+### Editorial 23 — Tự đánh giá và đóng góp
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 23
+- Tự đánh giá và đóng góp
+- Tách nhận xét về quy trình khỏi ma trận công việc để người đọc kiểm tra trách nhiệm và bằng chứng bàn giao.
+- Điều nhóm làm tốt
+- Phối hợp xuyên suốt nghiên cứu–thiết kế–kiểm thử; hoàn thiện ba flow trong khoảng 40–50 giây; đồng bộ trạng thái lỗi/rỗng và thay đổi giữa prototype lẻ với prototype tổng.
+- Nếu làm lại
+- Chốt phạm vi và quy ước đặt tên sớm; chia tiến độ theo tuần; kiểm thử ngắn từ sớm; chuẩn bị trước tiêu chí đo và dành thời gian dự phòng để rà soát accessibility, liên kết và trình bày.
+- Hồ Duy Hải
+- MSSV: 31241022939 · Vai trò: Nghiên cứu người dùng, thiết kế UI · Phỏng vấn: P1–P3 · Điều phối phiên 1 · Phụ trách: Task 1 · Tổng hợp nghiên cứu, insight và persona.
+- Nguyễn Tuấn Khôi
+- MSSV: 31241020025 · Vai trò: Nghiên cứu UX, xây dựng nội dung · Ghi chép: P1–P2 · Quan sát phiên 1 · Phụ trách: Task 2 form/review/gửi · Journey map, problem statement và HMW.
+- Lê Trung Phong
+- MSSV: 31241021765 · Vai trò: Nhóm trưởng, thiết kế UX/UI · Phỏng vấn: P4–P5 · Điều phối phiên 2 · Phụ trách: UIUX tổng, trạng thái lỗi/rỗng · Chuẩn hóa báo cáo và prototype.
+- Đỗ Sơn Thành
+- MSSV: 31241020790 · Vai trò: Lên ý tưởng, thiết kế UI · Ghi chép: P3–P4 · Quan sát phiên 2 · Phụ trách: Task 3 · Competitive audit, Crazy 8, Dot Voting và solution sketch.
+- Nguyễn Minh Thức
+- MSSV: 31241025109 · Vai trò: Prototype, kiểm thử và rà soát chất lượng · Ghi chép: P5 · Tổng hợp hai phiên kiểm thử · Phụ trách: Task 2 theo dõi/chat/hẹn gặp · Heuristic và accessibility.
+- Đối chiếu hoàn tất
+- Vai trò, phỏng vấn, phiên kiểm thử, nhóm màn hình và đóng góp của từng thành viên đã được đối chiếu với báo cáo cuối.
+- 23
+
+### Editorial 24 — Phụ lục và liên kết
+
+- PAWMATCH / PHÂN TÍCH THIẾT KẾ UI/UX / MỤC 24
+- Phụ lục và liên kết
+- Hub liên kết tới persona, journey map, empathy map, task flow, Project UI, design system và các phụ lục bàn giao.
+- Persona — Khang & Châu →
+- Journey Map — hai hành trình →
+- Empathy Map →
+- Task Flow hiện có →
+- Project UI & Design System →
+- Phụ lục 1 · Khai báo AI
+- Figma Agent: chuẩn hóa và kiểm tra hệ thống giao diện — Lê Trung Phong. · ChatGPT/Codex: rà soát heuristic, nhật ký lặp và tự đánh giá — Cả nhóm. · Gemini: chỉnh câu và nội dung tiếng Việt — Hồ Duy Hải, Nguyễn Tuấn Khôi.
+- Phụ lục 2 · Tài nguyên
+- Font: Inter/Manrope/Roboto — SIL OFL 1.1; SF Pro — Apple license. · Icon: Material Symbols — Apache 2.0; Lucide — ISC/MIT. Ảnh: 8 ảnh raster dùng trong UI và persona.
+- Phụ lục 3 · Liên kết bàn giao
+- Board FigJam: UIUX_PawMatch, node 0:1 · File Figma: Projet UI UX, page 352:4591 · Prototype Task 1/2/3: đã hoàn thiện, liên kết tại Phụ lục 3 · Video demo dự phòng: chưa cung cấp.
+- Phụ lục 4 · Kịch bản
+- Interview guide: Phụ lục 4 và Mục 11 · Usability test: ba task, thang đo và kết quả tại Mục 21 · Consent/ghi chú: ẩn danh; chỉ lưu bản ghi khi người tham gia đồng ý.
+- Checklist bàn giao
+- Mã lớp · MSSV · vai trò · ngày nộp · competitor URLs · 3 prototype URLs · số liệu test · 5 iteration · unresolved issues · AI disclosure · nguồn/giấy phép.
+- 24
+
+---
+
+## Phụ lục mở rộng · Đặc tả Đầy đủ Chức năng (`full chức năng.docx`)
+
+- Kiến trúc chức năng đề xuất
+- Lớp
+- Module
+- Lớp trải nghiệm cá nhân
+- Home, lịch, task, reminder, thông báo, tìm kiếm
+- Lớp khám phá campus
+- Sự kiện, CLB, bản đồ, địa điểm, dịch vụ campus
+- Lớp học tập
+- Lịch học, deadline, tiến độ, LMS và hệ thống học vụ
+- Lớp vận hành
+- Quản trị nội dung, phê duyệt, kiểm duyệt, báo cáo và hỗ trợ
+- Lớp nền tảng
+- SSO, đồng bộ dữ liệu, quyền riêng tư, bảo mật, logging và analytics
+- Cách đọc danh mục chức năng
+- Nhãn
+- Ý nghĩa
+- Xác nhận
+- Được nêu trực tiếp trong nội dung nghiên cứu user story journey hoặc task flow
+- Cần thiết
+- Không ghi thành màn hình riêng nhưng cần để luồng đã nêu hoạt động đầy đủ và an toàn
+- Mở rộng
+- Chức năng khả thi có giá trị khi sản phẩm phát triển hoặc có thêm dữ liệu và nguồn lực
+- MVP
+- Phạm vi ưu tiên để kiểm chứng giá trị cốt lõi
+- P2
+- Giai đoạn mở rộng sau khi MVP đạt chỉ số sử dụng
+- P3
+- Giai đoạn nâng cao hoặc phụ thuộc mạnh vào hệ thống trường và vận hành
+- Danh mục chức năng đầy đủ
+- Danh mục dưới đây là phạm vi chức năng sản phẩm theo module. Mỗi mục có nhãn nguồn và giai đoạn để phân biệt nội dung đã được xác nhận trong nghiên cứu với chức năng cần thiết cho vận hành thực tế và chức năng mở rộng.
+- 1 Tài khoản và onboarding
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- A01
+- Đăng nhập SSO trường
+- Đăng nhập bằng tài khoản sinh viên chính thức và nhận vai trò phù hợp
+- Cần thiết
+- MVP
+- A02
+- Đăng nhập email hoặc số điện thoại
+- Phương án dự phòng khi chưa kết nối SSO
+- Mở rộng
+- P2
+- A03
+- Xác minh sinh viên
+- Xác minh mã sinh viên email trường hoặc dữ liệu học vụ
+- Cần thiết
+- MVP
+- A04
+- Onboarding theo mục tiêu
+- Hỏi ưu tiên như deadline lịch học sự kiện hoặc tìm đường
+- Cần thiết
+- MVP
+- A05
+- Chọn khoa năm học và cơ sở
+- Thiết lập ngữ cảnh để cá nhân hóa dữ liệu
+- Cần thiết
+- MVP
+- A06
+- Chọn sở thích
+- Chọn chủ đề CLB sự kiện thể thao học thuật và tình nguyện
+- Xác nhận
+- MVP
+- A07
+- Xin quyền thông báo
+- Giải thích lợi ích và cho phép chọn thời điểm xin quyền
+- Cần thiết
+- MVP
+- A08
+- Xin quyền vị trí
+- Chỉ xin khi mở tính năng bản đồ hoặc chỉ đường
+- Cần thiết
+- MVP
+- A09
+- Nhập lịch hiện có
+- Kết nối Google Calendar Apple Calendar hoặc tệp lịch
+- Xác nhận
+- P2
+- A10
+- Khôi phục và đăng xuất
+- Khôi phục tài khoản quản lý phiên và đăng xuất mọi thiết bị
+- Cần thiết
+- MVP
+- 2 Home và bảng điều khiển trong ngày
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- B01
+- Tóm tắt hôm nay
+- Hiển thị lớp học deadline sự kiện và task theo thứ tự thời gian
+- Xác nhận
+- MVP
+- B02
+- Việc tiếp theo
+- Nêu rõ việc gần nhất thời gian còn lại và hành động phù hợp
+- Cần thiết
+- MVP
+- B03
+- Lịch nhanh
+- Xem các mốc chính của ngày mà không rời Home
+- Xác nhận
+- MVP
+- B04
+- Deadline sắp đến
+- Ưu tiên deadline theo độ khẩn cấp và trạng thái hoàn thành
+- Xác nhận
+- MVP
+- B05
+- Sự kiện phù hợp
+- Gợi ý sự kiện không xung đột lịch và hợp sở thích
+- Xác nhận
+- MVP
+- B06
+- Lối tắt tìm phòng
+- Mở nhanh điều hướng tới phòng học tiếp theo
+- Xác nhận
+- MVP
+- B07
+- Cảnh báo thay đổi
+- Thông báo đổi phòng đổi giờ hủy lớp hoặc hủy sự kiện
+- Cần thiết
+- MVP
+- B08
+- Tùy biến widget
+- Cho phép sắp xếp ẩn hoặc ghim khối thông tin
+- Mở rộng
+- P2
+- B09
+- Chế độ tập trung
+- Giảm nội dung khám phá và chỉ hiển thị việc học quan trọng
+- Mở rộng
+- P2
+- 3 Lịch hợp nhất
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- C01
+- Lịch ngày tuần tháng
+- Chuyển đổi chế độ xem theo nhu cầu lập kế hoạch
+- Xác nhận
+- MVP
+- C02
+- Hợp nhất lịch học deadline và sự kiện
+- Hiển thị các loại mục trên cùng một timeline
+- Xác nhận
+- MVP
+- C03
+- Mã màu theo loại
+- Phân biệt lớp học task cá nhân deadline sự kiện và CLB
+- Cần thiết
+- MVP
+- C04
+- Chi tiết lịch học
+- Môn giảng viên phòng tòa nhà thời gian và ghi chú
+- Cần thiết
+- MVP
+- C05
+- Thêm mục cá nhân
+- Tạo cuộc hẹn thời gian học hoặc hoạt động riêng
+- Xác nhận
+- MVP
+- C06
+- Sửa và xóa mục cá nhân
+- Chỉnh thời gian lặp lại địa điểm ghi chú và reminder
+- Cần thiết
+- MVP
+- C07
+- Lặp theo lịch học
+- Tạo chuỗi lặp theo tuần học và loại trừ ngày nghỉ
+- Cần thiết
+- P2
+- C08
+- Phát hiện xung đột
+- Cảnh báo khi sự kiện hoặc task trùng lịch đã có
+- Xác nhận
+- MVP
+- C09
+- Gợi ý khoảng trống
+- Tìm slot trống để học làm task hoặc tham gia sự kiện
+- Mở rộng
+- P2
+- C10
+- Đồng bộ hai chiều
+- Đồng bộ với Google Apple Outlook Calendar có xử lý xung đột
+- Xác nhận
+- P2
+- C11
+- Nhập tệp ICS
+- Nhập lịch học hoặc sự kiện từ nguồn chuẩn
+- Mở rộng
+- P2
+- C12
+- Chia sẻ lịch chọn lọc
+- Chia sẻ một mục hoặc khoảng thời gian rảnh mà không lộ toàn bộ lịch
+- Mở rộng
+- P2
+- C13
+- Tìm kiếm trong lịch
+- Tìm môn phòng giảng viên hoặc sự kiện theo thời gian
+- Cần thiết
+- P2
+- C14
+- Lịch ngoại tuyến
+- Xem dữ liệu đồng bộ gần nhất khi mất mạng
+- Cần thiết
+- MVP
+- C15
+- Múi giờ và ngày nghỉ
+- Xử lý múi giờ kỳ nghỉ và lịch học bù
+- Cần thiết
+- P2
+- 4 Task deadline và bài tập
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- D01
+- Danh sách task
+- Xem việc theo hôm nay sắp tới quá hạn và đã hoàn thành
+- Xác nhận
+- MVP
+- D02
+- Tạo task nhanh
+- Nhập tên hạn chót môn độ ưu tiên và reminder
+- Xác nhận
+- MVP
+- D03
+- Chi tiết task
+- Mô tả checklist tệp đính kèm liên kết và ghi chú
+- Cần thiết
+- MVP
+- D04
+- Liên kết task với môn
+- Nhóm task theo môn học hoặc dự án
+- Cần thiết
+- MVP
+- D05
+- Checklist phụ
+- Chia assignment lớn thành bước nhỏ
+- Mở rộng
+- P2
+- D06
+- Độ ưu tiên
+- Đánh dấu khẩn cấp quan trọng hoặc bình thường
+- Cần thiết
+- MVP
+- D07
+- Ước lượng thời gian
+- Ghi thời lượng dự kiến để lập lịch thực tế
+- Mở rộng
+- P2
+- D08
+- Đề xuất thời gian làm
+- Đưa task vào khoảng trống trước deadline
+- Mở rộng
+- P2
+- D09
+- Task lặp lại
+- Tạo task theo ngày tuần hoặc chu kỳ học
+- Mở rộng
+- P2
+- D10
+- Đính kèm nguồn
+- Lưu link LMS Drive tài liệu hoặc email liên quan
+- Cần thiết
+- P2
+- D11
+- Đồng bộ deadline LMS
+- Nhập assignment và deadline tự động từ LMS
+- Mở rộng
+- P3
+- D12
+- Thống kê hoàn thành
+- Theo dõi task hoàn thành đúng hạn và quá hạn
+- Mở rộng
+- P2
+- 5 Sự kiện và khám phá
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- E01
+- Event feed
+- Danh sách sự kiện sắp diễn ra theo thời gian và mức liên quan
+- Xác nhận
+- MVP
+- E02
+- Bộ lọc sự kiện
+- Lọc theo thời gian chủ đề CLB địa điểm hình thức và phí
+- Xác nhận
+- MVP
+- E03
+- Tìm kiếm sự kiện
+- Tìm theo tên từ khóa diễn giả đơn vị tổ chức
+- Cần thiết
+- MVP
+- E04
+- Chi tiết sự kiện
+- Mô tả lịch địa điểm đơn vị tổ chức điều kiện và số chỗ
+- Xác nhận
+- MVP
+- E05
+- So sánh với lịch cá nhân
+- Hiển thị xung đột trước khi đăng ký
+- Xác nhận
+- MVP
+- E06
+- Đăng ký sự kiện
+- Đăng ký một chạm hoặc điền trường thông tin cần thiết
+- Xác nhận
+- MVP
+- E07
+- Xác nhận đăng ký
+- Hiển thị trạng thái thành công chờ duyệt hoặc từ chối
+- Cần thiết
+- MVP
+- E08
+- Danh sách chờ
+- Cho phép vào waitlist khi hết chỗ
+- Mở rộng
+- P2
+- E09
+- Hủy đăng ký
+- Hủy và giải phóng chỗ có chính sách rõ ràng
+- Cần thiết
+- MVP
+- E10
+- Thêm vào lịch
+- Tạo mục lịch sau đăng ký
+- Xác nhận
+- MVP
+- E11
+- Reminder trước sự kiện
+- Nhắc theo mốc mặc định hoặc tùy chọn
+- Xác nhận
+- MVP
+- E12
+- Vé hoặc QR check in
+- Cấp vé số hoặc QR để điểm danh
+- Mở rộng
+- P2
+- E13
+- Chỉ đường tới sự kiện
+- Mở bản đồ tại địa điểm và ước tính thời gian đi
+- Xác nhận
+- MVP
+- E14
+- Lưu yêu thích
+- Lưu sự kiện chưa muốn đăng ký
+- Cần thiết
+- MVP
+- E15
+- Chia sẻ sự kiện
+- Chia sẻ deep link hoặc mã QR
+- Mở rộng
+- P2
+- E16
+- Đánh giá sau sự kiện
+- Thu phản hồi nhanh và mức hài lòng
+- Mở rộng
+- P2
+- E17
+- Gợi ý sự kiện liên quan
+- Đề xuất hoạt động tiếp theo sau khi tham gia
+- Xác nhận
+- P2
+- 6 CLB và cộng đồng
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- F01
+- Danh bạ CLB
+- Duyệt CLB theo lĩnh vực khoa và mức độ hoạt động
+- Xác nhận
+- MVP
+- F02
+- Chi tiết CLB
+- Giới thiệu lịch hoạt động kênh liên hệ và sự kiện
+- Cần thiết
+- MVP
+- F03
+- Theo dõi CLB
+- Nhận cập nhật từ CLB đã chọn
+- Xác nhận
+- P2
+- F04
+- Đăng ký quan tâm
+- Gửi thông tin quan tâm hoặc yêu cầu gia nhập
+- Mở rộng
+- P2
+- F05
+- Lịch hoạt động CLB
+- Xem các buổi sinh hoạt và sự kiện liên quan
+- Cần thiết
+- P2
+- F06
+- Thông báo tuyển thành viên
+- Nhận tin tuyển theo sở thích và thời gian
+- Mở rộng
+- P2
+- F07
+- Hồ sơ ban tổ chức
+- Hiển thị đơn vị phụ trách và mức xác minh
+- Cần thiết
+- P2
+- F08
+- Báo cáo nội dung
+- Báo thông tin sai spam hoặc nội dung không phù hợp
+- Cần thiết
+- P2
+- F09
+- Lịch sử tham gia
+- Lưu CLB và hoạt động đã tham gia
+- Mở rộng
+- P3
+- 7 Bản đồ và điều hướng campus
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- G01
+- Bản đồ campus
+- Hiển thị tòa nhà phòng học cổng dịch vụ và tiện ích
+- Xác nhận
+- MVP
+- G02
+- Tìm phòng
+- Tìm theo mã phòng tên tòa nhà hoặc loại dịch vụ
+- Xác nhận
+- MVP
+- G03
+- Chi tiết địa điểm
+- Ảnh giờ mở cửa mô tả tầng và thông tin tiếp cận
+- Cần thiết
+- MVP
+- G04
+- Định vị hiện tại
+- Hiển thị vị trí người dùng khi được cấp quyền
+- Cần thiết
+- MVP
+- G05
+- Chỉ đường ngoài trời
+- Tuyến đi bộ từ vị trí hiện tại tới tòa nhà
+- Xác nhận
+- MVP
+- G06
+- Chỉ đường trong tòa nhà
+- Điều hướng tới tầng và phòng khi có dữ liệu indoor
+- Mở rộng
+- P3
+- G07
+- Thời gian di chuyển
+- Ước tính thời gian và cảnh báo cần rời đi
+- Cần thiết
+- MVP
+- G08
+- Điểm xuất phát từ lịch
+- Mở chỉ đường trực tiếp từ lớp hoặc sự kiện
+- Xác nhận
+- MVP
+- G09
+- Tuyến tiếp cận
+- Lọc lối đi thang máy và đường phù hợp xe lăn
+- Mở rộng
+- P2
+- G10
+- Bản đồ ngoại tuyến
+- Lưu khu vực campus để dùng khi mạng yếu
+- Cần thiết
+- P2
+- G11
+- Báo sai địa điểm
+- Gửi phản hồi vị trí tên phòng hoặc đường đi sai
+- Cần thiết
+- P2
+- G12
+- Tình trạng đóng mở
+- Hiển thị khu vực tạm đóng hoặc thay đổi lối đi
+- Mở rộng
+- P3
+- G13
+- Điểm tập kết khẩn cấp
+- Hiển thị tuyến và hướng dẫn an toàn
+- Mở rộng
+- P3
+- 8 Tiến độ học tập
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- H01
+- Tổng quan tiến độ
+- Hiển thị tín chỉ môn đang học và mục tiêu kỳ
+- Xác nhận
+- P2
+- H02
+- Theo dõi môn học
+- Trạng thái môn lịch và các mốc đánh giá
+- Cần thiết
+- P2
+- H03
+- Tỷ lệ hoàn thành task theo môn
+- Dùng dữ liệu task để phản ánh tiến độ cá nhân
+- Mở rộng
+- P2
+- H04
+- Điểm và kết quả
+- Hiển thị điểm khi có tích hợp học vụ và sự đồng ý
+- Mở rộng
+- P3
+- H05
+- GPA mô phỏng
+- Cho phép nhập thử kết quả để ước lượng GPA
+- Mở rộng
+- P3
+- H06
+- Theo dõi tín chỉ
+- So sánh số tín chỉ đạt với kế hoạch
+- Mở rộng
+- P3
+- H07
+- Cảnh báo học vụ
+- Cảnh báo mốc đăng ký môn hoặc rủi ro thiếu tín chỉ
+- Mở rộng
+- P3
+- H08
+- Mục tiêu cá nhân
+- Đặt mục tiêu học tập và nhịp kiểm tra định kỳ
+- Mở rộng
+- P2
+- H09
+- Biểu đồ xu hướng
+- Hiển thị thay đổi tiến độ theo tuần hoặc học kỳ
+- Mở rộng
+- P2
+- H10
+- Quyền riêng tư học tập
+- Cho phép ẩn dữ liệu nhạy cảm và khóa bằng sinh trắc
+- Cần thiết
+- P3
+- H11
+- Xuất báo cáo cá nhân
+- Xuất tóm tắt tiến độ cho chính người dùng
+- Mở rộng
+- P3
+- 9 Thông báo và reminder
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- I01
+- Trung tâm thông báo
+- Tập hợp thay đổi lịch deadline sự kiện và tin campus
+- Xác nhận
+- MVP
+- I02
+- Reminder theo thời gian
+- Nhắc trước sự kiện deadline hoặc lớp học
+- Xác nhận
+- MVP
+- I03
+- Reminder theo vị trí
+- Nhắc khi tới campus hoặc gần địa điểm liên quan
+- Mở rộng
+- P3
+- I04
+- Tùy chỉnh kênh
+- Chọn push email hoặc in app theo loại thông tin
+- Cần thiết
+- P2
+- I05
+- Giờ yên lặng
+- Không gửi thông báo không khẩn cấp trong khung giờ chọn
+- Cần thiết
+- MVP
+- I06
+- Gom nhóm thông báo
+- Tạo bản tóm tắt để tránh quá tải
+- Cần thiết
+- P2
+- I07
+- Ưu tiên thông báo
+- Phân biệt khẩn cấp thay đổi lịch và gợi ý thông thường
+- Cần thiết
+- MVP
+- I08
+- Đánh dấu đã đọc
+- Đánh dấu từng mục hoặc tất cả
+- Cần thiết
+- MVP
+- I09
+- Lịch sử thông báo
+- Tra cứu thông báo cũ và nguồn phát hành
+- Mở rộng
+- P2
+- 10 Tìm kiếm và cá nhân hóa
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- J01
+- Tìm kiếm toàn cục
+- Tìm lớp phòng sự kiện CLB task và dịch vụ từ một ô
+- Cần thiết
+- MVP
+- J02
+- Gợi ý khi nhập
+- Gợi ý từ khóa và kết quả phổ biến
+- Cần thiết
+- P2
+- J03
+- Lịch sử tìm kiếm
+- Xem xóa hoặc tắt lưu lịch sử
+- Mở rộng
+- P2
+- J04
+- Bộ lọc theo ngữ cảnh
+- Lọc theo loại thời gian khoảng cách và trạng thái
+- Cần thiết
+- MVP
+- J05
+- Gợi ý theo lịch trống
+- Ưu tiên hoạt động không xung đột
+- Xác nhận
+- P2
+- J06
+- Gợi ý theo sở thích
+- Dùng sở thích đã chọn và phản hồi
+- Xác nhận
+- MVP
+- J07
+- Giải thích gợi ý
+- Cho biết vì sao một sự kiện được đề xuất
+- Cần thiết
+- P2
+- J08
+- Điều khiển cá nhân hóa
+- Cho phép chỉnh sở thích ẩn chủ đề và đặt lại dữ liệu
+- Cần thiết
+- P2
+- 11 Dịch vụ campus
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- K01
+- Danh bạ dịch vụ
+- Thư viện phòng y tế hỗ trợ sinh viên căn tin bãi xe và phòng lab
+- Mở rộng
+- P2
+- K02
+- Giờ mở cửa
+- Hiển thị giờ thường ngày ngày lễ và trạng thái hiện tại
+- Cần thiết
+- P2
+- K03
+- Thông tin liên hệ
+- Điện thoại email website và địa điểm
+- Cần thiết
+- P2
+- K04
+- Đặt chỗ
+- Đặt phòng học phòng họp hoặc thiết bị nếu hệ thống cho phép
+- Mở rộng
+- P3
+- K05
+- Hàng đợi dịch vụ
+- Lấy số thứ tự hoặc xem thời gian chờ
+- Mở rộng
+- P3
+- K06
+- Thông báo khẩn cấp
+- Tin chính thức về an toàn thời tiết hoặc thay đổi vận hành
+- Mở rộng
+- P2
+- K07
+- Mất và tìm thấy
+- Đăng và tra cứu đồ thất lạc có kiểm duyệt
+- Mở rộng
+- P3
+- K08
+- FAQ theo dịch vụ
+- Câu hỏi thường gặp có nguồn chính thức
+- Mở rộng
+- P2
+- 12 Chia sẻ và cộng tác
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- L01
+- Chia sẻ sự kiện
+- Gửi liên kết qua ứng dụng nhắn tin hoặc mã QR
+- Cần thiết
+- P2
+- L02
+- Chia sẻ task
+- Gửi task hoặc checklist cho nhóm học tập
+- Mở rộng
+- P2
+- L03
+- Lịch nhóm
+- So sánh thời gian rảnh với quyền riêng tư
+- Mở rộng
+- P3
+- L04
+- Mời bạn tham gia
+- Mời vào sự kiện và theo dõi trạng thái phản hồi
+- Mở rộng
+- P2
+- L05
+- Nhóm học tập
+- Tạo nhóm nhỏ liên kết môn và lịch
+- Mở rộng
+- P3
+- L06
+- Bình luận có kiểm duyệt
+- Trao đổi dưới sự kiện hoặc CLB với báo cáo vi phạm
+- Mở rộng
+- P3
+- L07
+- Deep link
+- Mở đúng màn hình khi người dùng nhận liên kết
+- Cần thiết
+- MVP
+- 13 Hồ sơ cài đặt và khả năng tiếp cận
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- M01
+- Hồ sơ cá nhân
+- Tên ảnh khoa năm học sở thích và thông tin liên hệ tùy chọn
+- Cần thiết
+- MVP
+- M02
+- Quản lý sở thích
+- Cập nhật chủ đề sự kiện CLB và mục tiêu
+- Xác nhận
+- MVP
+- M03
+- Cài đặt thông báo
+- Bật tắt từng loại và đặt thời gian nhắc mặc định
+- Cần thiết
+- MVP
+- M04
+- Cài đặt lịch
+- Ngày bắt đầu tuần múi giờ và nguồn lịch
+- Cần thiết
+- P2
+- M05
+- Ngôn ngữ
+- Hỗ trợ tiếng Việt tiếng Anh và khả năng mở rộng
+- Mở rộng
+- P2
+- M06
+- Dark mode
+- Theo hệ thống hoặc chọn thủ công
+- Mở rộng
+- P2
+- M07
+- Cỡ chữ
+- Hỗ trợ dynamic type và bố cục không vỡ
+- Cần thiết
+- MVP
+- M08
+- Hỗ trợ screen reader
+- Nhãn điều khiển thứ tự focus và thông báo trạng thái
+- Cần thiết
+- MVP
+- M09
+- Tương phản cao
+- Màu sắc và biểu tượng không phụ thuộc chỉ vào màu
+- Cần thiết
+- MVP
+- M10
+- Giảm chuyển động
+- Tắt animation không thiết yếu
+- Cần thiết
+- P2
+- M11
+- Quản lý dữ liệu cá nhân
+- Tải xuống chỉnh sửa và yêu cầu xóa dữ liệu
+- Cần thiết
+- P2
+- 14 Hỗ trợ và phản hồi
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- N01
+- Trung tâm trợ giúp
+- Hướng dẫn theo module và câu hỏi thường gặp
+- Cần thiết
+- MVP
+- N02
+- Gửi phản hồi
+- Gửi góp ý kèm ảnh và ngữ cảnh ứng dụng
+- Cần thiết
+- MVP
+- N03
+- Báo lỗi dữ liệu
+- Báo sai lịch địa điểm sự kiện hoặc thông tin dịch vụ
+- Cần thiết
+- MVP
+- N04
+- Theo dõi yêu cầu
+- Xem trạng thái phản hồi đã gửi
+- Mở rộng
+- P2
+- N05
+- Liên hệ hỗ trợ
+- Chat email hoặc hotline theo giờ phục vụ
+- Mở rộng
+- P2
+- N06
+- Khảo sát ngắn
+- Thu CSAT và usability sau các luồng chính
+- Mở rộng
+- P2
+- 15 Quản trị và vận hành nội dung
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- O01
+- Dashboard quản trị
+- Tổng quan nội dung người dùng lỗi đồng bộ và mức sử dụng
+- Cần thiết
+- MVP
+- O02
+- Quản lý sự kiện
+- Tạo sửa lên lịch hủy và sao chép sự kiện
+- Cần thiết
+- MVP
+- O03
+- Phê duyệt sự kiện
+- Workflow duyệt theo vai trò và lưu lịch sử
+- Cần thiết
+- MVP
+- O04
+- Quản lý CLB
+- Xác minh hồ sơ người quản trị và nội dung CLB
+- Cần thiết
+- P2
+- O05
+- Quản lý địa điểm
+- Cập nhật tòa nhà phòng giờ mở cửa và trạng thái
+- Cần thiết
+- MVP
+- O06
+- Quản lý lịch học
+- Nhập và đồng bộ lịch chính thức theo học kỳ
+- Cần thiết
+- MVP
+- O07
+- Quản lý thông báo
+- Soạn chọn đối tượng lên lịch và thu hồi
+- Cần thiết
+- MVP
+- O08
+- Phân quyền
+- Vai trò quản trị trường khoa CLB hỗ trợ và người xem
+- Cần thiết
+- MVP
+- O09
+- Kiểm duyệt nội dung
+- Xử lý báo cáo spam bình luận và nội dung sai
+- Cần thiết
+- P2
+- O10
+- Quản lý đăng ký
+- Xem danh sách waitlist check in và xuất dữ liệu
+- Cần thiết
+- P2
+- O11
+- Thông báo khẩn cấp
+- Phát tin ưu tiên cao có xác nhận và phạm vi đối tượng
+- Mở rộng
+- P2
+- O12
+- Audit log
+- Lưu ai thay đổi dữ liệu gì và khi nào
+- Cần thiết
+- P2
+- O13
+- Import export
+- CSV ICS API và kiểm tra lỗi trước khi ghi dữ liệu
+- Cần thiết
+- P2
+- O14
+- Quản lý kỳ học
+- Cấu hình học kỳ tuần học ngày nghỉ và lịch bù
+- Cần thiết
+- P2
+- 16 Tích hợp và nền tảng dữ liệu
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- P01
+- Tích hợp SSO
+- SAML OAuth hoặc OpenID Connect với tài khoản trường
+- Cần thiết
+- MVP
+- P02
+- Tích hợp SIS
+- Đọc hồ sơ môn lớp và lịch chính thức theo quyền
+- Mở rộng
+- P3
+- P03
+- Tích hợp LMS
+- Đồng bộ môn assignment deadline và liên kết nội dung
+- Mở rộng
+- P3
+- P04
+- Tích hợp calendar
+- Google Apple Outlook và ICS
+- Xác nhận
+- P2
+- P05
+- Tích hợp bản đồ
+- Nền bản đồ geocoding và routing tùy chính sách trường
+- Cần thiết
+- MVP
+- P06
+- Push notification
+- APNs FCM và hàng đợi gửi tin tin cậy
+- Cần thiết
+- MVP
+- P07
+- Nguồn sự kiện
+- Portal trường khoa và CLB với cơ chế xác minh
+- Cần thiết
+- MVP
+- P08
+- Đồng bộ tăng dần
+- Chỉ tải thay đổi và xử lý trùng lặp
+- Cần thiết
+- P2
+- P09
+- Giải quyết xung đột
+- Quy tắc khi dữ liệu cá nhân và dữ liệu nguồn cùng thay đổi
+- Cần thiết
+- P2
+- P10
+- Cache ngoại tuyến
+- Lưu dữ liệu gần nhất và hàng đợi thao tác khi mất mạng
+- Cần thiết
+- MVP
+- P11
+- API và webhook
+- Kênh chuẩn để đơn vị trường đẩy thay đổi thời gian thực
+- Mở rộng
+- P3
+- 17 Bảo mật quyền riêng tư và độ tin cậy
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- Q01
+- Mã hóa truyền và lưu
+- Bảo vệ dữ liệu nhạy cảm trong quá trình truyền và lưu trữ
+- Cần thiết
+- MVP
+- Q02
+- Quyền theo vai trò
+- Giới hạn dữ liệu và thao tác theo vai trò
+- Cần thiết
+- MVP
+- Q03
+- Quản lý phiên
+- Hết hạn phiên đăng xuất từ xa và phát hiện phiên bất thường
+- Cần thiết
+- MVP
+- Q04
+- Đồng ý và mục đích dữ liệu
+- Giải thích dữ liệu nào được dùng cho tính năng nào
+- Cần thiết
+- MVP
+- Q05
+- Thu thập tối thiểu
+- Chỉ lưu dữ liệu cần thiết cho giá trị đã nêu
+- Cần thiết
+- MVP
+- Q06
+- Xóa tài khoản và dữ liệu
+- Quy trình xác nhận thời gian xử lý và ngoại lệ pháp lý
+- Cần thiết
+- P2
+- Q07
+- Sao lưu và khôi phục
+- Sao lưu có kiểm thử khôi phục
+- Cần thiết
+- P2
+- Q08
+- Giám sát lỗi
+- Theo dõi crash lỗi API và lỗi đồng bộ
+- Cần thiết
+- MVP
+- Q09
+- Trạng thái dịch vụ
+- Thông báo khi hệ thống hoặc nguồn dữ liệu gián đoạn
+- Mở rộng
+- P2
+- Q10
+- Chống spam
+- Rate limit kiểm duyệt và xác minh nguồn
+- Cần thiết
+- P2
+- Q11
+- Lưu giữ dữ liệu
+- Chính sách thời hạn lưu và tự động xóa dữ liệu hết mục đích
+- Cần thiết
+- P3
+- 18 Analytics và chức năng thông minh
+- ID
+- Chức năng
+- Mô tả
+- Phân loại
+- Giai đoạn
+- R01
+- Product analytics
+- Đo funnel từ xem sự kiện đến đăng ký và tham gia
+- Cần thiết
+- MVP
+- R02
+- Chỉ số tìm kiếm
+- Theo dõi truy vấn không có kết quả để cải thiện dữ liệu
+- Cần thiết
+- P2
+- R03
+- Độ tin cậy thông báo
+- Đo gửi thành công mở và tắt thông báo
+- Cần thiết
+- P2
+- R04
+- A B testing
+- Thử nghiệm cách sắp xếp Home hoặc lời nhắc có kiểm soát
+- Mở rộng
+- P3
+- R05
+- Gợi ý ưu tiên
+- Xếp hạng sự kiện dựa trên sở thích lịch trống và khoảng cách
+- Mở rộng
+- P2
+- R06
+- Trợ lý lập kế hoạch
+- Gợi ý lịch làm task nhưng luôn cần người dùng xác nhận
+- Mở rộng
+- P3
+- R07
+- Tóm tắt thông báo
+- Gom tin thành bản tóm tắt trong ngày
+- Mở rộng
+- P3
+- R08
+- Phát hiện dữ liệu bất thường
+- Cảnh báo lịch hoặc địa điểm có thay đổi bất thường
+- Mở rộng
+- P3
+- Phạm vi MVP đề xuất
+- Danh mục toàn bộ gồm 189 chức năng. MVP không nên triển khai tất cả cùng lúc. Phạm vi dưới đây tập trung vào chuỗi giá trị biết hôm nay làm gì, không quên deadline, tìm được sự kiện phù hợp và đến đúng địa điểm.
+- Nhóm
+- Phạm vi
+- Tài khoản
+- SSO hoặc xác minh sinh viên, onboarding, sở thích, quyền thông báo và vị trí
+- Home
+- Tóm tắt hôm nay, việc tiếp theo, deadline, sự kiện phù hợp và cảnh báo thay đổi
+- Lịch
+- Ngày tuần tháng, hợp nhất lịch học deadline sự kiện, thêm mục cá nhân, phát hiện xung đột và ngoại tuyến
+- Task
+- Danh sách, tạo nhanh, chi tiết, liên kết môn, ưu tiên và reminder
+- Sự kiện
+- Feed, lọc, tìm kiếm, chi tiết, kiểm tra lịch, đăng ký, hủy, lưu, thêm lịch và reminder
+- Bản đồ
+- Tìm phòng, chi tiết địa điểm, vị trí, chỉ đường và thời gian di chuyển
+- Thông báo
+- Trung tâm thông báo, ưu tiên, giờ yên lặng và đánh dấu đã đọc
+- Nền tảng
+- Nguồn dữ liệu sự kiện và lịch, push, cache ngoại tuyến, logging lỗi và quyền riêng tư cơ bản
+- Quản trị
+- Quản lý sự kiện, địa điểm, lịch học, thông báo, phê duyệt và phân quyền
+- Luồng MVP cần kiểm chứng
+- Mở ứng dụng và biết việc tiếp theo trong ngày trong vòng 10 giây
+- Tạo một task kèm deadline và reminder trong tối đa 30 giây
+- Tìm một sự kiện phù hợp lịch đăng ký thêm lịch và nhận nhắc
+- Tìm phòng học tiếp theo và mở chỉ đường
+- Nhận thông báo đổi phòng hoặc hủy sự kiện và hiểu hành động cần làm
+- Dùng lịch và bản đồ với dữ liệu gần nhất khi mạng yếu
+- Lộ trình triển khai
+- Giai đoạn
+- Phạm vi
+- Kết quả cần đo
+- Giai đoạn 1 Kiểm chứng
+- Prototype có dữ liệu mẫu; test Home lịch task sự kiện và bản đồ
+- Hoàn thành task nhanh hiểu đúng thông tin và giảm số bước
+- Giai đoạn 2 MVP
+- Ứng dụng di động cùng hệ thống quản trị tối thiểu và nguồn dữ liệu xác minh
+- Retention tần suất xem Home tỷ lệ task đúng hạn và đăng ký sự kiện
+- Giai đoạn 3 Mở rộng
+- Calendar ngoài CLB dịch vụ campus accessibility nâng cao và analytics
+- Tăng độ phủ dữ liệu và tỷ lệ quay lại
+- Giai đoạn 4 Tích hợp sâu
+- SIS LMS indoor map tiến độ học tập và automation
+- Giảm thao tác thủ công và tăng độ chính xác
+- Điều kiện triển khai thực tế
+- Điều kiện
+- Yêu cầu
+- Chủ sở hữu dữ liệu
+- Xác định đơn vị chịu trách nhiệm cho lịch học phòng sự kiện CLB và dịch vụ
+- Độ tươi dữ liệu
+- Mỗi nguồn phải có thời điểm cập nhật SLA và phương án khi đồng bộ thất bại
+- Quyền truy cập
+- Có thỏa thuận và phân quyền rõ ràng với SIS LMS SSO và lịch
+- Vận hành nội dung
+- Có người duyệt sự kiện xử lý báo sai và quản lý thông báo
+- Quyền riêng tư
+- Có chính sách đồng ý tải xuống và xóa dữ liệu; tránh dùng vị trí liên tục nếu không cần
+- Bản đồ
+- Có dữ liệu tòa nhà phòng lối đi và quy trình cập nhật khi đổi địa điểm
+- Thông báo
+- Có quy tắc ưu tiên để tránh notification fatigue
+- Hỗ trợ
+- Có kênh tiếp nhận sự cố và mục tiêu thời gian phản hồi
+- Đo lường
+- Sự kiện analytics được định nghĩa từ đầu nhưng không thu thập quá mức
+- Khả năng tiếp cận
+- Kiểm thử với screen reader cỡ chữ lớn tương phản cao và thao tác một tay
+- Danh sách màn hình và trạng thái UI
+- Khu vực
+- Màn hình và trạng thái
+- Onboarding
+- Splash, giới thiệu giá trị, đăng nhập, xác minh, chọn cơ sở và khoa, chọn sở thích, quyền thông báo, quyền vị trí
+- Home
+- Home mặc định, Home có cảnh báo, Home trống, Home offline, tùy biến widget
+- Lịch
+- Ngày, tuần, tháng, chi tiết mục, tạo sửa mục, xung đột, chọn nguồn, đồng bộ lỗi
+- Task
+- Danh sách, bộ lọc, tạo nhanh, chi tiết, checklist, quá hạn, đã hoàn thành
+- Sự kiện
+- Feed, tìm kiếm, lọc, chi tiết, đăng ký, chờ duyệt, hết chỗ, waitlist, vé QR, hủy, đánh giá
+- CLB
+- Danh sách, chi tiết, theo dõi, yêu cầu gia nhập, lịch CLB
+- Bản đồ
+- Bản đồ, tìm kiếm, chi tiết địa điểm, chọn tuyến, đang điều hướng, offline, từ chối vị trí
+- Tiến độ
+- Tổng quan, môn học, xu hướng, mục tiêu, quyền riêng tư
+- Thông báo
+- Danh sách, chi tiết, bộ lọc, cài đặt, trạng thái không có thông báo
+- Tìm kiếm
+- Gợi ý, kết quả tổng hợp, kết quả theo loại, không có kết quả
+- Hồ sơ
+- Hồ sơ, sở thích, accessibility, dữ liệu cá nhân, phiên đăng nhập, trợ giúp
+- Quản trị web
+- Dashboard, sự kiện, duyệt, CLB, địa điểm, lịch học, thông báo, người dùng, audit log, import export
+- Trạng thái dùng chung bắt buộc
+- Loading skeleton và tiến trình đồng bộ rõ ràng.
+- Empty state giải thích nguyên nhân và có hành động tiếp theo.
+- Lỗi mạng có retry và hiển thị dữ liệu gần nhất nếu có.
+- Quyền bị từ chối có hướng dẫn và phương án thay thế.
+- Dữ liệu hết hạn hoặc không xác minh có nhãn nguồn và thời gian cập nhật.
+- Hành động nguy hiểm như hủy đăng ký xóa task hoặc xóa dữ liệu có xác nhận phù hợp.
+- Xung đột đồng bộ không âm thầm ghi đè dữ liệu người dùng.
+- Thông báo thành công và lỗi phải nêu rõ kết quả thực tế.
+- Ma trận truy vết nhu cầu và chức năng
+- Nhu cầu
+- Module
+- Chức năng đáp ứng
+- Biết hôm nay có gì
+- Home Lịch Thông báo
+- Tóm tắt hôm nay việc tiếp theo timeline cảnh báo thay đổi
+- Không quên deadline
+- Task Lịch Reminder
+- Deadline ưu tiên reminder task quá hạn và khoảng trống làm việc
+- Không bỏ lỡ sự kiện
+- Sự kiện Cá nhân hóa Reminder
+- Feed lọc gợi ý đăng ký thêm lịch và nhắc
+- Tìm phòng nhanh
+- Bản đồ Lịch
+- Tìm phòng mở tuyến từ lịch và ước tính thời gian đi
+- Không mở nhiều ứng dụng
+- Tích hợp và tìm kiếm
+- SSO nguồn lịch LMS calendar bản đồ và tìm kiếm toàn cục
+- Tham gia đời sống campus
+- Sự kiện CLB Dịch vụ
+- Khám phá theo sở thích theo dõi CLB và gợi ý liên quan
+- Chỉ số thành công đề xuất
+- Chỉ số
+- Ý nghĩa
+- Cách dùng
+- Time to next action
+- Thời gian từ mở ứng dụng đến khi người dùng hiểu việc tiếp theo
+- Dưới 10 giây trong usability test
+- Task on time
+- Tỷ lệ task có deadline được hoàn thành đúng hạn
+- Tăng theo cohort sau 4 tuần
+- Event conversion
+- Xem chi tiết đến đăng ký và tham gia
+- Theo dõi riêng từng bước funnel
+- Navigation success
+- Tìm đúng phòng và bắt đầu chỉ đường
+- Tỷ lệ thành công và thời gian hoàn thành
+- Search success
+- Tìm kiếm dẫn tới kết quả phù hợp
+- Giảm truy vấn không kết quả
+- Notification health
+- Mở thông báo so với tắt quyền hoặc mute
+- Tối ưu giá trị thay vì số lượng gửi
+- Retention
+- Người dùng quay lại hàng tuần
+- Đo theo nhóm năm học và mức sử dụng
+- Data trust
+- Tỷ lệ báo sai dữ liệu và thời gian sửa
+- Giảm báo sai và rút ngắn xử lý

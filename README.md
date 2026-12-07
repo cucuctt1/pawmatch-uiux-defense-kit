@@ -16,6 +16,7 @@
 | **03** | [03-ngan-hang-cau-hoi-qa-uiux.md](./03-ngan-hang-cau-hoi-qa-uiux.md) | **50 câu hỏi bảo vệ & ôn thi môn UI/UX:** Chia 8 chủ đề (kèm câu trả lời nhanh 20–30s, bằng chứng PDF/Figma, các câu hỏi xoáy hay gặp & gợi ý người trả lời). |
 | **04** | [04-figma-specs-va-he-thong-thiet-ke.md](./04-figma-specs-va-he-thong-thiet-ke.md) | **Thông số trích xuất trực tiếp từ Figma `Projet UI/UX`:** Cấu trúc 5 trang Editorial, 20 Text Styles, 2 Elevation Shadows, 6 Component Variants, bản đồ màn hình & giấy phép tài nguyên. |
 | **05** | [05-kich-ban-thuyet-trinh-5-nguoi.md](./05-kich-ban-thuyet-trinh-5-nguoi.md) | **Kịch bản thuyết trình 5 thành viên (≤ 20 phút):** Phân giờ từng slide `01 → 36`, lời thoại tự nhiên, câu chuyển micro và cách cắt giờ khẩn cấp. |
+| **06** | [06-toan-bo-noi-dung-figma-va-figjam.md](./06-toan-bo-noi-dung-figma-va-figjam.md) | **Toàn bộ chữ gốc trích xuất từ Figma `Projet UI/UX` & `full chức năng.docx`:** Đầy đủ 5 chương Editorial Case Study (200 khảo sát, PACT, Phân tích rủi ro, Phân tích nhu cầu, Tình huống & Insight, User Stories, Empathy Map, 2 Persona, Luồng tác vụ, Audit·HMW·Ideation) + đặc tả chức năng đầy đủ để Ctrl+F tra cứu ngay khi bảo vệ. |
 
 ---
 
