@@ -1,8 +1,10 @@
-# 06 · Toàn bộ Nội dung Chữ Trích xuất từ Figma `Projet UI/UX` & Tài liệu Mở rộng
+# 06 · Toàn bộ Nội dung Chữ Trích xuất từ 5 Trang Figma `Projet UI/UX` & Tài liệu Mở rộng
 
-> **Mục đích:** Tập hợp **đầy đủ toàn bộ chữ gốc** từ tất cả 5 trang Editorial Case Study trên Figma (`PawMatch - Thông tin đồ án`) — bao gồm cả những phần **không tóm gọn hết trên slide** như **PACT chi tiết, Phân tích rủi ro, Phân tích nhu cầu, Tình huống & Insight, Câu chuyện người dùng (User Stories), Bản đồ thấu cảm (Empathy Map), Chi tiết 2 Persona Khang & Châu, Luồng tác vụ, Audit·HMW·Ideation, Phụ lục** — cộng thêm đặc tả chức năng đầy đủ từ `full chức năng.docx` để cả nhóm **Ctrl+F tra cứu ngay trong phòng bảo vệ**.
+> **Mục đích:** Tập hợp **đầy đủ toàn bộ chữ gốc** từ **cả 5 trang** của file Figma `Projet UI/UX` (`PawMatch - Thông tin đồ án`, `PawMatch - UIUX`, `Prototype · Task 1`, `Prototype · Task 2`, `Prototype · Task 3`) — bao gồm PACT, Phân tích rủi ro, Needs Analysis, Scenarios & Insights, User Stories, Empathy Map, 2 Personas, Task Flows, IA, Audit·HMW·Ideation (tổng hợp từ FigJam), Design System, Testing, Iterations, Backlog, toàn bộ nội dung chữ trên từng màn hình UI/Prototype — cộng thêm đặc tả chức năng đầy đủ từ `full chức năng.docx` để cả nhóm **Ctrl+F tra cứu ngay trong phòng bảo vệ**.
 
 ---
+
+# PHẦN 1 · Trang `PawMatch - Thông tin đồ án` (Editorial Case Study)
 
 ## PawMatch — 01 Nền tảng dự án
 
@@ -1286,7 +1288,8375 @@
 
 ---
 
-## Phụ lục mở rộng · Đặc tả Đầy đủ Chức năng (`full chức năng.docx`)
+# PHẦN 2 · Trang `PawMatch - UIUX` (Màn hình UI & Design System)
+
+## PawMatch · Activity and recovery
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 08 / DESIGN SYSTEM
+- Reassurance, with a next step.
+- Keep members informed without pressure. Application activity belongs to a person and a pet; empty, success and error states explain what happened and what the member can do next.
+- 08.1 / Application status timeline item
+- 354 px width • 16 px inset • 48 px marker • 12 px gap • Label 14/20 + metadata 12/18. Completed, current and upcoming are distinguished by icon, copy and surface—not just color.
+- Completed
+- Application received
+- Oct 11 · 9:41 AM · Completed
+- Show an actual completion time
+- Current
+- Application received
+- Oct 11 · 9:41 AM · Completed
+- Only one current item at a time
+- Upcoming
+- Application received
+- Oct 11 · 9:41 AM · Completed
+- No invented date; describe the next milestone
+- Timeline usage
+- PM-1042 · Luna’s application · Reviewed by Alex Rivera. Order: Application received → Reviewing your answers → Meet-and-greet → A thoughtful decision. Approval follows a meeting and mutual agreement; it is not promised by an algorithm. Upcoming items remain readable and do not look disabled.
+- 08.2 / Notification item
+- 354 px wide • 20 px radius • 16 px inset • 8 px content gap. Mint plus “New” marks unread; white marks read. Keep original timestamps; newest first, grouped by day.
+- Unread
+- Alex is reviewing your application
+- New
+- Your application for Luna is now Reviewing. We’ll let you know when there’s a next step.
+- Oct 12 · 10:20 AM
+- Application update • New label + mint surface
+- Read
+- Milo’s post is live
+- Your little heart is now visible to nearby members. You can edit or pause your post anytime.
+- Oct 12 · 9:50 AM
+- Post update • Same structure, white surface
+- Notification usage
+- Tap opens the related application or pet post, then marks the item read. “Read all” does not delete history. Only notify on meaningful changes; keep contact details out of previews.
+- 08.3 / Empty state card
+- 354 px width • 20 px radius • 64 px symbol • Title 18/26 + body 16/24 • One 52 px action. Keep wording encouraging and specific to the empty condition.
+- No saved pets
+- Your little hearts live here
+- Save a pet you love and find them here when you’re ready.
+- Explore pets
+- Empty collection • Encourage a first action
+- No results
+- A little more room to explore
+- No pets match these filters nearby. Try a wider distance or fewer filters.
+- Adjust filters
+- Empty search • Preserve query and filters
+- Empty is not an error
+- Show an empty state only after content loads successfully. Loading and connection failure are separate states. Keep filters available so members can recover without starting over.
+- 08.4 / Success and error recovery
+- Use the same card anatomy for outcomes. Success confirms the completed action; errors preserve work and explain a safe recovery path. Never imply adoption approval after submission.
+- Success / Application sent
+- A thoughtful first step
+- Your application for Luna was sent to Alex. Follow its progress in Updates.
+- Track application
+- Confirmation, not a match guarantee
+- Error / Connection failure
+- We couldn’t send this yet
+- Your answers are saved. Check your connection, then try sending again.
+- Try again
+- Draft retained • Retry without duplicate sending
+- Success language
+- Say what completed, who receives it and what happens next. Use “Application sent” rather than “You’ve adopted Luna”. Provide the tracker instead of forcing another action.
+- Error language
+- Explain the problem without blame. Keep data and progress; retry only the failed action. For a rejected application, use gentle guidance back to Explore—not a technical error.
+- Adoption-ready handoff
+- All standalone reusable specimens are auto-layout frames named DS / Family / Variant. Inner labels are real component content; documentation sits outside the frames. Finalize native component sets, semantic variables, text styles and effects from these references, then map screens gradually: foundations → navigation → controls → cards → validation and recovery. Do not replace existing screens until each flow is checked for accessibility and privacy.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 08 / 08
+
+## PawMatch · Navigation and app bars
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 07 / DESIGN SYSTEM
+- Familiar places. Predictable paths.
+- Keep Explore, Saved, Share, Updates and Profile in the same order across the member experience. App bars set context; bottom navigation moves between destinations, never between form steps.
+- 07.1 / Top app bar
+- 402 × 64 px • White surface • Headline 24/32 • 48 px action area. The bar sits below the device status area. Keep the title concise and allow only one primary utility action.
+- Home / Member avatar
+- M
+- Hello, Maya
+- Hello, Maya · Profile avatar + contextual Share action
+- Detail / Back + share
+- Meet Luna
+- Meet Luna · Back returns to the previous view
+- Titles and overflow
+- Use the pet’s name on detail; use purpose-led titles in forms. Keep title on one line in compact bars. Put longer instructions in the screen body, never in a compressed toolbar.
+- Action naming
+- Icon actions need accessible names: “Back”, “Share Luna”. Text actions such as “Save & exit” use a 48 px touch height. Avoid pairing two similar trailing actions.
+- Persistent context
+- Do not replace a back action with a close action unless the surface is modal. Keep the same app-bar geometry through a flow so forms do not jump as steps change.
+- 07.2 / Bottom navigation item
+- 80 × 56 px standalone touch frame • 24 px icon • Caption 12/18 • Teal active, muted inactive. Active color and destination label remain visible together; a dot is supplementary.
+- Active
+- 􀎞
+- Explore
+- Explore • Teal icon and label
+- Inactive
+- 􀊵
+- Saved
+- Saved • Muted icon and label
+- Unread update
+- 􀋙
+- Updates
+- Updates • Announce unread count separately
+- 07.3 / Complete bottom navigation
+- 402 × 90 px • Five equal destinations • 56 px item region + 34 px safe area. White surface with an unobtrusive top separator. Navigation stays above device inset; screen content never sits underneath it.
+- Explore active
+- 􀎞
+- Explore
+- 􀊵
+- Saved
+- 􀅼
+- Share
+- 􀋙
+- Updates
+- 􀉩
+- Profile
+- Explore / Saved / Share / Updates / Profile
+- Updates active
+- 􀎞
+- Explore
+- 􀊵
+- Saved
+- 􀅼
+- Share
+- 􀋙
+- Updates
+- 􀉩
+- Profile
+- Same order and geometry in every destination
+- Destination behavior
+- Preserve scroll and filters when switching tabs. Saved opens favorites; Share opens the member’s pet-sharing flow; Updates shows adoption and posting activity; Profile holds account settings.
+- When to hide navigation
+- During adoption and posting steps, replace navigation with the step’s bottom action area. Use a single full-width action and a private-draft note; do not trap the user without back or Save & exit.
+- Safe-area rules
+- Device status and home indicator are platform chrome, not component content. The complete nav specimen includes bottom inset. On other devices, use the actual safe-area value instead of hard-coding 34.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 07 / 08
+
+## PawMatch · Photo uploads
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 06 / DESIGN SYSTEM
+- A clear photo starts a connection.
+- Cover and gallery uploads work together without losing the member’s draft. Recent, natural-light photographs help future families get to know Milo as he really is.
+- 06.1 / Photo upload card
+- 354 × 328 px • 270 px media area + 10 px gap + 48 px footer • 20 px radius. Empty, uploaded, uploading and error states are independent of the rest of the form.
+- Empty
+- Add Milo’s cover photo
+- JPG or PNG · Up to 10 MB
+- Choose a file or take a photo • JPG/PNG
+- Uploaded
+- Cover photo
+- Remove
+- Milo’s first image becomes the cover
+- Cover photo rules
+- First successful photo is the cover. Keep a single cover badge, plus a clear Remove action. Replacing a cover does not delete the remaining gallery. Require at least one successful upload before previewing the post.
+- Uploading
+- Uploading Milo’s cover…
+- 64%
+- 64% shown • Keep member on this step
+- Error / Retry
+- This photo didn’t upload
+- Your other photos are safe. Check your connection and try again.
+- Retry upload
+- Connection failure • Retry only this file
+- Honest progress
+- Display measured progress when known. If progress is unknown, say “Uploading…” instead of inventing a percentage. Never mark a local preview as uploaded before server confirmation.
+- 06.2 / Image gallery upload slot
+- 172 × 184 px • Two-column gallery, 8 px gutter • 130 px image + 6 px gap + 48 px action/footer. 20 px media corners. The same slot represents one file from selection through recovery.
+- Empty
+- Add photos
+- Add photos • camera or library
+- Uploaded
+- Photo 2 · Remove
+- Photo 2 · Remove action
+- Uploading
+- Uploading… 64%
+- Text progress • no silent waiting
+- Error
+- Upload failed
+- Retry
+- Inline recovery • retain other files
+- Limits and selection
+- 1–6 photos per pet. JPG or PNG, up to 10 MB each. Reject oversized or unsupported files before uploading; say “Choose a JPG or PNG under 10 MB.” Keep the successful files and allow a replacement.
+- Draft and recovery
+- Keep local previews, captions and successful uploads when the network fails. Retry is per file; do not restart the album. Save draft while uploading; block publishing until required uploads finish.
+- Photo guidance
+- Recent photos in natural light, no filters. Show Milo’s face and full body. Do not include private contact details, addresses or recognizable documents in the background.
+- Gallery interaction rules
+- Keep “2 of 6 photos added · First photo is your cover” visible near the gallery. Remove uses a 48 px hit region; move focus to the next slot after deletion. Announce completion and errors per photo. Offer “Choose from library” and “Take a new photo” as separate named actions; handle denied camera access with a settings route.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 06 / 08
+
+## PawMatch · Pet discovery cards
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 05 / DESIGN SYSTEM
+- Let the little hearts lead.
+- Photographs, not decoration, are the emotional center of PawMatch. Keep pet information concise and accurate, with enough context to invite a thoughtful connection—not a quick purchase.
+- 05.1 / Pet card
+- 173 px wide • 180 px image • 20 px radius • 12 px content padding • 4 px metadata gap. Two columns fit 354 px with an 8 px gutter. The heart has a 48 px target independent of the card.
+- Default / Unsaved
+- Milo
+- ♡
+- 1 year · Male
+- Portland · 3.1 mi
+- Milo · member-shared pet; no adoption fee
+- Saved
+- Luna
+- ♥
+- 2 years · Female
+- Portland · 2.4 mi
+- Luna · filled heart; metadata unchanged
+- Content contract
+- Photo + name + age/gender + approximate location. Use real distance from the member’s search area. Never show a price, urgency badge or exact home address. Members share pets; PawMatch does not sell them.
+- Tap behavior
+- Card opens pet detail. Heart saves or removes without opening detail. Announce “Luna saved” and keep the card in place. Titles can wrap to two lines; metadata and height may grow.
+- 05.2 / Swipe card
+- 354 px wide • 360 px photograph • 24 px outer radius • 20 px content inset • E1 raised surface. The same content and dimensions remain stable when saved.
+- Default
+- Luna, 2
+- Great fit
+- Golden retriever · Female · 2.4 mi
+- Loves slow walks, new friends, and being right by your side.
+- Gentle
+- Social
+- House-trained
+- ♡
+- Save Luna
+- Unsaved • white surface • E1 elevation
+- Saved
+- Luna, 2
+- Great fit
+- Golden retriever · Female · 2.4 mi
+- Loves slow walks, new friends, and being right by your side.
+- Gentle
+- Social
+- House-trained
+- ♥
+- Saved to favorites
+- Persisted favorite • same profile content
+- A match, at your own pace
+- Swipe browsing is exploration. Saving is not an application, and passing does not reject a pet. Keep Undo, Pass and Save controls visible outside the card for an accessible alternative to gestures.
+- Readable content
+- Never put body copy directly on a busy photo. Use a white information region; fit labels use teal on mint. Limit traits to three; longer pet stories belong on detail.
+- Image rules
+- Use recent natural-light photographs of the pet. Crop without hiding faces, ears or paws where possible. No filters or generic substitute photos. Keep Luna’s golden-retriever and Milo’s orange-cat identity across the app.
+- Card language
+- White surfaces, dark ink, muted metadata, rounded media. Flat pet cards on warm canvas; E1 only for the swipe stack. If used on white, add a subtle decorative border to separate surfaces.
+- Fallback and safety
+- Missing photos show a labeled pet silhouette; never imply a breed from stock imagery. An unavailable pet retains its record with a clear “No longer available” message and a route back to Explore.
+- Reference continuity
+- Luna · Golden retriever · 2 years · Female · Portland · 2.4 mi. Milo · Cat · 1 year · Male · Portland · 3.1 mi. Applications are reviewed by members such as Alex Rivera.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 05 / 08
+
+## PawMatch · Forms and validation
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 04 / DESIGN SYSTEM
+- Thoughtful forms, less friction.
+- Visible labels, honest helper text and gentle validation. Input, multiline and selection fields share a 354 px content width, 12 px corners and the same readable type system.
+- 04.1 / Comparable field states
+- Form input: 60 px control height + helper • Text area: 198 px including label/helper • Dropdown: 60 px control + label/helper. Focus uses a 2 px teal outline. Error uses text as well as color.
+- Form input
+- Text area
+- Dropdown field
+- Empty
+- Enter your full name
+- Full name
+- Only shared with Alex for this application.
+- Label + value + useful supporting copy
+- Empty
+- Tell Alex about your home
+- Describe your space and daily routine.
+- 0 / 500 characters · Private to your application
+- Multiline body 16/24; expand with larger text
+- Empty
+- Pet type
+- Select pet type
+- ⌄
+- Choose the category for Milo’s post.
+- Label remains outside the visual control
+- Filled
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- Label + value + useful supporting copy
+- Filled
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+- Multiline body 16/24; expand with larger text
+- Filled
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+- Label remains outside the visual control
+- Focused
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- Focus outline + caret; keep the label visible
+- Focused
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+- Multiline body 16/24; expand with larger text
+- Focused
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+- Focus shown; tap opens single-choice options
+- Error
+- M
+- Full name
+- Enter your first and last name.
+- Validate after blur or submit; never on first load
+- Error
+- Tell Alex about your home
+- Not sure
+- Please add at least 20 characters.
+- Minimum-length recovery; do not discard writing
+- Error
+- Pet type
+- Select pet type
+- ⌄
+- Choose the category for Milo’s post.
+- Label remains outside the visual control
+- Disabled
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- Inactive • contrast exception; value retained
+- Disabled
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+- Inactive • content retained, no editing
+- Disabled
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+- Inactive • contrast exception
+- Form input
+- Use for names, email and phone. Match the keyboard to the content; autofill known member details. Show errors beneath the field, associate them programmatically, and preserve typed values.
+- Text area
+- Use for pet stories and home descriptions. Limit to 500 characters with a visible count. No resize handle on mobile. Keep writing intact on connection errors; let the user save a draft.
+- Dropdown field
+- Use for short, finite choices. Pet type options: Dog, Cat, Small pet. Open a labeled sheet with a visible selected check; do not treat a placeholder as a valid selection.
+- Validation and privacy
+- Required fields are identified in their labels or in the form introduction. On submit, focus the first invalid field and announce the error. Never ask for an exact home address in an adoption application; contact details are shared only with the member reviewing it.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 04 / 08
+
+## PawMatch · Actions and chips
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 03 / DESIGN SYSTEM
+- Every action has a clear role.
+- One primary action per decision. Secondary actions offer a quieter path; ghost actions are low-emphasis utilities. State comparisons keep label position, touch area and corner treatment consistent.
+- 03.1 / Button families
+- 354 × 52 px • 12 px radius • Label 14/20 Semi Bold • Centered content • 16 px minimum side padding. Loading retains the button width and prevents duplicate submission.
+- Primary button
+- Default
+- Button
+- #126E68 surface / white label
+- Pressed
+- Button
+- #0D5752 surface / white label
+- Disabled
+- Button
+- Inactive • contrast exception
+- Loading
+- Button
+- Busy • progress symbol + descriptive label
+- Use for the next step
+- Submit, continue or apply. Prefer specific verbs over “OK”. Never show two primary actions competing in the same region.
+- Secondary button
+- Default
+- Button
+- White surface / 1 px teal border
+- Pressed
+- Button
+- Mint pressed fill / teal border
+- Disabled
+- Button
+- Inactive • contrast exception
+- Loading
+- Button
+- White surface / 1 px teal border
+- Use for a supporting path
+- View, edit or choose from library. A teal outline preserves the primary hierarchy; mint remains the selected/pressed surface.
+- Ghost button
+- Default
+- Button
+- No visible border • full 52 px touch height
+- Pressed
+- Button
+- No visible border • full 52 px touch height
+- Disabled
+- Button
+- Inactive • contrast exception
+- Loading
+- Button
+- No visible border • full 52 px touch height
+- Use for quiet utilities
+- Save & exit, reset or cancel. Do not use for the main conversion. Separate destructive actions from positive next steps.
+- 03.2 / Icon button and Favorite button
+- 48 × 48 px touch targets; 24 px glyphs. Give icon-only controls an accessible name. Saved is a toggle, not an adoption commitment.
+- Icon button / Default
+- ‹
+- 48 × 48 · Round
+- Icon button / Pressed
+- ‹
+- 48 × 48 · Round
+- Icon button / Disabled
+- ‹
+- 48 × 48 · Round
+- Favorite / Unsaved
+- ♡
+- Outline heart • “Save Luna”
+- Favorite / Saved
+- ♥
+- Filled teal heart • “Remove Luna from Saved”
+- 03.3 / Filter chip
+- Interactive filters use a 48 px outer touch frame around the 32 px visual chip. Multi-select where appropriate; selected state includes a check. Wrap with an 8 px visual gap.
+- Unselected
+- Dogs
+- Label 14/20 · Fully rounded · Content width
+- Selected
+- Dogs
+- Label 14/20 · Fully rounded · Content width
+- Meaningful selection
+- Selection changes the results; status chips do not. Use “All pets” to reset a group. Describe active filters in the results count, such as “12 pets nearby”.
+- 03.4 / Status chip
+- Non-interactive, 28 px high • Caption 12/18 • 10 px horizontal inset • No touch target needed. Preserve words exactly; pair with context in application activity.
+- Pending
+- #91460F / #FFF1DD · Awaiting review
+- Reviewing
+- #265FAF / #E3EFFD · Member reviewing
+- Approved
+- #126E68 / #D6F1EA · Match agreed
+- Rejected
+- #B42332 / #FCE7E8 · Not the right fit
+- State behavior / implementation guidance
+- Pressed is feedback during touch, not a persistent selection. Disabled prevents interaction and is labeled here as a contrast exception. Loading replaces the action label with progress wording, retains the layout and announces “busy”. These catalog specimens are static; no prototype wiring is added.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 03 / 08
+
+## PawMatch · Typography and geometry
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 02 / DESIGN SYSTEM
+- Rhythm that feels familiar.
+- A compact, intentional foundation for all 20 mobile screens. Manrope brings warmth to headings; Inter keeps forms, metadata and actions crisp. Dimensions below are logical pixels at 1×.
+- 02.1 / Typography hierarchy
+- Type values are size / line height in px. Sentence case, zero tracking. Avoid all-caps except brief step labels. Text grows vertically rather than shrinking to fit.
+- Display
+- Manrope / Bold 700 / 32 / 40
+- Hero message; one per screen
+- Find your kind of companion.
+- Headline
+- Manrope / Bold 700 / 24 / 32
+- Page title and major section
+- First, a little about you
+- Title
+- Manrope / Bold 700 / 18 / 26
+- Card title and subsection
+- A sunny soul with a gentle heart
+- Body
+- Inter / Regular 400 / 16 / 24
+- Descriptions and entered values
+- Good homes start with our community.
+- Label
+- Inter / Semi Bold 600 / 14 / 20
+- Buttons, labels and selected controls
+- Continue to your home
+- Caption
+- Inter / Medium 500 / 12 / 18
+- Metadata, helper text and navigation
+- Portland, OR · 2.4 miles away
+- 02.2 / Spacing and mobile grid
+- A 4 px base scale. Prefer 8, 12, 16 and 24 inside screens; reserve 32 and 48 for stronger separation. Keep alignment on a single content edge.
+- space / 4
+- 4 px
+- space / 8
+- 8 px
+- space / 12
+- 12 px
+- space / 16
+- 16 px
+- space / 24
+- 24 px
+- space / 32
+- 32 px
+- space / 48
+- 48 px
+- 402 px screen / 24 px side margins
+- 354 px content = 173 + 8 + 173
+- Layout recipes
+- Screen padding 24 · Card padding 16 or 20 · Field-to-field gap 24 · Label/helper gap 8 · Card grid gutter 8 · Section gap 24 or 32. Full-width actions use 354 × 52. Top bar is 64 high, outside the device status area; bottom safe area remains separate.
+- 02.3 / Border radius
+- Round with purpose. Do not mix arbitrary radii in the same family; nested media follows its parent’s clipping boundary.
+- radius / 4
+- Progress track
+- radius / 8
+- Small utilities
+- radius / 12
+- Buttons & fields
+- radius / 20
+- Pet & photo cards
+- radius / 24
+- Swipe card
+- radius / full
+- Chips & icon circles
+- 02.4 / Elevation
+- Default cards stay flat. Use a restrained shadow only to communicate a raised or floating surface; shadows never replace a visible touch affordance.
+- E0 / Flat
+- No effect · 1 px decorative border
+- Cards and content surfaces
+- E1 / Raised
+- x 0 · y 2 · blur 8 · spread 0 · #203A35 at 8%
+- Raised cards and sticky controls
+- E2 / Floating
+- x 0 · y 8 · blur 24 · spread 0 · #203A35 at 12%
+- Swipe stack and temporary sheets
+- 02.5 / Icon language
+- 24 × 24 px stroke icons, 1.8 px line, rounded caps and joins. Use the same family across navigation, forms and status. Filled hearts are reserved for saved state.
+- Sizing and meaning
+- 20 px in dense metadata, 24 px in actions, 28 px in upload prompts. Center action glyphs inside 48 px targets; never enlarge the stroke to create emphasis. Icons accompany text except universally understood, named actions.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 02 / 08
+
+## PawMatch · Color and accessibility
+
+- PawMatch
+- MOBILE SYSTEM  /  V1.0  /  OCT 2026
+- 01 / DESIGN SYSTEM
+- A caring palette. Clear by design.
+- PawMatch connects nearby community members with pets—not a marketplace. Warm surfaces make photography feel at home; deep teal gives every next step a confident, familiar signal.
+- 01.1 / Core semantic palette
+- Use semantic roles, not arbitrary hex values. White and warm-neutral surfaces lead; mint is an accent, never an all-screen wash.
+- #FFFFFF
+- surface / default
+- Cards, navigation and form surfaces
+- #FAF8F4
+- surface / canvas
+- Warm page background; no blue cast
+- #F0EBE3
+- surface / warm
+- Search and quiet decorative fills
+- #DEDCD3
+- border / subtle
+- Dividers only; not a sole input boundary
+- #203A35
+- text / primary
+- Headings, body and meaningful icons
+- #626A64
+- text / secondary
+- Helpers; strengthened from #6D746E
+- #126E68
+- action / primary
+- Primary action, links and selected icons
+- #D6F1EA
+- action / soft
+- Selected filters, success and gentle emphasis
+- #0D5752
+- action / pressed
+- Pressed primary; retain white text
+- #7D857E
+- border / interactive
+- Input outline; 3.80:1 against white
+- #E6E8E4
+- disabled / surface
+- Inactive control fill • contrast exception
+- #8A928C
+- disabled / foreground
+- Inactive label • never use for active content
+- 01.2 / Feedback color pairs
+- Each foreground is intended for its paired soft surface at normal text sizes. Always pair color with a status word or icon.
+- #91460F on #FFF1DD
+- status / pending
+- Awaiting review • 6.12:1
+- #265FAF on #E3EFFD
+- status / reviewing
+- In progress • 5.40:1
+- #126E68 on #D6F1EA
+- status / approved
+- A match agreed after meeting • 5.10:1
+- #B42332 on #FCE7E8
+- status / rejected
+- Not the right fit this time • 5.50:1
+- Contrast correction / Pending amber
+- The existing #B75B14 on #FFF1DD measures 4.18:1: below the 4.5:1 normal-text target. Use #91460F for Pending labels and amber helper copy. Keep the original soft amber surface. Muted copy is also strengthened to #626A64 so it reaches 4.68:1 on mint.
+- 01.3 / Accessible combinations
+- WCAG AA minimum: 4.5:1 normal text, 3:1 large text and meaningful non-text controls. Ratios below are calculated for opaque colors.
+- Apply to adopt Luna
+- White / teal • 6.08:1 • AA
+- A match, at your own pace
+- Teal / mint • 5.10:1 • AA
+- Find your kind of companion.
+- Ink / warm canvas • 11.52:1 • AAA
+- Touch and focus
+- Minimum touch target: 48 × 48 px. Keep 8 px between adjacent targets. Use a 2 px teal focus outline with a 2 px offset. Announce names such as “Save Luna” and the saved state.
+- Exceptions are explicit
+- Disabled controls and decorative dividers are exempt from contrast targets. #DEDCD3 is decorative only; input boundaries use #7D857E. Never rely on a faint border to communicate interactivity.
+- Content and motion
+- Keep labels visible; never use placeholders as labels. Support text scaling and content-driven height. Respect reduced motion; loading must include a text label. Do not communicate status through color alone.
+- Browse the catalog
+- 01 Color & accessibility → 02 Type & geometry → 03 Actions & chips → 04 Forms → 05 Pet discovery → 06 Photo uploads → 07 Navigation → 08 Activity & recovery. Component specimens are mobile-natural, at 1× scale.
+- Editable reference • Specimens at 1× • Existing app screens remain unchanged
+- 01 / 08
+
+## 20 · Profile
+
+- Your corner of PawMatch
+- Edit
+- M
+- Maya Chen
+- Portland, OR · Member since Oct 2026
+- Here to give a pet a loving home—and help Milo find his people.
+- 4
+- Saved pets
+- 1
+- Application
+- 1
+- Shared pet
+- Your adoption journey
+- View all
+- Luna
+- Golden retriever · 2 years · Female
+- Reviewing
+- Track Luna’s application
+- Pets you’re helping
+- Milo
+- Tabby cat · 1 year · Male
+- Published
+- 24 views · 6 saves · 2 applications
+- Manage my shared pets
+- Account & privacy
+- Notification preferences
+- Community guidelines
+- Help & adoption safety
+- Log out
+- PawMatch · A community built on care
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 19 · Notifications
+
+- A little update
+- Clear all
+- All
+- Adoptions
+- My posts
+- Today
+- Alex is reviewing your application
+- New
+- Your application for Luna is now Reviewing. We’ll let you know when there’s a next step.
+- Oct 12 · 10:20 AM
+- Milo has 2 new applications
+- New
+- Two community members would love to meet Milo. Take your time getting to know them.
+- Oct 12 · 10:05 AM
+- Milo’s post is live
+- Your little heart is now visible to nearby members. You can edit or pause your post anytime.
+- Oct 12 · 9:50 AM
+- Yesterday
+- Application received for Luna
+- Your request was sent to Alex. You can follow its progress in your adoption activity.
+- Oct 11 · 9:41 AM
+- Welcome to PawMatch, Maya
+- Discover, adopt, and share—all as part of one caring community.
+- Oct 11 · 9:30 AM
+- You’re all caught up on the little things that matter.
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 18 · My Posts
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Milo adoption draft
+- ◌
+- Saved Draft
+- Saved Oct 12, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 17 · Post Preview
+
+- ‹
+- Post Preview
+- PREVIEW · NOT PUBLISHED
+- Review what the community will see before publishing.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publish Post
+
+## 16 · Add Pet Photos — No photos selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 0 of 6 photos
+- + Add Photo
+- ＋
+- Add Pet Photos
+- Choose clear, recent photos from your device.
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- ＋
+- Add Photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+## 15 · Share a Pet / Create Post — Incomplete
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Example: Milo
+- Pet name *
+- Required
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 14 · My Applications
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- 4 applications
+- 2 active · 2 decided
+- ◎
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ◐
+- Under Review
+- Submitted Oct 11, 2026
+- View Details
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- ○
+- Pending
+- Submitted Oct 12, 2026
+- View Details
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓
+- Approved
+- Submitted Sep 28, 2026
+- View Details
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- ×
+- Rejected
+- Submitted Sep 20, 2026
+- View Details
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 13 · Application Submission Success
+
+- ✓
+- Application submitted
+- Your application for Luna was sent to Alex Rivera.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Submitted 12 Oct 2026 · 9:41 AM
+- Application received—not approved yet
+- Alex will review your answers before any meet-and-greet or adoption decision.
+- What happens next
+- 1 · Review
+- Alex reviews your application and may ask follow-up questions.
+- 2 · Conversation
+- If the match looks promising, you can arrange a safe meet-and-greet.
+- 3 · Mutual decision
+- Any adoption is confirmed only after both sides agree on next steps.
+- View Application Status
+- Back to Home
+
+## 12 · Review Adoption Application
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+## 11 · Adoption Step 2 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I’m ready to provide Luna with a patient, stable home and daily care.
+- Required · 69 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I grew up caring for our family dog and regularly pet-sit for friends.
+- Required · 72 / 500 characters
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+## 10 · Adoption Step 1 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0148
+- Phone number *
+- Required · Focused state
+- Portland, OR
+- General location *
+- Required · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+## 09 · Favorites
+
+- Favorites
+- Your saved companions, ready when you are.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 3
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 08 · Pet detail — Available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Available for adoption
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Apply to Adopt
+
+## 07 · Search Results
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- 12 pets found
+- Recommended  ↕
+- Pets near you
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+## 06 · Swipe explore
+
+- ‹
+- Discover
+- 12 nearby
+- Swipe right to save, left to pass — or use the buttons below.
+- Great fit
+- Luna, 2 years
+- ♡
+- Golden retriever
+- Portland · 2.4 mi
+- Gentle match · Enjoys daily walks
+- Skip
+- ♥ Favorite
+- View Details
+
+## 05 · Home / Explore
+
+- Hello, Maya
+- M
+- Find a little love, close to home.
+- Search for your new friend
+- Portland, OR · Nearby
+- Filters
+- Dogs
+- Cats
+- Small Pets
+- Near Me
+- All Pets
+- Featured Pets
+- Luna
+- ♥
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♥
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- Recommended For You
+- A few companions worth getting to know.
+- Luna
+- ♡
+- 2 years · Dog
+- Portland · 2.4 mi
+- Gentle company · Enjoys daily walks
+- Meet Luna →
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Indoor companion · Loves a quiet lap
+- Recently Added
+- See All
+- Daisy
+- ♡
+- 1 year · Female
+- Portland · 6.1 mi
+- Finn
+- ♡
+- 2 years · Male
+- Portland · 7.4 mi
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 04 · Sign up
+
+- PawMatch
+- Create Account
+- Join the community. Find your kind of companion.
+- Maya Chen
+- Full name
+- maya.chen@email.com
+- Email address
+- ••••••••••••
+- Password
+- At least 8 characters with a number and symbol
+- ••••••••••••
+- Confirm password
+- I'm 18 or older and agree to the Terms of Service, Privacy Policy and Community Guidelines.
+- Create account
+- Already a member? Log in
+
+## 03 · Login — Default
+
+- PawMatch
+- Welcome back.
+- Your community—and a few wagging tails—are waiting.
+- Enter your email
+- Email address
+- Enter your password
+- Password
+- Forgot Password?
+- Log in
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 02 · Onboarding
+
+- PawMatch
+- Skip
+- Your next best friend is closer than you think.
+- Meet pets nearby, find your everyday match, and help a pet you love find their people.
+- One community. Everyone can adopt & share.
+- Find my companion
+- Already a member? Log in
+
+## 01 · Splash
+
+- PawMatch
+- Pet Adoption & Sharing Community
+- More than a match. A new beginning.
+- A little love. A lifelong connection.
+
+## PawMatch · Reusable components
+
+### PawMatch / Pet card
+
+- Luna
+- ♥
+- 2 years · Female
+- Portland · 2.4 mi
+
+### PawMatch / Upload / Add photos
+
+- Add photos
+
+### PawMatch / Upload / Cover image
+
+- Cover photo
+- Remove
+
+### PawMatch / Upload / Thumbnail
+
+- Photo 2 · Remove
+
+### PawMatch / Status / Reviewing
+
+- Reviewing
+
+### PawMatch / Status / Pending
+
+- Pending
+
+### PawMatch / Status / Reviewing
+
+- Reviewing
+
+### PawMatch / Status / Approved
+
+- Approved
+
+### PawMatch / Status / Rejected
+
+- Rejected
+
+### PawMatch / Application status chip
+
+- ○
+- Pending
+- ◐
+- Under Review
+- ✓
+- Approved
+- ×
+- Rejected
+
+### PawMatch / Back button
+
+- ‹
+
+### PawMatch / Chevron icon
+
+- ‹
+
+### PawMatch / Pet photo upload states
+
+- 0 of 6 photos
+- + Add Photo
+- ＋
+- Add Pet Photos
+- Choose clear, recent photos from your device.
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- ＋
+- Add Photo
+- ＋
+- Add Photo
+- 1 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 1 / 6
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- 1
+- ×
+- ✓ Cover photo
+- ＋
+- Add Photo
+- 3 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 3 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- 4 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 2
+- 4 / 6
+- Photo 2 is now the cover.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- Choose cover
+- 2
+- ×
+- ✓ Cover photo
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- Photo removed.
+- Undo
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- One photo could not be uploaded.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- !
+- Upload failed
+- Retry
+- ＋
+- Add Photo
+- 6 of 6 photos
+- Maximum reached
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 6 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- 5
+- ×
+- Choose cover
+- 6
+- ×
+- Choose cover
+- 6/6
+- Maximum reached
+- Maximum of 6 photos reached. Remove one to add another.
+
+### PawMatch / Post status
+
+- ✓
+- Published
+- ◌
+- Saved Draft
+- !
+- Unavailable for Adoption
+
+## PawMatch · Native component library
+
+### PawMatch / Primary button
+
+- Button
+
+### PawMatch / Secondary button
+
+- Button
+
+### PawMatch / Ghost button
+
+- Button
+
+### PawMatch / Icon button
+
+- ‹
+
+### PawMatch / Favorite button
+
+- ♡
+- ♥
+
+### PawMatch / Filter chip
+
+- Dogs
+
+### PawMatch / Status chip
+
+- Pending
+- Reviewing
+- Approved
+- Rejected
+
+### PawMatch / Form input
+
+- Enter your full name
+- Full name
+- Only shared with Alex for this application.
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- M
+- Full name
+- Enter your first and last name.
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+
+### PawMatch / Text area
+
+- Tell Alex about your home
+- Describe your space and daily routine.
+- 0 / 500 characters · Private to your application
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+- Tell Alex about your home
+- Not sure
+- Please add at least 20 characters.
+- Tell Alex about your home
+- A calm apartment near Laurelhurst Park. I work from home and love a morning walk.
+- 81 / 500 characters · Private to your application
+
+### PawMatch / Dropdown field
+
+- Pet type
+- Select pet type
+- ⌄
+- Choose the category for Milo’s post.
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+- Pet type
+- Select pet type
+- ⌄
+- Choose the category for Milo’s post.
+- Pet type
+- Cat
+- ⌄
+- Choose the category for Milo’s post.
+
+### PawMatch / Pet card
+
+- Milo
+- ♡
+- 1 year · Male
+- Portland · 3.1 mi
+- Luna
+- ♥
+- 2 years · Female
+- Portland · 2.4 mi
+
+### PawMatch / Swipe card
+
+- Luna, 2
+- Great fit
+- Golden retriever · Female · 2.4 mi
+- Loves slow walks, new friends, and being right by your side.
+- Gentle
+- Social
+- House-trained
+- ♡
+- Save Luna
+- Luna, 2
+- Great fit
+- Golden retriever · Female · 2.4 mi
+- Loves slow walks, new friends, and being right by your side.
+- Gentle
+- Social
+- House-trained
+- ♥
+- Saved to favorites
+
+### PawMatch / Photo upload card
+
+- Add Milo’s cover photo
+- JPG or PNG · Up to 10 MB
+- Cover photo
+- Remove
+- Uploading Milo’s cover…
+- 64%
+- This photo didn’t upload
+- Your other photos are safe. Check your connection and try again.
+- Retry upload
+
+### PawMatch / Image gallery upload slot
+
+- Add photos
+- Photo 2 · Remove
+- Uploading… 64%
+- Upload failed
+- Retry
+
+### PawMatch / Top app bar
+
+- M
+- Hello, Maya
+- Meet Luna
+
+### PawMatch / Bottom navigation item
+
+- 􀎞
+- Explore
+- 􀊵
+- Saved
+- 􀋙
+- Updates
+
+### PawMatch / Bottom navigation
+
+- 􀎞
+- Explore
+- 􀊵
+- Saved
+- 􀅼
+- Share
+- 􀋙
+- Updates
+- 􀉩
+- Profile
+- 􀎞
+- Explore
+- 􀊵
+- Saved
+- 􀅼
+- Share
+- 􀋙
+- Updates
+- 􀉩
+- Profile
+
+### PawMatch / Application status timeline item
+
+- Application received
+- Oct 11 · 9:41 AM · Completed
+- Application received
+- Oct 11 · 9:41 AM · Completed
+- Application received
+- Oct 11 · 9:41 AM · Completed
+
+### PawMatch / Notification item
+
+- Alex is reviewing your application
+- New
+- Your application for Luna is now Reviewing. We’ll let you know when there’s a next step.
+- Oct 12 · 10:20 AM
+- Milo’s post is live
+- Your little heart is now visible to nearby members. You can edit or pause your post anytime.
+- Oct 12 · 9:50 AM
+
+### PawMatch / Empty state card
+
+- Your little hearts live here
+- Save a pet you love and find them here when you’re ready.
+- Explore pets
+- A little more room to explore
+- No pets match these filters nearby. Try a wider distance or fewer filters.
+- Adjust filters
+
+### PawMatch / Success state
+
+- A thoughtful first step
+- Your application for Luna was sent to Alex. Follow its progress in Updates.
+- Track application
+
+### PawMatch / Error state
+
+- We couldn’t send this yet
+- Your answers are saved. Check your connection, then try sending again.
+- Try again
+
+### PawMatch / Swipe Explore card states
+
+- Great fit
+- Luna, 2 years
+- ♡
+- Golden retriever
+- Portland · 2.4 mi
+- Gentle match · Enjoys daily walks
+- Skip
+- ♥ Favorite
+- View Details
+- ♥ Saved
+- Luna, 2 years
+- ♥
+- Golden retriever
+- Portland · 2.4 mi
+- Saved to Favorites. You can keep exploring.
+- ♥ Saved
+- Next pet
+- View Details
+- Passed
+- Luna, 2 years
+- ♡
+- Golden retriever
+- Portland · 2.4 mi
+- Passed for now. Luna remains available in Explore.
+- Passed
+- Next pet
+- View Details
+- New match
+- Milo, 1 year
+- ♡
+- Domestic shorthair
+- Portland · 3.1 mi
+- Indoor companion · Loves a quiet lap
+- Skip
+- ♥ Favorite
+- View Details
+- ♡
+- You’re all caught up
+- Try adjusting your filters or come back later for new companions.
+- Back Home
+
+### PawMatch / Favorite control
+
+- ♡
+- ♥
+
+### PawMatch / Review submission states
+
+- Submitting sends these answers to Alex Rivera.
+- Button
+- Complete the highlighted required fields before submitting.
+- Button
+- Submitting securely… Please keep this screen open.
+- Button
+
+### PawMatch · Create Post components
+
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- A clear pet photo is required so adopters can recognize the pet.
+- What is this post for? *
+- Looking for an adopter
+- ✓ Sharing a pet with the community
+- Share an update, story, or moment with the PawMatch community.
+- Pet description *
+- Example: Gentle, playful, and comfortable around calm dogs.
+- Pet description *
+- Example: Gentle, playful, and comfortable around calm dogs.
+- Add a clear description of this pet.
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required for adoption posts · Recommended for community sharing
+- Add a required pet photo
+- JPG or PNG · Up to 10 MB
+- Add at least one pet photo for adoption posts.
+
+## 09A · Favorites — Empty state
+
+- Favorites
+- Keep the pets you love in one easy place.
+- Your saved pets will appear here
+- Explore PawMatch and tap the heart on any pet you want to revisit.
+- Explore pets
+- Save or remove pets from Home, Explore, and Pet Detail.
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 07A · Search Results — Applied filters
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- Dog
+- Adult
+- Vaccinated
+- Clear filters
+- 4 pets found
+- Nearest  ↕
+- Best matches
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+## 07B · Search Results — No results
+
+- ‹
+- Search pets
+- Husky in Portland
+- Filter
+- Cat
+- Senior
+- Within 5 mi
+- 0 pets found
+- Recommended  ↕
+- No pets found nearby
+- Try a wider distance, fewer filters, or another search term.
+- Reset filters
+
+## 07C · Filter Bottom Sheet
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- 12 pets found
+- ×
+- Filter pets
+- Clear All
+- Species
+- Dog
+- Cat
+- Other
+- Age range
+- Baby
+- Young
+- Adult
+- Senior
+- Gender
+- Any
+- Female
+- Male
+- Size
+- Small
+- Medium
+- Large
+- Activity level
+- Low
+- Moderate
+- High
+- Health & vaccination
+- Vaccinated
+- Spayed / Neutered
+- Special needs
+- Location
+- Portland, OR · Within 10 mi
+- Sort by
+- Recommended
+- Newest
+- Nearest
+- Apply Filters
+
+## 09B · Favorites — Milo removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Milo removed from Favorites
+- Undo
+
+## 08A · Pet detail — Application submitted
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Application submitted
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- Application submitted
+- Submitted 10 Oct 2026. Alex will review it and contact you through PawMatch.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- View Application
+
+## 08B · Pet detail — No longer available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- No longer available
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- No longer available
+- Luna is no longer accepting applications. You can keep this page saved for reference.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Application unavailable
+
+## 14A · Application Detail — Pending
+
+- ‹
+- Milo’s application
+- Application details and progress
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Current status
+- PM-1051 · Oct 12, 2026
+- ○
+- Pending
+- Application timeline
+- ●
+- Submitted
+- Current · We received your application
+- ○
+- Under Review
+- Not started
+- ○
+- Decision
+- Not reached
+- Waiting for review
+- Milo’s poster has your application. You’ll see an update when review begins.
+- View Milo’s profile
+- Back to applications
+
+## 14B · Application Detail — Under Review
+
+- ‹
+- Luna’s application
+- Application details and progress
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Current status
+- PM-1042 · Oct 11, 2026
+- ◐
+- Under Review
+- Application timeline
+- ✓
+- Submitted
+- Completed · Oct 11, 9:41 AM
+- ●
+- Under Review
+- Current · Answers are being reviewed
+- ○
+- Decision
+- Not reached
+- No action needed yet
+- The poster is reviewing your answers. No decision has been made.
+- View Luna’s profile
+- Back to applications
+
+## 14C · Application Detail — Approved
+
+- ‹
+- Daisy’s application
+- Approved · Choose what happens next
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓  Approved
+- PM-1018 · Sep 28
+- Approved to continue
+- The handover is not complete. Contact Daisy’s poster to agree on a meeting and next steps.
+- D
+- Daisy’s poster
+- Community member · Portland
+- Application timeline
+- ✓ Submitted
+- Sep 28
+- ✓ Under Review
+- Oct 1
+- ● Approved
+- Oct 12 · current
+- Contact Poster
+- Arrange Meeting
+
+## 14D · Application Detail — Rejected
+
+- ‹
+- Coco’s application
+- Application details and progress
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- Current status
+- PM-0997 · Sep 20, 2026
+- ×
+- Rejected
+- Application timeline
+- ✓
+- Submitted
+- Completed · Sep 20
+- ✓
+- Under Review
+- Completed · Sep 22
+- ●
+- Rejected
+- Current outcome · Application closed
+- Not selected this time
+- Posters may consider timing, household fit, or other applicants. This does not reflect your ability to care for a pet.
+- Discover more pets
+- Back to applications
+
+## 14E · My Applications — Empty
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- No applications yet
+- When you apply to adopt a pet, you’ll be able to track every update here.
+- Discover pets
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 15A · Share a Pet — Validation errors
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- Please fix 3 highlighted items to continue.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Enter a pet name
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Select a species.
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use a number followed by years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 16A · Add Pet Photos — One photo
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 1 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 1 / 6
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- 1
+- ×
+- ✓ Cover photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+## 16B · Add Pet Photos — Multiple photos
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 3 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 3 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+## 16C · Add Pet Photos — Cover selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 4 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 2
+- 4 / 6
+- Photo 2 is now the cover.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- Choose cover
+- 2
+- ×
+- ✓ Cover photo
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- Continue to Preview
+
+## 16D · Add Pet Photos — Photo removed
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- Photo removed.
+- Undo
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+## 16E · Add Pet Photos — Upload error
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- One photo could not be uploaded.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- !
+- Upload failed
+- Retry
+- ＋
+- Add Photo
+- Continue to Preview
+
+## 16F · Add Pet Photos — Maximum reached
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 6 of 6 photos
+- Maximum reached
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 6 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- 5
+- ×
+- Choose cover
+- 6
+- ×
+- Choose cover
+- 6/6
+- Maximum reached
+- Maximum of 6 photos reached. Remove one to add another.
+- Continue to Preview
+
+## 17A · Publish Success
+
+- ✓
+- Your post is published
+- Milo’s post is now visible to the PawMatch community. Publishing does not guarantee an adoption.
+- Milo
+- ✓
+- Published
+- Published October 12, 2026
+- View Post
+- Manage My Posts
+- Return to Home
+
+## 18A · My Posts — Empty
+
+- My Posts
+- + New Post
+- Posts created by you
+- No posts yet
+- Create a pet post to share a story or help a pet find an adopter.
+- Create a Post
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 18B · My Posts — Delete confirmation
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Delete “Weekend with Luna”?
+- This removes the draft from My Posts. This prototype does not delete stored data.
+- !
+- Undo is available in the banner.
+- Delete Post
+- Cancel
+
+## 12A · Review Adoption Application — Submitting
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting your application securely. Please keep PawMatch open.
+- Submit Application
+
+## 17B · Post Preview — Publishing
+
+- ‹
+- Post Preview
+- PREVIEW · NOT PUBLISHED
+- Publishing your post to the PawMatch community…
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publish Post
+
+## 17C · Published Post Detail
+
+- ‹
+- Post Details
+- PUBLISHED · OCT 12, 2026
+- This post is visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+## 18C · My Posts — Post deleted
+
+- My Posts
+- + New Post
+- Posts created by you
+- 2 posts
+- 1 draft · 1 closed
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Post deleted
+- Undo
+
+## 15B · Share a Pet — Unsaved changes
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Leave this post?
+- Your changes haven’t been published. Leave now or keep editing this post.
+- !
+- Unsaved changes may be lost.
+- Keep Editing
+- Save Draft
+- Discard Changes
+
+## 19A · Notifications — Empty
+
+- A little update
+- All caught up
+- All
+- Adoptions
+- My posts
+- You’re all caught up
+- Application and post updates will appear here when there’s something new.
+- Back to Home
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## 03A · Login — Empty Fields
+
+- PawMatch
+- Welcome back.
+- Your community—and a few wagging tails—are waiting.
+- Enter your email
+- Email address
+- Email is required.
+- Enter your password
+- Password
+- Password is required.
+- Forgot Password?
+- Log in
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 03B · Login — Invalid Credentials
+
+- PawMatch
+- Welcome back.
+- We couldn’t sign you in. Check your details and try again.
+- maya.chen@email.com
+- Email address
+- Enter your password
+- Password
+- Incorrect email or password. Try again.
+- Forgot Password?
+- Log in
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 03C · Login — Loading
+
+- PawMatch
+- Welcome back.
+- Your community—and a few wagging tails—are waiting.
+- maya.chen@email.com
+- Email address
+- ••••••••
+- Password
+- Forgot Password?
+- Signing in...
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 03D · Forgot Password
+
+- PawMatch
+- Reset your password
+- Enter the email linked to your PawMatch account.
+- Enter your email
+- Email address
+- Send reset link
+- Continue with Apple
+- Continue with Google
+- Back to Login
+
+## 03E · Forgot Password — Email Sent
+
+- PawMatch
+- Check your email
+- We sent password reset instructions to maya.chen@email.com.
+- maya.chen@email.com
+- Email address
+- Log in
+- Continue with Apple
+- Continue with Google
+- Back to Login
+
+## 03F · Login — Valid Sample
+
+- PawMatch
+- Welcome back.
+- Your community—and a few wagging tails—are waiting.
+- maya.chen@email.com
+- Email address
+- ••••••••
+- Password
+- Forgot Password?
+- Log in
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 03G · Login — Invalid Sample
+
+- PawMatch
+- Welcome back.
+- Your community—and a few wagging tails—are waiting.
+- maya.chen@email.com
+- Email address
+- ••••••••
+- Password
+- Forgot Password?
+- Log in
+- or continue with
+- Continue with Apple
+- Continue with Google
+- By continuing, you agree to our Terms of Service and Privacy Policy.
+- Create an account
+
+## 10A · Adoption Step 1 — Empty
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Required
+- Enter your email
+- Email *
+- Required
+- Enter your phone number
+- Phone number *
+- Required
+- Enter city or neighborhood
+- General location *
+- Required
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Required · Select one.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+## 10B · Adoption Step 1 — Validation Errors
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Full name is required.
+- maya@
+- Email *
+- Enter a valid email address.
+- 123
+- Phone number *
+- Enter a valid phone number.
+- Enter city or neighborhood
+- General location *
+- General location is required.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Select a housing type.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Select one option.
+- Previous adoption experience *
+- Yes
+- No
+- Select one option.
+- Back
+- Continue
+
+## 10C · Adoption Step 1 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Update your information. Saved answers remain visible.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0182
+- Phone number *
+- Revised · Preferred contact number.
+- Beaverton, OR
+- General location *
+- Revised · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+## 11A · Adoption Step 2 — Missing Answers
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- Tell Alex why Luna is a good match for your home.
+- Required · Add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Required · Select one.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- Describe your experience caring for pets.
+- Required · Add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+## 11B · Adoption Step 2 — Answer Errors
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I like dogs.
+- Please add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Select the time you can provide.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select one household option.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- A little.
+- Please add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+## 11C · Adoption Step 2 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Update your answers. Information from Step 1 remains saved.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Revised · 91 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I cared for our family dog for eight years and now pet-sit for two neighbors.
+- Revised · 78 / 500 characters
+- Additional notes (Optional)
+- I work from home and can attend weekday meet-and-greets.
+- Optional · 56 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+## 12B · Review Adoption Application — Updated
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0182
+- General location
+- Beaverton, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Eight years of family dog care and regular pet-sitting
+- Additional notes
+- Works from home · Available for weekday meet-and-greets
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+## 13A · Application Submission Failed
+
+- !
+- Application not submitted
+- We couldn’t send your application. Your answers are still saved.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Attempted 12 Oct 2026 · 9:41 AM
+- Nothing was sent
+- Check your connection, retry, or return to review your answers.
+- View Application Status
+- Back to Home
+
+## 15C · Share a Pet — Completed
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 15D · Share a Pet — Draft saved
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Draft saved
+- Milo’s information is preserved.
+- View My Posts
+
+## 18D · Edit Post — Prefilled
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 18E · Edit Post — Modified
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Review your updates before saving. Milo’s four existing photos and cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 18F · Edit Post — Validation Error
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- Fix the highlighted fields before saving.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- about one
+- Age *
+- Enter age using years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 18G · Edit Post — Saving Changes
+
+- ‹
+- Saving Changes
+- EDIT PUBLISHED POST
+- Saving Milo’s updated post…
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## 18H · Published Post Detail — Changes Saved
+
+- ‹
+- Post Details
+- CHANGES SAVED · OCT 12, 2026
+- Milo’s updated details are now visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 3, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+## 18I · Edit Post — Discard Confirmation
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Discard edits to Milo?
+- Your changes to Milo’s published post haven’t been saved.
+- !
+- Your edits will be lost.
+- Keep Editing
+- Discard Changes
+
+## 14F · Contact Daisy’s poster
+
+- ‹
+- Contact Daisy’s poster
+- Discuss Daisy’s care before you meet.
+- D
+- Daisy
+- 1 year · Mixed breed · Portland
+- D
+- Daisy’s poster
+- Community member · Portland
+- Example conversation
+- Thanks for your interest in Daisy. What would you like to know?
+- I’d love to learn about her routine before we meet.
+- Write a message to Daisy’s poster…
+- Example only · No chat service is connected
+- Send Message
+- Back to application
+
+## 14G · Arrange a meeting
+
+- ‹
+- Arrange a meeting
+- Suggest a time and place for both of you.
+- Meeting purpose
+- Meet Daisy and discuss her care routine
+- Proposed date
+- Saturday, Oct 17, 2026
+- Proposed time
+- 10:30 AM
+- Meeting location
+- Public place near Portland, OR
+- Optional note
+- I’m flexible on the time and happy to meet in a public place.
+- This is a proposal. The poster must respond before it is confirmed.
+- Review and Confirm
+- Back to application
+
+## 14H · Meeting request sent
+
+- ‹
+- Meeting request sent
+- Your proposal has been shared with the poster.
+- ✓
+- Request sent
+- Daisy · 1 year · Mixed breed
+- Sat, Oct 17, 2026 · 10:30 AM
+- Public place near Portland, OR
+- Waiting for Daisy’s poster to respond. This is a request, not a confirmed appointment.
+- D
+- Daisy’s poster
+- Community member · Portland
+- What happens next
+- Return to the approved application while you wait for a response.
+- Back to approved application
+
+## 09C · Favorites — Luna removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Luna removed from Favorites
+- Undo
+
+## 09D · Favorites — Daisy removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Daisy removed from Favorites
+- Undo
+
+## 05 · Component library — Variants & states
+
+### Frame
+
+- Variants & states
+- Một section minh chứng tập trung: mỗi nhóm bên dưới liên kết trực tiếp với Component Set gốc và hiển thị rõ thuộc tính variant “State” cùng từng giá trị trạng thái.
+- Primary button
+- COMPONENT SET · Variant property: State
+- Tác vụ chính · các trạng thái phản hồi khi tương tác
+- State = Default
+- Button
+- State = Pressed
+- Button
+- State = Disabled
+- Button
+- State = Loading
+- Button
+- Form input
+- COMPONENT SET · Variant property: State
+- Trường nhập liệu · nội dung, focus, lỗi và vô hiệu hóa
+- State = Empty
+- Enter your full name
+- Full name
+- Only shared with Alex for this application.
+- State = Filled
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- State = Focused
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- State = Error
+- M
+- Full name
+- Enter your first and last name.
+- State = Disabled
+- Maya Chen
+- Full name
+- Only shared with Alex for this application.
+- Photo upload card
+- COMPONENT SET · Variant property: State
+- Tải ảnh bài đăng · từ trạng thái rỗng đến hoàn tất hoặc lỗi
+- State = Empty
+- Add Milo’s cover photo
+- JPG or PNG · Up to 10 MB
+- State = Uploaded
+- Cover photo
+- Remove
+- State = Uploading
+- Uploading Milo’s cover…
+- 64%
+- State = Error
+- This photo didn’t upload
+- Your other photos are safe. Check your connection and try again.
+- Retry upload
+- Application status chip
+- COMPONENT SET · Variant property: State
+- Trạng thái tiến trình của hồ sơ nhận nuôi
+- State = Pending
+- Pending
+- State = Reviewing
+- Reviewing
+- State = Approved
+- Approved
+- State = Rejected
+- Rejected
+- Favorite control
+- COMPONENT SET · Variant property: State
+- Trạng thái chưa lưu và đã lưu thú cưng
+- State = Unsaved
+- ♡
+- State = Saved
+- ♥
+- Bottom navigation item
+- COMPONENT SET · Variant property: State
+- Trạng thái điều hướng active, inactive và unread
+- State = Active
+- 􀎞
+- Explore
+- State = Inactive
+- 􀊵
+- Saved
+- State = Unread
+- 􀋙
+- Updates
+
+---
+
+# PHẦN 3 · Trang `Prototype · Task 1 · Khám phá và lưu`
+
+## Prototype 1
+
+### 09 · Favorites
+
+- Favorites
+- Your saved companions, ready when you are.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 3
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 08 · Pet detail — Available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Available for adoption
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Apply to Adopt
+
+### 07 · Search Results
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- 12 pets found
+- Recommended  ↕
+- Pets near you
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+### 06 · Swipe explore
+
+- ‹
+- Discover
+- 12 nearby
+- Swipe right to save, left to pass — or use the buttons below.
+- Great fit
+- Luna, 2 years
+- ♡
+- Golden retriever
+- Portland · 2.4 mi
+- Gentle match · Enjoys daily walks
+- Skip
+- ♥ Favorite
+- View Details
+
+### 09A · Favorites — Empty state
+
+- Favorites
+- Keep the pets you love in one easy place.
+- Your saved pets will appear here
+- Explore PawMatch and tap the heart on any pet you want to revisit.
+- Explore pets
+- Save or remove pets from Home, Explore, and Pet Detail.
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 07A · Search Results — Applied filters
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- Dog
+- Adult
+- Vaccinated
+- Clear filters
+- 4 pets found
+- Nearest  ↕
+- Best matches
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+### 07B · Search Results — No results
+
+- ‹
+- Search pets
+- Husky in Portland
+- Filter
+- Cat
+- Senior
+- Within 5 mi
+- 0 pets found
+- Recommended  ↕
+- No pets found nearby
+- Try a wider distance, fewer filters, or another search term.
+- Reset filters
+
+### 07C · Filter Bottom Sheet
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- 12 pets found
+- ×
+- Filter pets
+- Clear All
+- Species
+- Dog
+- Cat
+- Other
+- Age range
+- Baby
+- Young
+- Adult
+- Senior
+- Gender
+- Any
+- Female
+- Male
+- Size
+- Small
+- Medium
+- Large
+- Activity level
+- Low
+- Moderate
+- High
+- Health & vaccination
+- Vaccinated
+- Spayed / Neutered
+- Special needs
+- Location
+- Portland, OR · Within 10 mi
+- Sort by
+- Recommended
+- Newest
+- Nearest
+- Apply Filters
+
+### 09B · Favorites — Milo removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Milo removed from Favorites
+- Undo
+
+### 08A · Pet detail — Application submitted
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Application submitted
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- Application submitted
+- Submitted 10 Oct 2026. Alex will review it and contact you through PawMatch.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- View Application
+
+### 08B · Pet detail — No longer available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- No longer available
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- No longer available
+- Luna is no longer accepting applications. You can keep this page saved for reference.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Application unavailable
+
+### 09C · Favorites — Luna removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Luna removed from Favorites
+- Undo
+
+### START · Task 1 · Khám phá và lưu
+
+- Hello, Maya
+- M
+- Find a little love, close to home.
+- Search for your new friend
+- Portland, OR · Nearby
+- Filters
+- Dogs
+- Cats
+- Small Pets
+- Near Me
+- All Pets
+- Featured Pets
+- Luna
+- ♥
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♥
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- Recommended For You
+- A few companions worth getting to know.
+- Luna
+- ♡
+- 2 years · Dog
+- Portland · 2.4 mi
+- Gentle company · Enjoys daily walks
+- Meet Luna →
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Indoor companion · Loves a quiet lap
+- Recently Added
+- See All
+- Daisy
+- ♡
+- 1 year · Female
+- Portland · 6.1 mi
+- Finn
+- ♡
+- 2 years · Male
+- Portland · 7.4 mi
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+## Prototype - Final
+
+### 09 · Favorites
+
+- Favorites
+- Your saved companions, ready when you are.
+- ♥
+- Remove a saved pet here. You can undo after each change.
+- Saved pets · 3
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 08 · Pet detail — Available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Available for adoption
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Apply to Adopt
+
+### 07 · Search Results
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filter
+- 12 pets found
+- Recommended  ↕
+- Pets near you
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+### 06 · Swipe explore
+
+- ‹
+- Discover
+- 12 nearby
+- Swipe right to save, left to pass — or use the buttons below.
+- Great fit
+- Luna, 2 years
+- ♡
+- Golden retriever
+- Portland · 2.4 mi
+- Gentle match · Enjoys daily walks
+- Skip
+- ♥ Favorite
+- View Details
+
+### 09A · Favorites — Empty state
+
+- Favorites
+- Keep the pets you love in one easy place.
+- Your saved pets will appear here
+- Explore PawMatch and tap the heart on any pet you want to revisit.
+- Explore pets
+- Favorites stay synced across Home, Explore, and Pet Detail.
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 07A · Search Results — Applied filters
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filters (3)
+- Dog
+- Adult
+- Vaccinated
+- Clear filters
+- 4 pets found
+- Nearest  ↕
+- Best matches
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♡
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+
+### 07B · Search Results — No results
+
+- ‹
+- Search pets
+- Husky in Portland
+- Filters (3)
+- Cat
+- Senior
+- Within 5 mi
+- 0 pets found
+- Recommended  ↕
+- No pets found nearby
+- Remove a filter, widen the distance, or reset all filters.
+- Reset filters
+
+### 07C · Filter Bottom Sheet
+
+- ‹
+- Search pets
+- Search pets or breeds
+- Filters (3)
+- 12 pets found
+- ×
+- Filter pets
+- Clear all
+- Species
+- Dog
+- Cat
+- Other
+- Age range
+- Baby
+- Young
+- Adult
+- Senior
+- Gender
+- Any
+- Female
+- Male
+- Size
+- Small
+- Medium
+- Large
+- Activity level
+- Low
+- Moderate
+- High
+- Health & vaccination
+- Vaccinated
+- Spayed / Neutered
+- Special needs
+- Location
+- Portland, OR · Within 10 mi
+- Sort by
+- Recommended
+- Newest
+- Nearest
+- Show 4 pets
+
+### 09B · Favorites — Milo removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Milo removed from Favorites
+- Undo
+
+### 08A · Pet detail — Application submitted
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Application submitted
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- Application submitted
+- Submitted 10 Oct 2026. Alex will review it and contact you through PawMatch.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- View Application
+
+### 08B · Pet detail — No longer available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- No longer available
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- No longer available
+- Luna is no longer accepting applications. You can keep this page saved for reference.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Application unavailable
+
+### 09C · Favorites — Luna removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Daisy
+- 1 year · Terrier mix
+- Portland · 6.1 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Luna removed from Favorites
+- Undo
+
+### 09D · Favorites — Daisy removed
+
+- Favorites
+- Your saved companions, with room for new favorites.
+- ♥
+- Tap a filled heart to remove a pet. You can undo right away.
+- Saved pets · 2
+- Luna
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ♥
+- Milo
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- ♥
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Daisy removed from Favorites
+- Undo
+
+### START · Task 1 · Khám phá và lưu
+
+- Hello, Maya
+- M
+- Find a little love, close to home.
+- Search for your new friend
+- Portland, OR · Nearby
+- Filters
+- Dogs
+- Cats
+- Small Pets
+- Near Me
+- All Pets
+- Featured Pets
+- Luna
+- ♥
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Milo
+- ♥
+- 1 year · Domestic shorthair
+- Portland · 3.1 mi
+- Recommended For You
+- A few companions worth getting to know.
+- Luna
+- ♡
+- 2 years · Dog
+- Portland · 2.4 mi
+- Gentle company · Enjoys daily walks
+- Meet Luna →
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Indoor companion · Loves a quiet lap
+- Recently Added
+- See All
+- Daisy
+- ♡
+- 1 year · Female
+- Portland · 6.1 mi
+- Finn
+- ♡
+- 2 years · Male
+- Portland · 7.4 mi
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+---
+
+# PHẦN 4 · Trang `Prototype · Task 2 · Gửi và theo dõi đơn`
+
+## Prototype 1
+
+### 14 · My Applications
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- 4 applications
+- 2 active · 2 decided
+- ◎
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ◐
+- Under Review
+- Submitted Oct 11, 2026
+- View Details
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- ○
+- Pending
+- Submitted Oct 12, 2026
+- View Details
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓
+- Approved
+- Submitted Sep 28, 2026
+- View Details
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- ×
+- Rejected
+- Submitted Sep 20, 2026
+- View Details
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 13 · Application Submission Success
+
+- ✓
+- Application submitted
+- Your application for Luna was sent to Alex Rivera.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Submitted 12 Oct 2026 · 9:41 AM
+- Application received—not approved yet
+- Alex will review your answers before any meet-and-greet or adoption decision.
+- What happens next
+- 1 · Review
+- Alex reviews your application and may ask follow-up questions.
+- 2 · Conversation
+- If the match looks promising, you can arrange a safe meet-and-greet.
+- 3 · Mutual decision
+- Any adoption is confirmed only after both sides agree on next steps.
+- View Application Status
+- Back to Home
+
+### 11 · Adoption Step 2 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I’m ready to provide Luna with a patient, stable home and daily care.
+- Required · 69 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I grew up caring for our family dog and regularly pet-sit for friends.
+- Required · 72 / 500 characters
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 10 · Adoption Step 1 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0148
+- Phone number *
+- Required · Focused state
+- Portland, OR
+- General location *
+- Required · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 08A · Pet detail — Application submitted
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Application submitted
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- Application submitted
+- Submitted 10 Oct 2026. Alex will review it and contact you through PawMatch.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- View Application
+
+### 08B · Pet detail — No longer available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- No longer available
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- No longer available
+- Luna is no longer accepting applications. You can keep this page saved for reference.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Application unavailable
+
+### 14A · Application Detail — Pending
+
+- ‹
+- Milo’s application
+- Application details and progress
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Current status
+- PM-1051 · Oct 12, 2026
+- ○
+- Pending
+- Application timeline
+- ●
+- Submitted
+- Current · We received your application
+- ○
+- Under Review
+- Not started
+- ○
+- Decision
+- Not reached
+- Waiting for review
+- Milo’s poster has your application. You’ll see an update when review begins.
+- View Milo’s profile
+- Back to applications
+
+### 14B · Application Detail — Under Review
+
+- ‹
+- Luna’s application
+- Application details and progress
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Current status
+- PM-1042 · Oct 11, 2026
+- ◐
+- Under Review
+- Application timeline
+- ✓
+- Submitted
+- Completed · Oct 11, 9:41 AM
+- ●
+- Under Review
+- Current · Answers are being reviewed
+- ○
+- Decision
+- Not reached
+- No action needed yet
+- The poster is reviewing your answers. No decision has been made.
+- View Luna’s profile
+- Back to applications
+
+### 14C · Application Detail — Approved
+
+- ‹
+- Daisy’s application
+- Approved · Choose what happens next
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓  Approved
+- PM-1018 · Sep 28
+- Approved to continue
+- The handover is not complete. Contact Daisy’s poster to agree on a meeting and next steps.
+- D
+- Daisy’s poster
+- Community member · Portland
+- Application timeline
+- ✓ Submitted
+- Sep 28
+- ✓ Under Review
+- Oct 1
+- ● Approved
+- Oct 12 · current
+- Contact Poster
+- Arrange Meeting
+
+### 14D · Application Detail — Rejected
+
+- ‹
+- Coco’s application
+- Application details and progress
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- Current status
+- PM-0997 · Sep 20, 2026
+- ×
+- Rejected
+- Application timeline
+- ✓
+- Submitted
+- Completed · Sep 20
+- ✓
+- Under Review
+- Completed · Sep 22
+- ●
+- Rejected
+- Current outcome · Application closed
+- Not selected this time
+- Posters may consider timing, household fit, or other applicants. This does not reflect your ability to care for a pet.
+- Discover more pets
+- Back to applications
+
+### 14E · My Applications — Empty
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- No applications yet
+- When you apply to adopt a pet, you’ll be able to track every update here.
+- Discover pets
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 10A · Adoption Step 1 — Empty
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Required
+- Enter your email
+- Email *
+- Required
+- Enter your phone number
+- Phone number *
+- Required
+- Enter city or neighborhood
+- General location *
+- Required
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Required · Select one.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 10B · Adoption Step 1 — Validation Errors
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Full name is required.
+- maya@
+- Email *
+- Enter a valid email address.
+- 123
+- Phone number *
+- Enter a valid phone number.
+- Enter city or neighborhood
+- General location *
+- General location is required.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Select a housing type.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Select one option.
+- Previous adoption experience *
+- Yes
+- No
+- Select one option.
+- Back
+- Continue
+
+### 10C · Adoption Step 1 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Update your information. Saved answers remain visible.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0182
+- Phone number *
+- Revised · Preferred contact number.
+- Beaverton, OR
+- General location *
+- Revised · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 11A · Adoption Step 2 — Missing Answers
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- Tell Alex why Luna is a good match for your home.
+- Required · Add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Required · Select one.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- Describe your experience caring for pets.
+- Required · Add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 11B · Adoption Step 2 — Answer Errors
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I like dogs.
+- Please add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Select the time you can provide.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select one household option.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- A little.
+- Please add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 11C · Adoption Step 2 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Update your answers. Information from Step 1 remains saved.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Revised · 91 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I cared for our family dog for eight years and now pet-sit for two neighbors.
+- Revised · 78 / 500 characters
+- Additional notes (Optional)
+- I work from home and can attend weekday meet-and-greets.
+- Optional · 56 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 13A · Application Submission Failed
+
+- !
+- Application not submitted
+- We couldn’t send your application. Your answers are still saved.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Attempted 12 Oct 2026 · 9:41 AM
+- Nothing was sent
+- Check your connection, retry, or return to review your answers.
+- View Application Status
+- Back to Home
+
+### 14F · Contact Daisy’s poster
+
+- ‹
+- Contact Daisy’s poster
+- Discuss Daisy’s care before you meet.
+- D
+- Daisy
+- 1 year · Mixed breed · Portland
+- D
+- Daisy’s poster
+- Community member · Portland
+- Example conversation
+- Thanks for your interest in Daisy. What would you like to know?
+- I’d love to learn about her routine before we meet.
+- Write a message to Daisy’s poster…
+- Example only · No chat service is connected
+- Send Message
+- Back to application
+
+### 14G · Arrange a meeting
+
+- ‹
+- Arrange a meeting
+- Suggest a time and place for both of you.
+- Meeting purpose
+- Meet Daisy and discuss her care routine
+- Proposed date
+- Saturday, Oct 17, 2026
+- Proposed time
+- 10:30 AM
+- Meeting location
+- Public place near Portland, OR
+- Optional note
+- I’m flexible on the time and happy to meet in a public place.
+- This is a proposal. The poster must respond before it is confirmed.
+- Review and Confirm
+- Back to application
+
+### 12 · Review Adoption Application
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+### 12A · Review Adoption Application — Submitting
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting your application securely. Please keep PawMatch open.
+- Submit Application
+
+### 12B · Review Adoption Application — Updated
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0182
+- General location
+- Beaverton, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Eight years of family dog care and regular pet-sitting
+- Additional notes
+- Works from home · Available for weekday meet-and-greets
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+### START · Task 2 · Gửi và theo dõi đơn
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Available for adoption
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Apply to Adopt
+
+## Prototype Final
+
+### 14 · My Applications
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- 4 applications
+- 2 active · 2 decided
+- ◎
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- ◐
+- Under Review
+- Submitted Oct 11, 2026
+- View Details
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- ○
+- Pending
+- Submitted Oct 12, 2026
+- View Details
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓
+- Approved
+- Submitted Sep 28, 2026
+- View Details
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- ×
+- Rejected
+- Submitted Sep 20, 2026
+- View Details
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 13 · Application Submission Success
+
+- ✓
+- Application submitted
+- Your application for Luna was sent to Alex Rivera.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Submitted 12 Oct 2026 · 9:41 AM
+- Application received—not approved yet
+- Alex will review your answers before any meet-and-greet or adoption decision.
+- What happens next
+- 1 · Review
+- Alex reviews your application and may ask follow-up questions.
+- 2 · Conversation
+- If the match looks promising, you can arrange a safe meet-and-greet.
+- 3 · Mutual decision
+- Any adoption is confirmed only after both sides agree on next steps.
+- View Application Status
+- Back to Home
+
+### 11 · Adoption Step 2 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I’m ready to provide Luna with a patient, stable home and daily care.
+- Required · 69 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I grew up caring for our family dog and regularly pet-sit for friends.
+- Required · 72 / 500 characters
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 10 · Adoption Step 1 — Corrected Valid
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0148
+- Phone number *
+- Required · Focused state
+- Portland, OR
+- General location *
+- Required · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 08A · Pet detail — Application submitted
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Application submitted
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- Application submitted
+- Submitted 10 Oct 2026. Alex will review it and contact you through PawMatch.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- View Application
+
+### 08B · Pet detail — No longer available
+
+- ‹
+- ♥
+- ↑
+- Luna
+- No longer available
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- No longer available
+- Luna is no longer accepting applications. You can keep this page saved for reference.
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Application unavailable
+
+### 14A · Application Detail — Pending
+
+- ‹
+- Milo’s application
+- Application details and progress
+- Milo
+- ♡
+- 1 year · Cat
+- Portland · 3.1 mi
+- Current status
+- PM-1051 · Oct 12, 2026
+- ○
+- Pending
+- Application timeline
+- ●
+- Submitted
+- Current · We received your application
+- ○
+- Under Review
+- Not started
+- ○
+- Decision
+- Not reached
+- Waiting for review
+- Milo’s poster has your application. You’ll see an update when review begins.
+- View Milo’s profile
+- Back to applications
+
+### 14B · Application Detail — Under Review
+
+- ‹
+- Luna’s application
+- Application details and progress
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Current status
+- PM-1042 · Oct 11, 2026
+- ◐
+- Under Review
+- Application timeline
+- ✓
+- Submitted
+- Completed · Oct 11, 9:41 AM
+- ●
+- Under Review
+- Current · Answers are being reviewed
+- ○
+- Decision
+- Not reached
+- No action needed yet
+- The poster is reviewing your answers. No decision has been made.
+- View Luna’s profile
+- Back to applications
+
+### 14C · Application Detail — Approved
+
+- ‹
+- Daisy’s application
+- Approved · Choose what happens next
+- Daisy
+- ♡
+- 1 year · Mixed breed
+- Portland · 6.1 mi
+- ✓  Approved
+- PM-1018 · Sep 28
+- Approved to continue
+- The handover is not complete. Contact Daisy’s poster to agree on a meeting and next steps.
+- D
+- Daisy’s poster
+- Community member · Portland
+- Application timeline
+- ✓ Submitted
+- Sep 28
+- ✓ Under Review
+- Oct 1
+- ● Approved
+- Oct 12 · current
+- Contact Poster
+- Arrange Meeting
+
+### 14D · Application Detail — Rejected
+
+- ‹
+- Coco’s application
+- Application details and progress
+- Coco
+- ♡
+- 3 years · Cat
+- Portland · 4.6 mi
+- Current status
+- PM-0997 · Sep 20, 2026
+- ×
+- Rejected
+- Application timeline
+- ✓
+- Submitted
+- Completed · Sep 20
+- ✓
+- Under Review
+- Completed · Sep 22
+- ●
+- Rejected
+- Current outcome · Application closed
+- Not selected this time
+- Posters may consider timing, household fit, or other applicants. This does not reflect your ability to care for a pet.
+- Discover more pets
+- Back to applications
+
+### 14E · My Applications — Empty
+
+- ‹
+- My Applications
+- Track every request you’ve submitted.
+- No applications yet
+- When you apply to adopt a pet, you’ll be able to track every update here.
+- Discover pets
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 10A · Adoption Step 1 — Empty
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Required
+- Enter your email
+- Email *
+- Required
+- Enter your phone number
+- Phone number *
+- Required
+- Enter city or neighborhood
+- General location *
+- Required
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Required · Select one.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 10B · Adoption Step 1 — Validation Errors
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Required fields are marked with *. Your exact address is not needed.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Enter your full name
+- Full name *
+- Full name is required.
+- maya@
+- Email *
+- Enter a valid email address.
+- 123
+- Phone number *
+- Enter a valid phone number.
+- Enter city or neighborhood
+- General location *
+- General location is required.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Select housing type
+- ⌄
+- Select a housing type.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Select one option.
+- Previous adoption experience *
+- Yes
+- No
+- Select one option.
+- Back
+- Continue
+
+### 10C · Adoption Step 1 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 1 of 2
+- Personal & living information
+- Tell us about you
+- Update your information. Saved answers remain visible.
+- Personal information
+- Used only for this application and visible to Luna’s community poster.
+- Maya Chen
+- Full name *
+- Required · Filled
+- maya.chen@email.com
+- Email *
+- Required · We’ll use this for application updates.
+- (503) 555-0182
+- Phone number *
+- Revised · Preferred contact number.
+- Beaverton, OR
+- General location *
+- Revised · City or neighborhood only.
+- Living situation
+- A few quick details help the poster understand your home.
+- Housing type *
+- Apartment
+- ⌄
+- Required · Choose the closest match.
+- Current pet ownership *
+- No pets
+- Dog
+- Cat
+- Other
+- Choose one. You can add details later.
+- Previous adoption experience *
+- Yes
+- No
+- Select one answer.
+- Back
+- Continue
+
+### 11A · Adoption Step 2 — Missing Answers
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- Tell Alex why Luna is a good match for your home.
+- Required · Add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Required · Select one.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- Describe your experience caring for pets.
+- Required · Add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 11B · Adoption Step 2 — Answer Errors
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Share practical details. Honest answers help both you and Luna.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I like dogs.
+- Please add at least 20 characters.
+- Daily time for pet care *
+- Select daily care time
+- ⌄
+- Select the time you can provide.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select one household option.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- A little.
+- Please add at least 20 characters.
+- Additional notes (Optional)
+- Add schedules, accessibility needs, or questions for Alex.
+- Optional · 0 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 11C · Adoption Step 2 — Edit from Review
+
+- ‹
+- Adoption application
+- Step 2 of 2
+- Pet care information
+- Plan for Luna’s care
+- Update your answers. Information from Step 1 remains saved.
+- Motivation & routine
+- Required answers need enough detail to continue.
+- Reason for adopting *
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Revised · 91 / 500 characters
+- Daily time for pet care *
+- 3–4 hours
+- ⌄
+- Required · Includes walks, play, training, and grooming.
+- Household environment *
+- Quiet home
+- Children
+- Shared home
+- Select the closest description.
+- Experience & notes
+- Help Alex understand the support Luna would have.
+- Pet care experience *
+- I cared for our family dog for eight years and now pet-sit for two neighbors.
+- Revised · 78 / 500 characters
+- Additional notes (Optional)
+- I work from home and can attend weekday meet-and-greets.
+- Optional · 56 / 500 characters
+- Keyboard note: fields remain in the scroll area so focused inputs can move above the fixed actions.
+- Back
+- Continue
+
+### 13A · Application Submission Failed
+
+- !
+- Application not submitted
+- We couldn’t send your application. Your answers are still saved.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Attempted 12 Oct 2026 · 9:41 AM
+- Nothing was sent
+- Your answers are saved. Retry now or return to review before sending again.
+- Retry submission
+- Return to review
+
+### 14F · Contact Daisy’s poster
+
+- ‹
+- Contact Daisy’s poster
+- Discuss Daisy’s care before you meet.
+- D
+- Daisy
+- 1 year · Mixed breed · Portland
+- D
+- Daisy’s poster
+- Community member · Portland
+- Example conversation
+- Thanks for your interest in Daisy. What would you like to know?
+- I’d love to learn about her routine before we meet.
+- Write a message to Daisy’s poster…
+- Example only · No chat service is connected
+- Send Message
+- Back to application
+
+### 14G · Arrange a meeting
+
+- ‹
+- Arrange a meeting
+- Suggest a time and place for both of you.
+- Meeting purpose
+- Meet Daisy and discuss her care routine
+- Proposed date
+- Saturday, Oct 17, 2026
+- Proposed time
+- 10:30 AM
+- Meeting location
+- Public place near Portland, OR
+- Optional note
+- I’m flexible on the time and happy to meet in a public place.
+- This is a proposal. The poster must respond before it is confirmed.
+- Review and Confirm
+- Back to application
+
+### 14H · Meeting request sent
+
+- ‹
+- Meeting request sent
+- Your proposal has been shared with the poster.
+- ✓
+- Request sent
+- Daisy · 1 year · Mixed breed
+- Sat, Oct 17, 2026 · 10:30 AM
+- Public place near Portland, OR
+- Waiting for Daisy’s poster to respond. This is a request, not a confirmed appointment.
+- D
+- Daisy’s poster
+- Community member · Portland
+- What happens next
+- Track this request from the approved application while you wait for a response.
+- Back to approved application
+
+### 12 · Review Adoption Application
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+### 12A · Review Adoption Application — Submitting
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0148
+- General location
+- Portland, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can offer Luna a calm home, daily walks, and consistent companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Family dog care and regular pet-sitting
+- Additional notes
+- No additional notes
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting your application securely. Please keep PawMatch open.
+- Submit Application
+
+### 12B · Review Adoption Application — Updated
+
+- ‹
+- Review application
+- Review before submitting
+- Check exactly what will be shared with Alex Rivera about your application for Luna.
+- Luna
+- ♡
+- 2 years · Golden retriever
+- Portland · 2.4 mi
+- Applicant information
+- Edit
+- Full name
+- Maya Chen
+- Email
+- maya.chen@email.com
+- Phone
+- (503) 555-0182
+- General location
+- Beaverton, OR
+- Living environment
+- Edit
+- Housing type
+- Apartment
+- Current pets
+- No pets
+- Previous adoption experience
+- Yes · Family dog experience
+- Pet care answers
+- Edit
+- Reason for adopting
+- I can provide Luna with a calm home, two daily walks, training, and steady companionship.
+- Daily care time
+- 3–4 hours
+- Household environment
+- Quiet home
+- Pet care experience
+- Eight years of family dog care and regular pet-sitting
+- Additional notes
+- Works from home · Available for weekday meet-and-greets
+- ✓
+- I confirm these answers are accurate and consent to sharing them with Alex Rivera for this adoption application.
+- Submitting is a request for consideration. It does not mean the adoption has been approved.
+- Submitting sends these answers to Alex Rivera.
+- Submit Application
+
+### START · Task 2 · Gửi và theo dõi đơn
+
+- ‹
+- ♥
+- ↑
+- Luna
+- Available for adoption
+- Dog · Golden retriever
+- Age
+- 2 years
+- Gender
+- Female
+- Size
+- Large
+- ⌖
+- Portland, OR · 2.4 mi away
+- About Luna
+- A sunny soul with a gentle heart.
+- Luna enjoys neighborhood walks and quiet evenings nearby. Her community poster is helping her find a stable home after a family move.
+- Gentle
+- Social
+- House-trained
+- Energy level
+- Moderate · About two daily walks plus play and enrichment.
+- Health information
+- Vaccinations
+- Reported up to date · Last vet check Sep 2026
+- Sterilization
+- Spayed
+- Health notes
+- No known conditions reported by the poster.
+- Recent dental assessment
+- Unknown · Ask Alex for current information.
+- Compatibility
+- These are practical observations from Luna’s poster, not a scientific score.
+- Apartment suitability
+- Suitable with consistent outdoor time and daily exercise.
+- Experience level
+- First-time adopters welcome if they can maintain her routine.
+- Children
+- Comfortable with calm children; use a supervised introduction.
+- Other pets
+- Dogs: gradual introduction recommended. Cats: not tested.
+- Activity needs
+- Two walks daily, play, and regular social time.
+- Community poster
+- A
+- Alex Rivera
+- Posted 8 Oct 2026 · Portland, OR
+- Message Alex
+- Save to Favorites
+- Apply to Adopt
+
+---
+
+# PHẦN 5 · Trang `Prototype · Task 3 · Tạo và quản lý bài`
+
+## Prototype 1
+
+### 18 · My Posts
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Milo adoption draft
+- ◌
+- Saved Draft
+- Saved Oct 12, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 17 · Post Preview
+
+- ‹
+- Post Preview
+- PREVIEW · NOT PUBLISHED
+- Review what the community will see before publishing.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publish Post
+
+### 16 · Add Pet Photos — No photos selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 0 of 6 photos
+- + Add Photo
+- ＋
+- Add Pet Photos
+- Choose clear, recent photos from your device.
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- ＋
+- Add Photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 15A · Share a Pet — Validation errors
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- Please fix 3 highlighted items to continue.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Enter a pet name
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Select a species.
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use a number followed by years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 16A · Add Pet Photos — One photo
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 1 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 1 / 6
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- 1
+- ×
+- ✓ Cover photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16B · Add Pet Photos — Multiple photos
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 3 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 3 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16C · Add Pet Photos — Cover selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 4 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 2
+- 4 / 6
+- Photo 2 is now the cover.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- Choose cover
+- 2
+- ×
+- ✓ Cover photo
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- Continue to Preview
+
+### 16D · Add Pet Photos — Photo removed
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- Photo removed.
+- Undo
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16E · Add Pet Photos — Upload error
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- One photo could not be uploaded.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- !
+- Upload failed
+- Retry
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16F · Add Pet Photos — Maximum reached
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 6 of 6 photos
+- Maximum reached
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 6 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- 5
+- ×
+- Choose cover
+- 6
+- ×
+- Choose cover
+- 6/6
+- Maximum reached
+- Maximum of 6 photos reached. Remove one to add another.
+- Continue to Preview
+
+### 17A · Publish Success
+
+- ✓
+- Your post is published
+- Milo’s post is now visible to the PawMatch community. Publishing does not guarantee an adoption.
+- Milo
+- ✓
+- Published
+- Published October 12, 2026
+- View Post
+- Manage My Posts
+- Return to Home
+
+### 18A · My Posts — Empty
+
+- My Posts
+- + New Post
+- Posts created by you
+- No posts yet
+- Create a pet post to share a story or help a pet find an adopter.
+- Create a Post
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 18B · My Posts — Delete confirmation
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Delete “Weekend with Luna”?
+- This removes the draft from My Posts. This prototype does not delete stored data.
+- !
+- Undo is available in the banner.
+- Delete Post
+- Cancel
+
+### 17B · Post Preview — Publishing
+
+- ‹
+- Post Preview
+- PREVIEW · NOT PUBLISHED
+- Publishing your post to the PawMatch community…
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publish Post
+
+### 17C · Published Post Detail
+
+- ‹
+- Post Details
+- PUBLISHED · OCT 12, 2026
+- This post is visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+### 18C · My Posts — Post deleted
+
+- My Posts
+- + New Post
+- Posts created by you
+- 2 posts
+- 1 draft · 1 closed
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Post deleted
+- Undo
+
+### 15B · Share a Pet — Unsaved changes
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Leave this post?
+- Your changes haven’t been published. Leave now or keep editing this post.
+- !
+- Unsaved changes may be lost.
+- Keep Editing
+- Save Draft
+- Discard Changes
+
+### 15C · Share a Pet — Completed
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 15D · Share a Pet — Draft saved
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Draft saved
+- Milo’s information is preserved.
+- View My Posts
+
+### 18D · Edit Post — Prefilled
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18E · Edit Post — Modified
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Review your updates before saving. Milo’s four existing photos and cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18F · Edit Post — Validation Error
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- Fix the highlighted fields before saving.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- about one
+- Age *
+- Enter age using years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18G · Edit Post — Saving Changes
+
+- ‹
+- Saving Changes
+- EDIT PUBLISHED POST
+- Saving Milo’s updated post…
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18H · Published Post Detail — Changes Saved
+
+- ‹
+- Post Details
+- CHANGES SAVED · OCT 12, 2026
+- Milo’s updated details are now visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 3, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+### START · Task 3 · Tạo và quản lý bài
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Example: Milo
+- Pet name *
+- Required
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+## Prototype Final
+
+### 18 · My Posts
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Milo adoption draft
+- ◌
+- Saved Draft
+- Saved Oct 12, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 17 · Post Preview
+
+- ‹
+- Post Preview
+- PREVIEW · NOT PUBLISHED
+- Review what the community will see before publishing.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publish Post
+
+### 16 · Add Pet Photos — No photos selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 0 of 6 photos
+- + Add Photo
+- ＋
+- Add Pet Photos
+- Choose clear, recent photos from your device.
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- ＋
+- Add Photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 15A · Share a Pet — Validation errors
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- Please fix 3 highlighted items to continue.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Enter a pet name
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Select a species.
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use a number followed by years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 16A · Add Pet Photos — One photo
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 1 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 1 / 6
+- ↕
+- The first photo becomes the cover. Add more photos to reorder them.
+- 1
+- ×
+- ✓ Cover photo
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16B · Add Pet Photos — Multiple photos
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 3 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 3 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16C · Add Pet Photos — Cover selected
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 4 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 2
+- 4 / 6
+- Photo 2 is now the cover.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- Choose cover
+- 2
+- ×
+- ✓ Cover photo
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- Continue to Preview
+
+### 16D · Add Pet Photos — Photo removed
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- Photo removed.
+- Undo
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- ＋
+- Add Photo
+- Continue to Preview
+
+### 16E · Add Pet Photos — Upload error
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 2 of 6 photos
+- + Add Photo
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 2 / 6
+- One photo could not be uploaded.
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- !
+- Upload failed
+- Retry
+- ＋
+- Add Photo
+- Resolve upload to continue
+
+### 16F · Add Pet Photos — Maximum reached
+
+- ‹
+- Add Pet Photos
+- CREATE PET POST · PHOTOS
+- JPG or PNG · Up to 10 MB each · Maximum 6 photos
+- 6 of 6 photos
+- Maximum reached
+- ✓ Cover photo
+- Remove
+- Photo 1
+- 6 / 6
+- ↕
+- Press and hold a thumbnail, then drag to reorder. Photo 1 appears first.
+- 1
+- ×
+- ✓ Cover photo
+- 2
+- ×
+- Choose cover
+- 3
+- ×
+- Choose cover
+- 4
+- ×
+- Choose cover
+- 5
+- ×
+- Choose cover
+- 6
+- ×
+- Choose cover
+- 6/6
+- Maximum reached
+- Maximum of 6 photos reached. Remove one to add another.
+- Continue to Preview
+
+### 17A · Publish Success
+
+- ✓
+- Your post is published
+- Milo’s post is now visible to the PawMatch community. Publishing does not guarantee an adoption.
+- Milo
+- ✓
+- Published
+- Published October 12, 2026
+- View Post
+- Manage My Posts
+- Return to Home
+
+### 18A · My Posts — Empty
+
+- My Posts
+- + New Post
+- Posts created by you
+- No posts yet
+- Create a pet post to share a story or help a pet find an adopter.
+- Create a Post
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+
+### 18B · My Posts — Delete confirmation
+
+- My Posts
+- + New Post
+- Posts created by you
+- 3 posts
+- 1 live · 1 draft · 1 closed
+- Milo needs a calm home
+- ✓
+- Published
+- Published Oct 12, 2026
+- View
+- Edit
+- Delete
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Delete “Weekend with Luna”?
+- This removes the draft from My Posts. This prototype does not delete stored data.
+- !
+- Undo is available in the banner.
+- Delete Post
+- Cancel
+
+### 17B · Post Preview — Publishing
+
+- ‹
+- Post Preview
+- PUBLISHING · PLEASE WAIT
+- Publishing your post to the PawMatch community…
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Information
+- Edit Photos
+- Publishing…
+
+### 17C · Published Post Detail
+
+- ‹
+- Post Details
+- PUBLISHED · OCT 12, 2026
+- This post is visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 1, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+### 18C · My Posts — Post deleted
+
+- My Posts
+- + New Post
+- Posts created by you
+- 2 posts
+- 1 draft · 1 closed
+- Weekend with Luna
+- ◌
+- Saved Draft
+- Saved Oct 10, 2026
+- View
+- Edit
+- Delete
+- Daisy found her family
+- !
+- Unavailable for Adoption
+- Updated Oct 4, 2026
+- View
+- Edit
+- Delete
+- 􀎞
+- Home
+- 􀊫
+- Explore
+- 􀅼
+- Share
+- 􀊵
+- Favorites
+- 􀉩
+- Profile
+- Post deleted
+- Undo
+
+### 15B · Share a Pet — Unsaved changes
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Leave this post?
+- Your changes haven’t been published. Leave now or keep editing this post.
+- !
+- Unsaved changes may be lost.
+- Keep Editing
+- Save Draft
+- Discard Changes
+
+### 15C · Share a Pet — Completed
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 15D · Share a Pet — Draft saved
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Filled
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- 2 years
+- Age *
+- Required · Filled
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is an affectionate indoor cat who enjoys quiet company, window naps, and gentle play.
+- Additional notes (optional)
+- Please bring a secure carrier when meeting Milo.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Draft saved
+- Milo’s information is preserved.
+- View My Posts
+
+### 18D · Edit Post — Prefilled
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18E · Edit Post — Modified
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Review your updates before saving. Milo’s four existing photos and cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18F · Edit Post — Validation Error
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- Fix the highlighted fields. Valid information and photos are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Pet name *
+- Pet name is required.
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- about one
+- Age *
+- Enter age using years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Fix errors to continue
+
+### 18G · Edit Post — Saving Changes
+
+- ‹
+- Saving Changes
+- EDIT PUBLISHED POST
+- Saving Milo’s updated post…
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 3, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and gradual introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+### 18H · Published Post Detail — Changes Saved
+
+- ‹
+- Post Details
+- CHANGES SAVED · OCT 12, 2026
+- Milo’s updated details are now visible to the PawMatch community.
+- Looking for an adopter
+- 1 of 4
+- Milo
+- Cat · Domestic shorthair · 1 year · Male · Small
+- ⌖ District 3, Ho Chi Minh City
+- Sharing purpose · Looking for an adopter
+- About Milo
+- Milo is a curious orange tabby who loves window watching, feather toys, and calm afternoons. He is looking for a patient permanent home.
+- Personality
+- Gentle · Curious · Moderate energy · Milo enjoys calm adults and slow introductions to other pets.
+- Health information
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- A
+- Maya Chen
+- Community member · Posting from District 1
+- Edit Post
+- Manage Photos
+- Publish Post
+
+### 18I · Edit Post — Discard Confirmation
+
+- ‹
+- Edit Post
+- EDIT PUBLISHED POST
+- Edit Milo’s published information. His four photos and current cover are preserved.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Current cover · Photo 1 of 4
+- Pet details
+- Required fields are marked with *.
+- Milo
+- Pet name *
+- Required · Existing published post
+- Species *
+- Dog
+- Cat
+- Other
+- Domestic shorthair
+- Breed (optional)
+- Existing published post
+- 1 year
+- Age *
+- Existing published post
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- General location · Existing post
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Gentle · Curious · Moderate energy · Enjoys calm adults and slow introductions to other pets.
+- Health information *
+- Vaccinations up to date · Neutered · Microchipped · No known health conditions.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is a curious orange tabby who loves window watching, feather toys, and quiet afternoons. He is looking for a patient permanent home.
+- Additional notes (optional)
+- Microchipped · Neutered.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+- Discard edits to Milo?
+- Your edits have not been saved. Choose whether to keep editing or discard them.
+- !
+- Your edits will be lost.
+- Keep Editing
+- Discard Changes
+
+### START · Task 3 · Tạo và quản lý bài
+
+- ‹
+- Share a Pet
+- CREATE PET POST
+- Tell the community about a pet with clear, honest details.
+- What is this post for? *
+- ✓ Looking for an adopter
+- Sharing a pet with the community
+- Add a clear pet photo in the next step before publishing.
+- Pet photo
+- Add a pet cover photo
+- JPG or PNG · Up to 10 MB
+- Required before publishing · Added in the next step
+- Pet details
+- Required fields are marked with *.
+- Example: Milo
+- Pet name *
+- Required
+- Species *
+- Dog
+- Cat
+- Other
+- Orange tabby
+- Breed (optional)
+- Optional
+- Two-ish
+- Age *
+- Use years or months.
+- Gender *
+- Male
+- Female
+- Unknown
+- Size *
+- Small
+- Medium
+- Large
+- District 1, Ho Chi Minh City
+- General location *
+- Use a general area only.
+- Personality & care
+- Help people understand the pet’s needs.
+- Personality *
+- Curious, gentle, and happiest in a calm home.
+- Health information *
+- No known health issues. Routine checkup completed.
+- Vaccination status *
+- Up to date
+- Partial
+- Unknown
+- Pet description *
+- Milo is affectionate, quiet, and enjoys gentle indoor play.
+- Additional notes (optional)
+- A secure carrier is recommended for meetings.
+- Share responsibly
+- Only post a pet you are authorized to share. Avoid sales, breeding, or misleading health claims.
+- Save Draft
+- Continue
+
+---
+
+# PHỤ LỤC MỞ RỘNG · Đặc tả Đầy đủ Chức năng (`full chức năng.docx`)
 
 - Kiến trúc chức năng đề xuất
 - Lớp
